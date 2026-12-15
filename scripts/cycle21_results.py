@@ -12,7 +12,11 @@ DEST = ROOT / "artifacts/cycle21"
 
 
 def copy(source, target):
-    return record(DEST / target, read_json(OUT / source))
+    value = read_json(OUT / source)
+    if (DEST / target).exists():
+        assert read_json(DEST / target) == value, target
+        return value
+    return record(DEST / target, value)
 
 
 def results():
@@ -53,9 +57,9 @@ def results():
         ("diagnosis/summary.json", "diagnosis/checkpoints.json"),
         ("comparison-A/summary.json", "parity/local.json"),
         ("B/summary.json", "parity/combined.json"),
-        ("compact/verified.json", "witnesses/continuation.json"),
-        ("compact/frames.json", "witnesses/native-frames.json"),
-        ("races/verified.json", "witnesses/races.json"),
+        ("final-compact/verified.json", "witnesses/continuation.json"),
+        ("final-compact/frames.json", "witnesses/native-frames.json"),
+        ("final-races/verified.json", "witnesses/races.json"),
         ("source_removal/verified.json", "witnesses/observation-removal.json"),
         ("evidence/verified.json", "witnesses/model-and-occupancy.json"),
         ("anchors/summary.json", "witnesses/anchors.json"),
@@ -136,6 +140,12 @@ def results():
             json.loads(d).get("native_receipt"): json.loads(d).get("file")
             for (d,) in db.execute("select details from attempts")
         }
+    failure = next(
+        r
+        for r in read_json(OUT / "final-races/verified.json")["races"]
+        if r["mode"] == "interrupt"
+    )
+    copy("meter/" + routed[failure["failed_frame"]], "witnesses/interrupted-frame.json")
     r = read_json(OUT / "diagnosis/30-D-AB-128/result.json")
     for c in r["checkpoints"]:
         copy(
@@ -147,6 +157,7 @@ def final():
     for src, dst in [
         ("verification/source-freeze.json", "source-freeze.json"),
         ("verification/protected-final.json", "protected-final.json"),
+        ("verification/programs.json", "parity/final-programs.json"),
         ("preservation/verified.json", "preservation.json"),
         ("accounting/summary.json", "resources/summary.json"),
         ("accounting/receipt-index.json", "resources/receipt-index.json"),

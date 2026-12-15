@@ -8,7 +8,7 @@ from threading import Event
 import os
 import signal
 import time
-from pln_chess.common import ROOT, read_json
+from pln_chess.common import ROOT, read_json, digest
 from research.cycle19.records import record
 from research.cycle19.measurements import matrix, transformed
 from research.cycle20.native import derive, resume
@@ -220,6 +220,11 @@ def races(out, meter):
             rows.append(
                 dict(
                     mode=mode,
+                    native_frames=[
+                        dict(sequence=v["sequence"], receipt=digest(v))
+                        for v in entry.live.frames
+                    ],
+                    failed_frame=getattr(entry.live, "last_failure", None),
                     parent=asdict(t),
                     pid=pid,
                     current=asdict(owner.ticket("main")),

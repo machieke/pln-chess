@@ -67,7 +67,9 @@ class Resident(Session):
             timeout + 1,
         )
         host = time.thread_time()
-        cpu, _ = usage(self.proc.pid)
+        pid = self.proc.pid
+        sequence = len(self.frames) + 1
+        cpu, _ = usage(pid)
         try:
             r = super()._request(program, timeout)
             after, rss = usage(self.proc.pid)
@@ -85,7 +87,30 @@ class Resident(Session):
             self.last_cost = dict(**info, cpu=after - cpu)
             return r
         except BaseException as e:
-            self.ledger.finish(row, dict(error=repr(e)), status="interrupted")
+            failed = dict(
+                program=program,
+                pid=pid,
+                sequence=sequence,
+                incomplete=True,
+                error=repr(e),
+                observed_output=None,
+                selected_count=None,
+                runtime=self.runtime.manifest,
+            )
+            info = self.ledger.save(row, failed)
+            self.last_failure = info["native_receipt"]
+            self.ledger.finish(
+                row,
+                dict(
+                    **info,
+                    pid=pid,
+                    sequence=sequence,
+                    error=repr(e),
+                    program_bytes=len(program.encode()),
+                    host_cpu=time.thread_time() - host,
+                ),
+                status="interrupted",
+            )
             raise
 
 

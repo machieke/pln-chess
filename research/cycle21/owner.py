@@ -191,8 +191,12 @@ class Owner:
 
     def _operate(self, t, queries, steps):
         qs = query_list(queries)
-        with self.lock:
-            e = self._checked(t)
+        try:
+            with self.lock:
+                e = self._checked(t)
+        except Stale:
+            self.meter.event("rejected", reason="stale ticket", snapshot=t.snapshot)
+            raise
         with e.request:
             try:
                 with self.lock:
@@ -249,6 +253,9 @@ class Owner:
 
     def advance(self, t, queries, steps, *, capacities=None):
         if capacities is not None or type(steps) is not int or not 0 <= steps <= 64:
+            self.meter.event(
+                "rejected", reason="capacity or allowance", snapshot=t.snapshot
+            )
             raise ValueError("Continuation requires fixed capacities and 0–64 steps")
         return self._operate(t, queries, steps)
 
