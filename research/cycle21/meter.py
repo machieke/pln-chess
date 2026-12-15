@@ -7,7 +7,7 @@ import re
 import sqlite3
 import time
 from unittest.mock import patch
-from pln_chess.common import digest
+from pln_chess.common import ROOT, digest, read_json
 from research.cycle15.native_reasoner import NativeReasoner
 from research.cycle19.records import record
 
@@ -22,7 +22,14 @@ class Refusal(RuntimeError):
 
 class Ledger:
     def __init__(self, root, phase):
-        self.root = Path(root)
+        self.root = Path(root).resolve()
+        manifest = ROOT / "publication/cycle21/manifest.json"
+        if manifest.is_file():
+            sealed = Path(read_json(manifest)["original_local_root"]).resolve()
+            if self.root.is_relative_to(sealed):
+                raise ValueError(
+                    "The published evidence ledger is sealed; choose a fresh output directory"
+                )
         self.phase = phase
         self.root.mkdir(parents=True, exist_ok=True)
         self.path = self.root / "usage.sqlite"
