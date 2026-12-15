@@ -74,12 +74,52 @@ def accounting():
     )
     record(OUT / "accounting/attempts.json", rows)
     record(OUT / "accounting/receipt-index.json", receipts)
+    semantic = {}
+    for phase in ("development", "holdout"):
+        physical = set()
+        assigned = set()
+        requested = 0
+        for path in (OUT / phase / "rows").glob("*.json"):
+            r = read_json(path)
+            for t in r["targets"]:
+                requested += 1
+                physical.add((r["state"], tuple(t["ray"]), t["target"]))
+                assigned.add(
+                    (
+                        r["state"],
+                        r["size"],
+                        r["arm"],
+                        r["policy"],
+                        tuple(t["ray"]),
+                        t["target"],
+                    )
+                )
+        semantic[phase] = dict(
+            requested=requested,
+            unique_state_ray_target=len(physical),
+            unique_scoped_assignments=len(assigned),
+        )
     return record(
         OUT / "accounting/summary.json",
         dict(
             **s,
             phases=phases,
             verified_native_receipts=len(receipts),
+            semantic_targets=semantic,
+            selected_on_complete=sum(
+                r["charged"][3] for r in rows if r["status"] == "complete"
+            ),
+            retained_interruption_bound=sum(
+                r["charged"][3]
+                for r in rows
+                if r["status"] in ("failed", "interrupted")
+            ),
+            failed_or_retired=[
+                r["id"]
+                for r in rows
+                if r["status"]
+                in ("failed", "interrupted", "superseded", "operation-failed")
+            ],
             scope="Through final source verification; exact-SHA published work extends this ledger externally. Interrupted work retains reservation. Resident shutdown charged one additional CPU second per start.",
         ),
     )

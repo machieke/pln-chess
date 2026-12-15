@@ -109,6 +109,8 @@ def main():
             "artifacts/cycle20",
             "artifacts/cycle21",
             "docs/cycle21",
+            "docs/cycle20",
+            "tests",
             "publication",
         ],
         clone,

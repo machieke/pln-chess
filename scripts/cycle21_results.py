@@ -70,6 +70,62 @@ def results():
         ("service-cost/samples.json", "performance/serving.json"),
     ]:
         copy(src, dst)
+    losses = read_json(OUT / "attribution/losses.json")
+    transient = []
+    for loss in losses:
+        if (
+            not loss["additional_work_recovered"]
+            or loss["combined_equal_allowance"] == loss["legacy"]
+        ):
+            continue
+        row = next(
+            read_json(p)
+            for p in (OUT / "development/rows").glob("*-" + loss["arm"] + "-G.json")
+            if (r := read_json(p))["state"] == loss["state"]
+            and r["size"] == loss["size"]
+        )
+        group = next(iter(row["groups"]))
+        cp = read_json(OUT / "development/groups" / group / "result.json")[
+            "checkpoints"
+        ]
+        trace = []
+        for c in cp:
+            target = next(
+                t
+                for t in c["targets"]
+                if t["ray"] == loss["ray"] and t["target"] == loss["target"]
+            )
+            trace.append(
+                dict(
+                    allowance=c["allowance"],
+                    selected=c["selected"],
+                    pending=c["pending"],
+                    receipt=c["receipt"],
+                    classification=target["classification"],
+                    answer=target["answer"],
+                    contrary=target["contrary"],
+                )
+            )
+        transient.append(
+            dict(
+                state=loss["state"],
+                arm=loss["arm"],
+                ray=loss["ray"],
+                target=loss["target"],
+                trace=trace,
+            )
+        )
+    record(
+        DEST / "diagnosis/stability.json",
+        dict(
+            ever_recovered=sum(r["additional_work_recovered"] for r in losses),
+            recovered_at_serving_endpoint=sum(
+                r["combined_equal_allowance"] == r["legacy"] for r in losses
+            ),
+            transient=transient,
+            unrecovered=sum(r["unresolved_recovery"] for r in losses),
+        ),
+    )
     samples = read_json(OUT / "benchmark/samples.json")
     serving = read_json(OUT / "service-cost/samples.json")
     stats = []
