@@ -129,3 +129,43 @@ def attribution(out):
             scope_changes=sum(r["mapped_single"] != r["combined_64"] for r in scopes),
         ),
     )
+
+
+def checkpoint_times(out):
+    """First observed support on the checkpoint grid, using native frame wall time."""
+    lab = read_json(out / "diagnosis/summary.json")
+    rows = []
+    for run in lab["runs"]:
+        bases = run["checkpoints"][0]["targets"]
+        for i, target in enumerate(bases):
+            wall = 0.0
+            interval = None
+            previous = 0
+            for cp in run["checkpoints"]:
+                before = wall
+                wall += cp["cost"]["wall"]
+                current = cp["targets"][i]
+                if current["classification"].startswith("supported"):
+                    interval = dict(
+                        selected=[previous, cp["selected"]],
+                        native_wall_seconds=[before, wall],
+                        endpoint=current["classification"],
+                        receipt=cp["receipt"],
+                    )
+                    break
+                previous = cp["selected"]
+            rows.append(
+                dict(
+                    case=run["case"],
+                    arm=run["arm"],
+                    caps=run["caps"],
+                    ray=target["ray"],
+                    target=target["target"],
+                    first_observed=interval,
+                    censored=interval is None,
+                )
+            )
+    return dict(
+        boundary="Summed native frame wall; excludes process startup, decoding and receipt writes. Checkpoint intervals. No serving early stop.",
+        targets=rows,
+    )
