@@ -1,0 +1,2914 @@
+{
+  "arms": {
+    "D-AB": {
+      "diagnostic": {
+        "causes": [],
+        "clearance_present": true,
+        "diagnostic": {
+          "incomplete": false,
+          "left": {
+            "confidence": 0.9138461538461538,
+            "stamps": [
+              "obs_40fd0453df2c932254ecc531786d",
+              "rule_rook-attack",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0,
+            "term": "(Implication (Clear attacker_c17_minimal $_11 orthogonal state_c17_minimal) (Attack attacker_c17_minimal $_11 state_c17_minimal))"
+          },
+          "markers": [
+            [
+              "C16DISJOINT",
+              "true"
+            ],
+            [
+              "C16STRUCTURAL",
+              []
+            ],
+            [
+              "C16STRUCTURAL_REVERSE",
+              [
+                [
+                  [
+                    "Attack",
+                    "attacker_c17_minimal",
+                    "target_c17_minimal",
+                    "state_c17_minimal"
+                  ],
+                  [
+                    "stv",
+                    "1.0",
+                    "0.8184960085207099"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "overlap": [],
+          "proof": {
+            "bytes": 7018,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/6413acd81f6c19f8e252dd8009462c2dfab9d259ca661d11150c1fa778069020.json",
+            "sha256": "6413acd81f6c19f8e252dd8009462c2dfab9d259ca661d11150c1fa778069020"
+          },
+          "right": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0,
+            "term": "(Clear attacker_c17_minimal target_c17_minimal orthogonal state_c17_minimal)"
+          },
+          "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+        },
+        "native_answer": {
+          "confidence": 0.8184960085207099,
+          "stamps": [
+            "obs_3fc801ccd261fe72cad479445866",
+            "obs_40fd0453df2c932254ecc531786d",
+            "obs_84cbb0552836b5832dc8a066b6ae",
+            "obs_986269efa148edca323348dcddfe",
+            "rule_clear-two",
+            "rule_rook-attack",
+            "train_0ed1751293a509f5724e374f",
+            "train_32775846708cef98b81eab9f",
+            "train_37a7eecab23780f2739eb087",
+            "train_3d1482f2966f82eb72a82742",
+            "train_427b1d4bfb5eef6b7478fc2b",
+            "train_42ec2c251fbd80a17c0a4851",
+            "train_44bfb85059c4fdaa07094e84",
+            "train_51053eaf6861562edf60d65f",
+            "train_5e67b0b7f3b7d2755d52dddc",
+            "train_6187dd97c149236909631c65",
+            "train_7d556a070d03251b289fa011",
+            "train_82a42048e143099fc8f7f626",
+            "train_8df11543b83daaf8a5ee7aeb",
+            "train_94a0dac9d99c676c5d691502",
+            "train_a23a680fe83763ba57954212",
+            "train_a7bd497c9b8e0d818eeeda31",
+            "train_bcc1a8d54745b8aa9e004e1c",
+            "train_bf4cefe4daa4ef1a2a94a1ff",
+            "train_bfd32b9fe3bf2d57e312693a",
+            "train_c07cd387dbe2e12da6a95222",
+            "train_c38dca817e149d47717f8115",
+            "train_c39f977d820eecc959e461d3",
+            "train_e7402b843d431ca37d85e3ca",
+            "train_f884eb2c90ff3179b2f0560c"
+          ],
+          "strength": 1.0
+        },
+        "native_classification": "supported-positive",
+        "scope": "Returned statements revalidated by native operator/guard; scheduler pair attempt not observable",
+        "terminal_partial_present": true
+      },
+      "observed_parent_refs": null,
+      "parent_observability": "Returned selections/retained beliefs and native guard diagnostic; fired-rule parents not exposed",
+      "stages": {
+        "Attack": {
+          "answer": {
+            "confidence": 0.8184960085207099,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_40fd0453df2c932254ecc531786d",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "rule_rook-attack",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_e7402b843d431ca37d85e3ca",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 94818,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/7b736daf0402afde32e77b39ae962dfa0f26e1b484d48e29765381e7e96fd746.json",
+            "sha256": "7b736daf0402afde32e77b39ae962dfa0f26e1b484d48e29765381e7e96fd746"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/D-AB-native.json",
+            "sha256": "0f59ac478ce3afc5dccf7d3d6c3a16a0f07eb714986dea5d95627ff0e4230b32"
+          }
+        },
+        "Clear": {
+          "answer": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 93561,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/d86e20b0f7a21ecadfe3e41485f525ac3f008e58938d7736832db1ee91f27e0d.json",
+            "sha256": "d86e20b0f7a21ecadfe3e41485f525ac3f008e58938d7736832db1ee91f27e0d"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/D-AB-native.json",
+            "sha256": "0f59ac478ce3afc5dccf7d3d6c3a16a0f07eb714986dea5d95627ff0e4230b32"
+          }
+        }
+      }
+    },
+    "D-BA": {
+      "diagnostic": {
+        "causes": [],
+        "clearance_present": true,
+        "diagnostic": {
+          "incomplete": false,
+          "left": {
+            "confidence": 0.9138461538461538,
+            "stamps": [
+              "obs_40fd0453df2c932254ecc531786d",
+              "rule_rook-attack",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0,
+            "term": "(Implication (Clear attacker_c17_minimal $_11 orthogonal state_c17_minimal) (Attack attacker_c17_minimal $_11 state_c17_minimal))"
+          },
+          "markers": [
+            [
+              "C16DISJOINT",
+              "true"
+            ],
+            [
+              "C16STRUCTURAL",
+              []
+            ],
+            [
+              "C16STRUCTURAL_REVERSE",
+              [
+                [
+                  [
+                    "Attack",
+                    "attacker_c17_minimal",
+                    "target_c17_minimal",
+                    "state_c17_minimal"
+                  ],
+                  [
+                    "stv",
+                    "1.0",
+                    "0.8184960085207099"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "overlap": [],
+          "proof": {
+            "bytes": 7018,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/ca5bc966a7fe270bf786bfebb0f1a840fd698fbe731df2a29d6e4b1b3fac9de9.json",
+            "sha256": "ca5bc966a7fe270bf786bfebb0f1a840fd698fbe731df2a29d6e4b1b3fac9de9"
+          },
+          "right": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0,
+            "term": "(Clear attacker_c17_minimal target_c17_minimal orthogonal state_c17_minimal)"
+          },
+          "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+        },
+        "native_answer": {
+          "confidence": 0.8184960085207099,
+          "stamps": [
+            "obs_3fc801ccd261fe72cad479445866",
+            "obs_40fd0453df2c932254ecc531786d",
+            "obs_84cbb0552836b5832dc8a066b6ae",
+            "obs_986269efa148edca323348dcddfe",
+            "rule_clear-two",
+            "rule_rook-attack",
+            "train_0ed1751293a509f5724e374f",
+            "train_32775846708cef98b81eab9f",
+            "train_37a7eecab23780f2739eb087",
+            "train_3d1482f2966f82eb72a82742",
+            "train_427b1d4bfb5eef6b7478fc2b",
+            "train_42ec2c251fbd80a17c0a4851",
+            "train_44bfb85059c4fdaa07094e84",
+            "train_51053eaf6861562edf60d65f",
+            "train_5e67b0b7f3b7d2755d52dddc",
+            "train_6187dd97c149236909631c65",
+            "train_7d556a070d03251b289fa011",
+            "train_82a42048e143099fc8f7f626",
+            "train_8df11543b83daaf8a5ee7aeb",
+            "train_94a0dac9d99c676c5d691502",
+            "train_a23a680fe83763ba57954212",
+            "train_a7bd497c9b8e0d818eeeda31",
+            "train_bcc1a8d54745b8aa9e004e1c",
+            "train_bf4cefe4daa4ef1a2a94a1ff",
+            "train_bfd32b9fe3bf2d57e312693a",
+            "train_c07cd387dbe2e12da6a95222",
+            "train_c38dca817e149d47717f8115",
+            "train_c39f977d820eecc959e461d3",
+            "train_e7402b843d431ca37d85e3ca",
+            "train_f884eb2c90ff3179b2f0560c"
+          ],
+          "strength": 1.0
+        },
+        "native_classification": "supported-positive",
+        "scope": "Returned statements revalidated by native operator/guard; scheduler pair attempt not observable",
+        "terminal_partial_present": true
+      },
+      "observed_parent_refs": null,
+      "parent_observability": "Returned selections/retained beliefs and native guard diagnostic; fired-rule parents not exposed",
+      "stages": {
+        "Attack": {
+          "answer": {
+            "confidence": 0.8184960085207099,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_40fd0453df2c932254ecc531786d",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "rule_rook-attack",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_e7402b843d431ca37d85e3ca",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 94817,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/e80ba3e89c515d6c9a690471fa9e5c1c7d64a277a491ea03dc70f9fff357fd23.json",
+            "sha256": "e80ba3e89c515d6c9a690471fa9e5c1c7d64a277a491ea03dc70f9fff357fd23"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/D-BA-native.json",
+            "sha256": "1e2ff218b70749ea61b12d37111cd4e9576db9515f6f0797045e63111b0c87dd"
+          }
+        },
+        "Clear": {
+          "answer": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 93561,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/de26f6aa07e65b494247d3f924c919f06485d0e46bd6b93b5f36f368d8f1a16a.json",
+            "sha256": "de26f6aa07e65b494247d3f924c919f06485d0e46bd6b93b5f36f368d8f1a16a"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/D-BA-native.json",
+            "sha256": "1e2ff218b70749ea61b12d37111cd4e9576db9515f6f0797045e63111b0c87dd"
+          }
+        }
+      }
+    },
+    "S-AA": {
+      "diagnostic": {
+        "causes": [
+          "shared training ancestry"
+        ],
+        "clearance_present": true,
+        "diagnostic": {
+          "incomplete": false,
+          "left": {
+            "confidence": 0.9138461538461538,
+            "stamps": [
+              "obs_40fd0453df2c932254ecc531786d",
+              "rule_rook-attack",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0,
+            "term": "(Implication (Clear attacker_c17_minimal $_11 orthogonal state_c17_minimal) (Attack attacker_c17_minimal $_11 state_c17_minimal))"
+          },
+          "markers": [
+            [
+              "C16DISJOINT",
+              "false"
+            ],
+            [
+              "C16STRUCTURAL",
+              []
+            ],
+            [
+              "C16STRUCTURAL_REVERSE",
+              [
+                [
+                  [
+                    "Attack",
+                    "attacker_c17_minimal",
+                    "target_c17_minimal",
+                    "state_c17_minimal"
+                  ],
+                  [
+                    "stv",
+                    "1.0",
+                    "0.8184960085207099"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "overlap": [
+            "train_0ed1751293a509f5724e374f",
+            "train_32775846708cef98b81eab9f",
+            "train_37a7eecab23780f2739eb087",
+            "train_3d1482f2966f82eb72a82742",
+            "train_427b1d4bfb5eef6b7478fc2b",
+            "train_42ec2c251fbd80a17c0a4851",
+            "train_44bfb85059c4fdaa07094e84",
+            "train_8df11543b83daaf8a5ee7aeb",
+            "train_a7bd497c9b8e0d818eeeda31",
+            "train_bcc1a8d54745b8aa9e004e1c",
+            "train_c07cd387dbe2e12da6a95222",
+            "train_e7402b843d431ca37d85e3ca"
+          ],
+          "proof": {
+            "bytes": 7017,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/ffc42a06b73572c147690cb6fd2cb5678173f688c3e2e6cffc967dd6d9ff0f2f.json",
+            "sha256": "ffc42a06b73572c147690cb6fd2cb5678173f688c3e2e6cffc967dd6d9ff0f2f"
+          },
+          "right": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0,
+            "term": "(Clear attacker_c17_minimal target_c17_minimal orthogonal state_c17_minimal)"
+          },
+          "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+        },
+        "native_answer": null,
+        "native_classification": "unknown",
+        "scope": "Returned statements revalidated by native operator/guard; scheduler pair attempt not observable",
+        "terminal_partial_present": true
+      },
+      "observed_parent_refs": null,
+      "parent_observability": "Returned selections/retained beliefs and native guard diagnostic; fired-rule parents not exposed",
+      "stages": {
+        "Attack": {
+          "answer": null,
+          "classification": "unknown",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 82149,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/f1cb68072a98d7615e389bcd3a9f20ed50c438525cff3fb3e7e0ebf419ce1942.json",
+            "sha256": "f1cb68072a98d7615e389bcd3a9f20ed50c438525cff3fb3e7e0ebf419ce1942"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/S-AA-native.json",
+            "sha256": "90427c5ee5d471f7138d626d562bdf16712e45dfe9fee70aa0bbacb23bf85bb0"
+          }
+        },
+        "Clear": {
+          "answer": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 83095,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/cd7f1147017d74d060f8bc901cf4c52f01b68d15419fce57c91c21970ae086ae.json",
+            "sha256": "cd7f1147017d74d060f8bc901cf4c52f01b68d15419fce57c91c21970ae086ae"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/S-AA-native.json",
+            "sha256": "90427c5ee5d471f7138d626d562bdf16712e45dfe9fee70aa0bbacb23bf85bb0"
+          }
+        }
+      }
+    },
+    "S-BB": {
+      "diagnostic": {
+        "causes": [
+          "shared training ancestry"
+        ],
+        "clearance_present": true,
+        "diagnostic": {
+          "incomplete": false,
+          "left": {
+            "confidence": 0.9138461538461538,
+            "stamps": [
+              "obs_40fd0453df2c932254ecc531786d",
+              "rule_rook-attack",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0,
+            "term": "(Implication (Clear attacker_c17_minimal $_11 orthogonal state_c17_minimal) (Attack attacker_c17_minimal $_11 state_c17_minimal))"
+          },
+          "markers": [
+            [
+              "C16DISJOINT",
+              "false"
+            ],
+            [
+              "C16STRUCTURAL",
+              []
+            ],
+            [
+              "C16STRUCTURAL_REVERSE",
+              [
+                [
+                  [
+                    "Attack",
+                    "attacker_c17_minimal",
+                    "target_c17_minimal",
+                    "state_c17_minimal"
+                  ],
+                  [
+                    "stv",
+                    "1.0",
+                    "0.8184960085207099"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "overlap": [
+            "train_51053eaf6861562edf60d65f",
+            "train_5e67b0b7f3b7d2755d52dddc",
+            "train_6187dd97c149236909631c65",
+            "train_7d556a070d03251b289fa011",
+            "train_82a42048e143099fc8f7f626",
+            "train_94a0dac9d99c676c5d691502",
+            "train_a23a680fe83763ba57954212",
+            "train_bf4cefe4daa4ef1a2a94a1ff",
+            "train_bfd32b9fe3bf2d57e312693a",
+            "train_c38dca817e149d47717f8115",
+            "train_c39f977d820eecc959e461d3",
+            "train_f884eb2c90ff3179b2f0560c"
+          ],
+          "proof": {
+            "bytes": 7019,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/0c6f73846abebc3848b257582cd58f8edfe722b377ef6acdfffc64aa363f5ce5.json",
+            "sha256": "0c6f73846abebc3848b257582cd58f8edfe722b377ef6acdfffc64aa363f5ce5"
+          },
+          "right": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0,
+            "term": "(Clear attacker_c17_minimal target_c17_minimal orthogonal state_c17_minimal)"
+          },
+          "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+        },
+        "native_answer": null,
+        "native_classification": "unknown",
+        "scope": "Returned statements revalidated by native operator/guard; scheduler pair attempt not observable",
+        "terminal_partial_present": true
+      },
+      "observed_parent_refs": null,
+      "parent_observability": "Returned selections/retained beliefs and native guard diagnostic; fired-rule parents not exposed",
+      "stages": {
+        "Attack": {
+          "answer": null,
+          "classification": "unknown",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 82144,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/44d8482fd071e50cd9c82a10aca79d4666a03fa3f9f21a4647e0e6b4214d1387.json",
+            "sha256": "44d8482fd071e50cd9c82a10aca79d4666a03fa3f9f21a4647e0e6b4214d1387"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/S-BB-native.json",
+            "sha256": "80d34a1c2e8b3e2dd01069cf573339f2bf95b3d6e6f162c59f9013061f302dc7"
+          }
+        },
+        "Clear": {
+          "answer": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c38dca817e149d47717f8115",
+              "train_c39f977d820eecc959e461d3",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 83096,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/de25814f930dff96e86249b342405079c82620460c76250b5febc65ab16e0240.json",
+            "sha256": "de25814f930dff96e86249b342405079c82620460c76250b5febc65ab16e0240"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/S-BB-native.json",
+            "sha256": "80d34a1c2e8b3e2dd01069cf573339f2bf95b3d6e6f162c59f9013061f302dc7"
+          }
+        }
+      }
+    },
+    "historical-shared": {
+      "diagnostic": {
+        "causes": [
+          "shared training ancestry"
+        ],
+        "clearance_present": true,
+        "diagnostic": {
+          "incomplete": false,
+          "left": {
+            "confidence": 0.9075,
+            "stamps": [
+              "obs_0dd313bd3983495fbf9679ccc148",
+              "rule_rook-attack",
+              "train_0d666f4b5c7ce8aea236bc75",
+              "train_21fcbd138a35a2378755a77d",
+              "train_37db720886283ab0540b48f9",
+              "train_5d01c16a8c2b9fa38340065a",
+              "train_603d3d5f1f834f438c3b8e70",
+              "train_7b48cb09bf8ade6fa47ab17a",
+              "train_9d285d4b2cbf565ac33c4604",
+              "train_df4a20b93d37fabbb6fe9fdc",
+              "train_e8befabc824713f65eee24b6",
+              "train_e954f03fc9e9e98028d74a4d",
+              "train_efaee5c0c3e7def4484c4d82"
+            ],
+            "strength": 1.0,
+            "term": "(Implication (Clear entity_e9fb8980616a1c6a2706 $_11 orthogonal variant_7c36089d9e3d954be14fa7d8) (Attack entity_e9fb8980616a1c6a2706 $_11 variant_7c36089d9e3d954be14fa7d8))"
+          },
+          "markers": [
+            [
+              "C16DISJOINT",
+              "false"
+            ],
+            [
+              "C16STRUCTURAL",
+              []
+            ],
+            [
+              "C16STRUCTURAL_REVERSE",
+              [
+                [
+                  [
+                    "Attack",
+                    "entity_e9fb8980616a1c6a2706",
+                    "entity_3a19f98b0f347885ea38",
+                    "variant_7c36089d9e3d954be14fa7d8"
+                  ],
+                  [
+                    "stv",
+                    "1.0",
+                    "0.8128120084615383"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "overlap": [
+            "train_0d666f4b5c7ce8aea236bc75",
+            "train_21fcbd138a35a2378755a77d",
+            "train_37db720886283ab0540b48f9",
+            "train_5d01c16a8c2b9fa38340065a",
+            "train_603d3d5f1f834f438c3b8e70",
+            "train_7b48cb09bf8ade6fa47ab17a",
+            "train_9d285d4b2cbf565ac33c4604",
+            "train_df4a20b93d37fabbb6fe9fdc",
+            "train_e8befabc824713f65eee24b6",
+            "train_e954f03fc9e9e98028d74a4d",
+            "train_efaee5c0c3e7def4484c4d82"
+          ],
+          "proof": {
+            "bytes": 7143,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/b611ac06d921932ec23516264190f5268c2006b332ee45a5c0814ff67b1da7e4.json",
+            "sha256": "b611ac06d921932ec23516264190f5268c2006b332ee45a5c0814ff67b1da7e4"
+          },
+          "right": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_5607dc3ac63766f14b7c554c8ba1",
+              "obs_7a7b3463fa430671c445e235d51a",
+              "obs_c9706e29a9af4f878d9f008a1b12",
+              "rule_clear-two",
+              "train_0d666f4b5c7ce8aea236bc75",
+              "train_21fcbd138a35a2378755a77d",
+              "train_37db720886283ab0540b48f9",
+              "train_5d01c16a8c2b9fa38340065a",
+              "train_603d3d5f1f834f438c3b8e70",
+              "train_7b48cb09bf8ade6fa47ab17a",
+              "train_9d285d4b2cbf565ac33c4604",
+              "train_df4a20b93d37fabbb6fe9fdc",
+              "train_e238939233efd52f15cbcde7",
+              "train_e8befabc824713f65eee24b6",
+              "train_e954f03fc9e9e98028d74a4d",
+              "train_efaee5c0c3e7def4484c4d82"
+            ],
+            "strength": 1.0,
+            "term": "(Clear entity_e9fb8980616a1c6a2706 entity_3a19f98b0f347885ea38 orthogonal variant_7c36089d9e3d954be14fa7d8)"
+          },
+          "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+        },
+        "native_answer": null,
+        "native_classification": "unknown",
+        "scope": "Returned statements revalidated by native operator/guard; scheduler pair attempt not observable",
+        "terminal_partial_present": true
+      },
+      "observed_parent_refs": null,
+      "parent_observability": "Returned selections/retained beliefs and native guard diagnostic; fired-rule parents not exposed",
+      "stages": {
+        "Attack": {
+          "answer": null,
+          "classification": "unknown",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 85028,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/df2f2cfe846de638e87064c9df2b38da4b854dc66a8b367e8935bdaaf52ab883.json",
+            "sha256": "df2f2cfe846de638e87064c9df2b38da4b854dc66a8b367e8935bdaaf52ab883"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/historical-shared-native.json",
+            "sha256": "be3bbcf188169efc398586e0b48883b1a2e242767507db60f37eb7aec7912468"
+          }
+        }
+      }
+    },
+    "overlap-1": {
+      "diagnostic": {
+        "causes": [
+          "shared training ancestry"
+        ],
+        "clearance_present": true,
+        "diagnostic": {
+          "incomplete": false,
+          "left": {
+            "confidence": 0.9138461538461538,
+            "stamps": [
+              "obs_40fd0453df2c932254ecc531786d",
+              "rule_rook-attack",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_6187dd97c149236909631c65",
+              "train_7d556a070d03251b289fa011",
+              "train_82a42048e143099fc8f7f626",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a23a680fe83763ba57954212",
+              "train_bf4cefe4daa4ef1a2a94a1ff",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c38dca817e149d47717f8115",
+              "train_f884eb2c90ff3179b2f0560c"
+            ],
+            "strength": 1.0,
+            "term": "(Implication (Clear attacker_c17_minimal $_11 orthogonal state_c17_minimal) (Attack attacker_c17_minimal $_11 state_c17_minimal))"
+          },
+          "markers": [
+            [
+              "C16DISJOINT",
+              "false"
+            ],
+            [
+              "C16STRUCTURAL",
+              []
+            ],
+            [
+              "C16STRUCTURAL_REVERSE",
+              [
+                [
+                  [
+                    "Attack",
+                    "attacker_c17_minimal",
+                    "target_c17_minimal",
+                    "state_c17_minimal"
+                  ],
+                  [
+                    "stv",
+                    "1.0",
+                    "0.8184960085207099"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "overlap": [
+            "train_44bfb85059c4fdaa07094e84"
+          ],
+          "proof": {
+            "bytes": 7019,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/a3b3690648ba645db873cb939f408432cff113c038d25aef90094da3459f9c63.json",
+            "sha256": "a3b3690648ba645db873cb939f408432cff113c038d25aef90094da3459f9c63"
+          },
+          "right": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0,
+            "term": "(Clear attacker_c17_minimal target_c17_minimal orthogonal state_c17_minimal)"
+          },
+          "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+        },
+        "native_answer": null,
+        "native_classification": "unknown",
+        "scope": "Returned statements revalidated by native operator/guard; scheduler pair attempt not observable",
+        "terminal_partial_present": true
+      },
+      "observed_parent_refs": null,
+      "parent_observability": "Returned selections/retained beliefs and native guard diagnostic; fired-rule parents not exposed",
+      "stages": {
+        "Attack": {
+          "answer": null,
+          "classification": "unknown",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 82143,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/26d9daef33d53163d917bca9f0d91a549175c969f8ecd80bd096ce723afad981.json",
+            "sha256": "26d9daef33d53163d917bca9f0d91a549175c969f8ecd80bd096ce723afad981"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/overlap-1-native.json",
+            "sha256": "b8d70014315c2e110e4379bfd83d576b4bc98e5c23c424b3e3b8047b236f6322"
+          }
+        },
+        "Clear": {
+          "answer": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 83094,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/55ba041a0da2f09176d340d1e3251138a85762720948fadfe277896ffc3d703f.json",
+            "sha256": "55ba041a0da2f09176d340d1e3251138a85762720948fadfe277896ffc3d703f"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/overlap-1-native.json",
+            "sha256": "b8d70014315c2e110e4379bfd83d576b4bc98e5c23c424b3e3b8047b236f6322"
+          }
+        }
+      }
+    },
+    "overlap-6": {
+      "diagnostic": {
+        "causes": [
+          "shared training ancestry"
+        ],
+        "clearance_present": true,
+        "diagnostic": {
+          "incomplete": false,
+          "left": {
+            "confidence": 0.9138461538461538,
+            "stamps": [
+              "obs_40fd0453df2c932254ecc531786d",
+              "rule_rook-attack",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_51053eaf6861562edf60d65f",
+              "train_5e67b0b7f3b7d2755d52dddc",
+              "train_82a42048e143099fc8f7f626",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_94a0dac9d99c676c5d691502",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bfd32b9fe3bf2d57e312693a",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_c38dca817e149d47717f8115"
+            ],
+            "strength": 1.0,
+            "term": "(Implication (Clear attacker_c17_minimal $_11 orthogonal state_c17_minimal) (Attack attacker_c17_minimal $_11 state_c17_minimal))"
+          },
+          "markers": [
+            [
+              "C16DISJOINT",
+              "false"
+            ],
+            [
+              "C16STRUCTURAL",
+              []
+            ],
+            [
+              "C16STRUCTURAL_REVERSE",
+              [
+                [
+                  [
+                    "Attack",
+                    "attacker_c17_minimal",
+                    "target_c17_minimal",
+                    "state_c17_minimal"
+                  ],
+                  [
+                    "stv",
+                    "1.0",
+                    "0.8184960085207099"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "overlap": [
+            "train_37a7eecab23780f2739eb087",
+            "train_3d1482f2966f82eb72a82742",
+            "train_44bfb85059c4fdaa07094e84",
+            "train_8df11543b83daaf8a5ee7aeb",
+            "train_a7bd497c9b8e0d818eeeda31",
+            "train_c07cd387dbe2e12da6a95222"
+          ],
+          "proof": {
+            "bytes": 7019,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/6a491be9bfbd70916c26233c9846327ff634703537f3fb23071b71bc4b590014.json",
+            "sha256": "6a491be9bfbd70916c26233c9846327ff634703537f3fb23071b71bc4b590014"
+          },
+          "right": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0,
+            "term": "(Clear attacker_c17_minimal target_c17_minimal orthogonal state_c17_minimal)"
+          },
+          "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+        },
+        "native_answer": null,
+        "native_classification": "unknown",
+        "scope": "Returned statements revalidated by native operator/guard; scheduler pair attempt not observable",
+        "terminal_partial_present": true
+      },
+      "observed_parent_refs": null,
+      "parent_observability": "Returned selections/retained beliefs and native guard diagnostic; fired-rule parents not exposed",
+      "stages": {
+        "Attack": {
+          "answer": null,
+          "classification": "unknown",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 82143,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/d3bc7bc760548bc2c984894356bdc259f9c5dc21bec13051b127834191d53c15.json",
+            "sha256": "d3bc7bc760548bc2c984894356bdc259f9c5dc21bec13051b127834191d53c15"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/overlap-6-native.json",
+            "sha256": "8e1d2ac344d4764f432114235b22f14d4588c9506e3f07cabee31eea13fbf541"
+          }
+        },
+        "Clear": {
+          "answer": {
+            "confidence": 0.8956606153846153,
+            "stamps": [
+              "obs_3fc801ccd261fe72cad479445866",
+              "obs_84cbb0552836b5832dc8a066b6ae",
+              "obs_986269efa148edca323348dcddfe",
+              "rule_clear-two",
+              "train_0ed1751293a509f5724e374f",
+              "train_32775846708cef98b81eab9f",
+              "train_37a7eecab23780f2739eb087",
+              "train_3d1482f2966f82eb72a82742",
+              "train_427b1d4bfb5eef6b7478fc2b",
+              "train_42ec2c251fbd80a17c0a4851",
+              "train_44bfb85059c4fdaa07094e84",
+              "train_8df11543b83daaf8a5ee7aeb",
+              "train_a7bd497c9b8e0d818eeeda31",
+              "train_bcc1a8d54745b8aa9e004e1c",
+              "train_c07cd387dbe2e12da6a95222",
+              "train_e7402b843d431ca37d85e3ca"
+            ],
+            "strength": 1.0
+          },
+          "classification": "supported-positive",
+          "contrary": null,
+          "exact_channels_and_trace": true,
+          "native": {
+            "bytes": 83095,
+            "path": "/data/pln-chess-cycle21-evidence/anchors/raw/1e2b8c43655d2fae1197fc53d44bf6e45301d7f49648fc78326b0d488508192f.json",
+            "sha256": "1e2b8c43655d2fae1197fc53d44bf6e45301d7f49648fc78326b0d488508192f"
+          },
+          "source": {
+            "path": "artifacts/cycle17/witnesses/overlap-6-native.json",
+            "sha256": "8e1d2ac344d4764f432114235b22f14d4588c9506e3f07cabee31eea13fbf541"
+          }
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "circular-chain": {
+      "answer": {
+        "confidence": 0.99,
+        "stamps": [
+          "obs_audit_origin"
+        ],
+        "strength": 1.0
+      },
+      "budgets": {
+        "beliefs": 512,
+        "steps": 128,
+        "tasks": 256,
+        "timeout": 30
+      },
+      "classification": "supported-positive",
+      "completion": "task queue exhausted",
+      "contrary": null,
+      "incomplete": false,
+      "peak_rss_kib": 21500,
+      "proof": {
+        "bytes": 10276,
+        "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/2510bb2815bd567e3fc8f47167e969f19ef6b6d72e8e78f14b7e459c8f7df7c9.json",
+        "sha256": "2510bb2815bd567e3fc8f47167e969f19ef6b6d72e8e78f14b7e459c8f7df7c9"
+      },
+      "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+      "query": "AuditA",
+      "usage": {
+        "derivation_calls": 1,
+        "derived_statements": 1,
+        "host_grounded_instances": 0,
+        "initial_beliefs": 3,
+        "initial_tasks": 3,
+        "native_processes": 1,
+        "native_schema_instances": "Not completely observable in native trace",
+        "repeated_selected_terms": 1,
+        "retained_beliefs": 5,
+        "retained_tasks": 0,
+        "selected_tasks": 5
+      },
+      "wall_seconds": 1.1416523102670908
+    },
+    "diamond": {
+      "answer": null,
+      "budgets": {
+        "beliefs": 512,
+        "steps": 128,
+        "tasks": 256,
+        "timeout": 30
+      },
+      "classification": "unknown",
+      "completion": "task queue exhausted",
+      "contrary": null,
+      "incomplete": false,
+      "peak_rss_kib": 23812,
+      "proof": {
+        "bytes": 11701,
+        "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/353fb1a02adc6fbd671e184c8f5ce8dd93d2604720913b14d49fa8071266fc35.json",
+        "sha256": "353fb1a02adc6fbd671e184c8f5ce8dd93d2604720913b14d49fa8071266fc35"
+      },
+      "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+      "query": "AuditD",
+      "usage": {
+        "derivation_calls": 1,
+        "derived_statements": 3,
+        "host_grounded_instances": 0,
+        "initial_beliefs": 4,
+        "initial_tasks": 4,
+        "native_processes": 1,
+        "native_schema_instances": "Not completely observable in native trace",
+        "repeated_selected_terms": 0,
+        "retained_beliefs": 7,
+        "retained_tasks": 0,
+        "selected_tasks": 7
+      },
+      "wall_seconds": 0.7457424700260162
+    },
+    "diamond-disjoint-inputs": {
+      "answer": {
+        "confidence": 0.9702989999999999,
+        "stamps": [
+          "obs_audit_b",
+          "obs_audit_c",
+          "rule_audit_join"
+        ],
+        "strength": 1.0
+      },
+      "budgets": {
+        "beliefs": 512,
+        "steps": 128,
+        "tasks": 256,
+        "timeout": 30
+      },
+      "classification": "supported-positive",
+      "completion": "task queue exhausted",
+      "contrary": null,
+      "incomplete": false,
+      "peak_rss_kib": 24960,
+      "proof": {
+        "bytes": 12032,
+        "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/0603e8dcff9fdba908ee50d3f96cf38ddeb0c61aed5f04d3b2b472fd5681c719.json",
+        "sha256": "0603e8dcff9fdba908ee50d3f96cf38ddeb0c61aed5f04d3b2b472fd5681c719"
+      },
+      "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+      "query": "AuditD",
+      "usage": {
+        "derivation_calls": 1,
+        "derived_statements": 2,
+        "host_grounded_instances": 0,
+        "initial_beliefs": 5,
+        "initial_tasks": 5,
+        "native_processes": 1,
+        "native_schema_instances": "Not completely observable in native trace",
+        "repeated_selected_terms": 0,
+        "retained_beliefs": 7,
+        "retained_tasks": 0,
+        "selected_tasks": 7
+      },
+      "wall_seconds": 0.717651030048728
+    },
+    "replayed-input": {
+      "answer": {
+        "confidence": 0.9801,
+        "stamps": [
+          "obs_audit_origin",
+          "rule_audit_ab"
+        ],
+        "strength": 1.0
+      },
+      "budgets": {
+        "beliefs": 512,
+        "steps": 128,
+        "tasks": 256,
+        "timeout": 30
+      },
+      "classification": "supported-positive",
+      "completion": "task queue exhausted",
+      "contrary": null,
+      "incomplete": false,
+      "peak_rss_kib": 21740,
+      "proof": {
+        "bytes": 9376,
+        "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/b26881a063d1649df8ce1f3f7e0e9e1a2b0d460072bf2bc16d7becc89487ec74.json",
+        "sha256": "b26881a063d1649df8ce1f3f7e0e9e1a2b0d460072bf2bc16d7becc89487ec74"
+      },
+      "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+      "query": "AuditB",
+      "usage": {
+        "derivation_calls": 1,
+        "derived_statements": 1,
+        "host_grounded_instances": 0,
+        "initial_beliefs": 3,
+        "initial_tasks": 3,
+        "native_processes": 1,
+        "native_schema_instances": "Not completely observable in native trace",
+        "repeated_selected_terms": 0,
+        "retained_beliefs": 4,
+        "retained_tasks": 0,
+        "selected_tasks": 3
+      },
+      "wall_seconds": 0.7707165721803904
+    },
+    "shared-environment": {
+      "assumption": "Explicit synthetic stamp arrangement, not replacement provenance for real observations",
+      "diagnostic": {
+        "incomplete": false,
+        "left": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "rule_audit_next",
+            "obs_audit_common"
+          ],
+          "strength": 1.0,
+          "term": "(Implication AuditB AuditC)"
+        },
+        "markers": [
+          [
+            "C16DISJOINT",
+            "false"
+          ],
+          [
+            "C16STRUCTURAL",
+            []
+          ],
+          [
+            "C16STRUCTURAL_REVERSE",
+            [
+              [
+                "AuditC",
+                [
+                  "stv",
+                  "1.0",
+                  "0.9801"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "overlap": [
+          "obs_audit_common"
+        ],
+        "proof": {
+          "bytes": 5706,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/66d4b489b8f282a54426f21b8e6cf4ef2a7ea12ad5158030202e8ba3e8134370.json",
+          "sha256": "66d4b489b8f282a54426f21b8e6cf4ef2a7ea12ad5158030202e8ba3e8134370"
+        },
+        "right": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "obs_audit_branch",
+            "obs_audit_common"
+          ],
+          "strength": 1.0,
+          "term": "AuditB"
+        },
+        "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+      },
+      "result": {
+        "answer": null,
+        "budgets": {
+          "beliefs": 128,
+          "steps": 24,
+          "tasks": 64,
+          "timeout": 10.0
+        },
+        "classification": "unknown",
+        "completion": "task queue exhausted",
+        "contrary": null,
+        "incomplete": false,
+        "peak_rss_kib": 24096,
+        "proof": {
+          "bytes": 8537,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/2243efa0aae3a9f6f359803a8b0961ec9f19b021c2c1d81c8e17680393b11693.json",
+          "sha256": "2243efa0aae3a9f6f359803a8b0961ec9f19b021c2c1d81c8e17680393b11693"
+        },
+        "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+        "query": "AuditC",
+        "usage": {
+          "derivation_calls": 1,
+          "derived_statements": 0,
+          "host_grounded_instances": 0,
+          "initial_beliefs": 2,
+          "initial_tasks": 2,
+          "native_processes": 1,
+          "native_schema_instances": "Not completely observable in native trace",
+          "repeated_selected_terms": 0,
+          "retained_beliefs": 2,
+          "retained_tasks": 0,
+          "selected_tasks": 2
+        },
+        "wall_seconds": 1.0500604920089245
+      }
+    },
+    "shared-rule-only": {
+      "assumption": "Explicit synthetic stamp arrangement, not replacement provenance for real observations",
+      "diagnostic": {
+        "incomplete": false,
+        "left": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "rule_audit_next",
+            "rule_audit_reuse"
+          ],
+          "strength": 1.0,
+          "term": "(Implication AuditB AuditC)"
+        },
+        "markers": [
+          [
+            "C16DISJOINT",
+            "false"
+          ],
+          [
+            "C16STRUCTURAL",
+            []
+          ],
+          [
+            "C16STRUCTURAL_REVERSE",
+            [
+              [
+                "AuditC",
+                [
+                  "stv",
+                  "1.0",
+                  "0.9801"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "overlap": [
+          "rule_audit_reuse"
+        ],
+        "proof": {
+          "bytes": 5705,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/9aea5d9d78746635f0418706d016e99e52baa925cfe0baef40db70456309512e.json",
+          "sha256": "9aea5d9d78746635f0418706d016e99e52baa925cfe0baef40db70456309512e"
+        },
+        "right": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "obs_audit_branch",
+            "rule_audit_reuse"
+          ],
+          "strength": 1.0,
+          "term": "AuditB"
+        },
+        "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+      },
+      "result": {
+        "answer": null,
+        "budgets": {
+          "beliefs": 128,
+          "steps": 24,
+          "tasks": 64,
+          "timeout": 10.0
+        },
+        "classification": "unknown",
+        "completion": "task queue exhausted",
+        "contrary": null,
+        "incomplete": false,
+        "peak_rss_kib": 23880,
+        "proof": {
+          "bytes": 8537,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/f6103717923622f919dfacee54afd2353e9960b167b26cc2e3055da0f31d8d27.json",
+          "sha256": "f6103717923622f919dfacee54afd2353e9960b167b26cc2e3055da0f31d8d27"
+        },
+        "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+        "query": "AuditC",
+        "usage": {
+          "derivation_calls": 1,
+          "derived_statements": 0,
+          "host_grounded_instances": 0,
+          "initial_beliefs": 2,
+          "initial_tasks": 2,
+          "native_processes": 1,
+          "native_schema_instances": "Not completely observable in native trace",
+          "repeated_selected_terms": 0,
+          "retained_beliefs": 2,
+          "retained_tasks": 0,
+          "selected_tasks": 2
+        },
+        "wall_seconds": 0.8293350227177143
+      }
+    },
+    "shared-training": {
+      "assumption": "Explicit synthetic stamp arrangement, not replacement provenance for real observations",
+      "diagnostic": {
+        "incomplete": false,
+        "left": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "rule_audit_next",
+            "train_audit_common"
+          ],
+          "strength": 1.0,
+          "term": "(Implication AuditB AuditC)"
+        },
+        "markers": [
+          [
+            "C16DISJOINT",
+            "false"
+          ],
+          [
+            "C16STRUCTURAL",
+            []
+          ],
+          [
+            "C16STRUCTURAL_REVERSE",
+            [
+              [
+                "AuditC",
+                [
+                  "stv",
+                  "1.0",
+                  "0.9801"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "overlap": [
+          "train_audit_common"
+        ],
+        "proof": {
+          "bytes": 5710,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/11d88b5deb3a7c1087f6397e909c1609a807cbe21444ea9f061f5515d738e9b0.json",
+          "sha256": "11d88b5deb3a7c1087f6397e909c1609a807cbe21444ea9f061f5515d738e9b0"
+        },
+        "right": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "obs_audit_branch",
+            "train_audit_common"
+          ],
+          "strength": 1.0,
+          "term": "AuditB"
+        },
+        "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+      },
+      "result": {
+        "answer": null,
+        "budgets": {
+          "beliefs": 128,
+          "steps": 24,
+          "tasks": 64,
+          "timeout": 10.0
+        },
+        "classification": "unknown",
+        "completion": "task queue exhausted",
+        "contrary": null,
+        "incomplete": false,
+        "peak_rss_kib": 23944,
+        "proof": {
+          "bytes": 8565,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/64f6f72020db3b5956aab58f9f081eae94687852bd784bee050b1a8acaee1bde.json",
+          "sha256": "64f6f72020db3b5956aab58f9f081eae94687852bd784bee050b1a8acaee1bde"
+        },
+        "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+        "query": "AuditC",
+        "usage": {
+          "derivation_calls": 1,
+          "derived_statements": 0,
+          "host_grounded_instances": 0,
+          "initial_beliefs": 2,
+          "initial_tasks": 2,
+          "native_processes": 1,
+          "native_schema_instances": "Not completely observable in native trace",
+          "repeated_selected_terms": 0,
+          "retained_beliefs": 2,
+          "retained_tasks": 0,
+          "selected_tasks": 2
+        },
+        "wall_seconds": 1.2564386148005724
+      }
+    },
+    "single-delivery": {
+      "answer": {
+        "confidence": 0.9801,
+        "stamps": [
+          "obs_audit_origin",
+          "rule_audit_ab"
+        ],
+        "strength": 1.0
+      },
+      "budgets": {
+        "beliefs": 512,
+        "steps": 128,
+        "tasks": 256,
+        "timeout": 30
+      },
+      "classification": "supported-positive",
+      "completion": "task queue exhausted",
+      "contrary": null,
+      "incomplete": false,
+      "peak_rss_kib": 21532,
+      "proof": {
+        "bytes": 8883,
+        "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/6932aec7d5c8d674f81a3a423545e4d5a61674839c2fabc00b263ad7685a36a3.json",
+        "sha256": "6932aec7d5c8d674f81a3a423545e4d5a61674839c2fabc00b263ad7685a36a3"
+      },
+      "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+      "query": "AuditB",
+      "usage": {
+        "derivation_calls": 1,
+        "derived_statements": 1,
+        "host_grounded_instances": 0,
+        "initial_beliefs": 2,
+        "initial_tasks": 2,
+        "native_processes": 1,
+        "native_schema_instances": "Not completely observable in native trace",
+        "repeated_selected_terms": 0,
+        "retained_beliefs": 3,
+        "retained_tasks": 0,
+        "selected_tasks": 3
+      },
+      "wall_seconds": 0.8742871563881636
+    },
+    "truly-disjoint": {
+      "assumption": "Explicit synthetic stamp arrangement, not replacement provenance for real observations",
+      "diagnostic": {
+        "incomplete": false,
+        "left": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "rule_audit_next"
+          ],
+          "strength": 1.0,
+          "term": "(Implication AuditB AuditC)"
+        },
+        "markers": [
+          [
+            "C16DISJOINT",
+            "true"
+          ],
+          [
+            "C16STRUCTURAL",
+            []
+          ],
+          [
+            "C16STRUCTURAL_REVERSE",
+            [
+              [
+                "AuditC",
+                [
+                  "stv",
+                  "1.0",
+                  "0.9801"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "overlap": [],
+        "proof": {
+          "bytes": 5670,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/ea231c6fea68a963e45dffbd14980871ee54498584823ab3107e4bbea3b34172.json",
+          "sha256": "ea231c6fea68a963e45dffbd14980871ee54498584823ab3107e4bbea3b34172"
+        },
+        "right": {
+          "ancestry": [],
+          "confidence": 0.99,
+          "origin": "audit-input",
+          "stamps": [
+            "obs_audit_branch"
+          ],
+          "strength": 1.0,
+          "term": "AuditB"
+        },
+        "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+      },
+      "result": {
+        "answer": {
+          "confidence": 0.9801,
+          "stamps": [
+            "obs_audit_branch",
+            "rule_audit_next"
+          ],
+          "strength": 1.0
+        },
+        "budgets": {
+          "beliefs": 128,
+          "steps": 24,
+          "tasks": 64,
+          "timeout": 10.0
+        },
+        "classification": "supported-positive",
+        "completion": "task queue exhausted",
+        "contrary": null,
+        "incomplete": false,
+        "peak_rss_kib": 21708,
+        "proof": {
+          "bytes": 8906,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/dependencies/raw/9c81598ab7c3c9df297e0f4fc5cc1d51cfba9a7b2f257e023698537c2a54bfe3.json",
+          "sha256": "9c81598ab7c3c9df297e0f4fc5cc1d51cfba9a7b2f257e023698537c2a54bfe3"
+        },
+        "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+        "query": "AuditC",
+        "usage": {
+          "derivation_calls": 1,
+          "derived_statements": 1,
+          "host_grounded_instances": 0,
+          "initial_beliefs": 2,
+          "initial_tasks": 2,
+          "native_processes": 1,
+          "native_schema_instances": "Not completely observable in native trace",
+          "repeated_selected_terms": 0,
+          "retained_beliefs": 3,
+          "retained_tasks": 0,
+          "selected_tasks": 3
+        },
+        "wall_seconds": 1.3064603582024574
+      }
+    }
+  },
+  "oracle_disabled": true,
+  "passed": true,
+  "recursive": {
+    "arms": {
+      "F": {
+        "arm": "F",
+        "checkpoint_identity": null,
+        "domain_reason": null,
+        "inference_boundary": "raw facts and entire registered knowledge; no label or clearance oracle",
+        "knowledge_identity": "e0529c97771c436bb58a71b3561ac3cdc2e10f8dd992ac4d6fb3a0186fa2419f",
+        "observation_scope": {
+          "attacker": "attacker_minimal",
+          "attacker_present": true,
+          "cell_roles": {
+            "cell_0": [
+              1,
+              1
+            ],
+            "cell_1": [
+              2,
+              1
+            ],
+            "cell_2": [
+              3,
+              1
+            ],
+            "cell_3": [
+              4,
+              1
+            ]
+          },
+          "fact_origins": [
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_556511cf5ee5222ae0ecbb5ab676",
+              "state": "state_minimal",
+              "term": "(State state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_69366024739619661c2c8d430382",
+              "state": "state_minimal",
+              "term": "(OriginalActor state_minimal white)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_6deb76cd9f9ebbcf8b575e610536",
+              "state": "state_minimal",
+              "term": "(History state_minimal history_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_4f6b363221c51988dfc14c73cb6c",
+              "state": "state_minimal",
+              "term": "(PieceKind attacker_minimal rook state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_ad796249daeffa4b5ff19ef8a83b",
+              "state": "state_minimal",
+              "term": "(Owner attacker_minimal black state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_5e9298eb25085d810052cc25ec78",
+              "state": "state_minimal",
+              "term": "(Occupies attacker_minimal cell_0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_0f756cf350de7157c6f00d9eeb3a",
+              "state": "state_minimal",
+              "term": "(PieceKind target_minimal king state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_f4fc5389d6959f9996852131cca3",
+              "state": "state_minimal",
+              "term": "(Owner target_minimal white state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_45236e7d1b4809c019dc14045c9b",
+              "state": "state_minimal",
+              "term": "(Occupies target_minimal cell_3 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_ec3ee70ff77638da4cbce3fb3875",
+              "state": "state_minimal",
+              "term": "(Occupied cell_0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_e761312fb4f1773f37138db18234",
+              "state": "state_minimal",
+              "term": "(Empty cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_8b8af4f8c49af021b49c2f21bba2",
+              "state": "state_minimal",
+              "term": "(Empty cell_2 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_02994a81e8fe891ea251371f2363",
+              "state": "state_minimal",
+              "term": "(Occupied cell_3 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_6ff99807c95ea5bd366b2443a64e",
+              "state": "state_minimal",
+              "term": "(RelativeOffset attacker_minimal target_minimal 3 0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_a4eba9dc8c509f3bbb18fc18e96a",
+              "state": "state_minimal",
+              "term": "(RayPath attacker_minimal target_minimal (Cons cell_1 (Cons cell_2 Nil)) orthogonal state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_443c6c60fb91a147097df1126f6f",
+              "state": "state_minimal",
+              "term": "(RayMember attacker_minimal target_minimal cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_2df6d4f1581076cfe0bfe468b72c",
+              "state": "state_minimal",
+              "term": "(OrderedRayCell attacker_minimal target_minimal 0 cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_5a5d3157c67a4001b8589173533a",
+              "state": "state_minimal",
+              "term": "(RayMember attacker_minimal target_minimal cell_2 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_d7bf27b64fb5875a4111460319f7",
+              "state": "state_minimal",
+              "term": "(OrderedRayCell attacker_minimal target_minimal 1 cell_2 state_minimal)"
+            }
+          ],
+          "full_scope": false,
+          "history": "history_minimal",
+          "pieces": 2,
+          "relevant_ray_cells": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "root": "root_minimal",
+          "scope_kind": "host-selected dependency neighborhood, not a proof",
+          "selection": "Whole structural endpoint ray and supplied moved piece; independent of occupancy answer and labels",
+          "shape": "orthogonal",
+          "state_id": "state_minimal",
+          "state_identity": "c334d27aac11a214dd15bb4d2d374c169384aae10f33ecfec7874762ce7c035a",
+          "target": "target_minimal",
+          "target_present": true
+        },
+        "proof": {
+          "bytes": 234452,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/c95129fc8a0b7451701e8ca00490db979c07349e8ebcf0e39d968e41f9371c69.json",
+          "sha256": "c95129fc8a0b7451701e8ca00490db979c07349e8ebcf0e39d968e41f9371c69"
+        },
+        "proof_status": "native selected tasks, returned beliefs/stamps; no complete fired-rule tree",
+        "query_domain_valid": true,
+        "stages": {
+          "Attack": {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_4f6b363221c51988dfc14c73cb6c",
+                "obs_8b8af4f8c49af021b49c2f21bba2",
+                "obs_a4eba9dc8c509f3bbb18fc18e96a",
+                "obs_e761312fb4f1773f37138db18234",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "supported-positive",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 44008,
+            "proof": {
+              "bytes": 68550,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/2c681dc778b68e11b33f202e3a687dc419b8ed9673bcc747f315237390996364.json",
+              "sha256": "2c681dc778b68e11b33f202e3a687dc419b8ed9673bcc747f315237390996364"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(Attack attacker_minimal target_minimal state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 18,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 31,
+              "initial_tasks": 31,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 49,
+              "retained_tasks": 0,
+              "selected_tasks": 49
+            },
+            "wall_seconds": 2.7295598164200783
+          },
+          "Clear": {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_8b8af4f8c49af021b49c2f21bba2",
+                "obs_a4eba9dc8c509f3bbb18fc18e96a",
+                "obs_e761312fb4f1773f37138db18234",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "supported-positive",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 36480,
+            "proof": {
+              "bytes": 68174,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/a154b2571cf59926341f0fdecc92eb906436da19482f2cfa4eb815a78a059aec.json",
+              "sha256": "a154b2571cf59926341f0fdecc92eb906436da19482f2cfa4eb815a78a059aec"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(Clear attacker_minimal target_minimal orthogonal state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 18,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 31,
+              "initial_tasks": 31,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 49,
+              "retained_tasks": 0,
+              "selected_tasks": 49
+            },
+            "wall_seconds": 1.714045101776719
+          },
+          "Exposure": {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_0f756cf350de7157c6f00d9eeb3a",
+                "obs_4f6b363221c51988dfc14c73cb6c",
+                "obs_69366024739619661c2c8d430382",
+                "obs_8b8af4f8c49af021b49c2f21bba2",
+                "obs_a4eba9dc8c509f3bbb18fc18e96a",
+                "obs_ad796249daeffa4b5ff19ef8a83b",
+                "obs_e761312fb4f1773f37138db18234",
+                "obs_f4fc5389d6959f9996852131cca3",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "supported-positive",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 43960,
+            "proof": {
+              "bytes": 68885,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/bc32733f5d4940266fef44730847da856595443a4644f4511f484881773307c0.json",
+              "sha256": "bc32733f5d4940266fef44730847da856595443a4644f4511f484881773307c0"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(KingExposed target_minimal white state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 18,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 31,
+              "initial_tasks": 31,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 49,
+              "retained_tasks": 0,
+              "selected_tasks": 49
+            },
+            "wall_seconds": 1.6548911407589912
+          }
+        },
+        "target_semantics": "Occupancy-constrained sliding influence, including friendly destination; not legal capture or move legality"
+      },
+      "F-minus": {
+        "arm": "F-minus",
+        "checkpoint_identity": null,
+        "domain_reason": null,
+        "inference_boundary": "raw facts and entire registered knowledge; no label or clearance oracle",
+        "knowledge_identity": "b083d4a52524ce54c147d8ed76ab533ba14e145faaf275f35f0fac0912529657",
+        "observation_scope": {
+          "attacker": "attacker_minimal",
+          "attacker_present": true,
+          "cell_roles": {
+            "cell_0": [
+              1,
+              1
+            ],
+            "cell_1": [
+              2,
+              1
+            ],
+            "cell_2": [
+              3,
+              1
+            ],
+            "cell_3": [
+              4,
+              1
+            ]
+          },
+          "fact_origins": [
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_556511cf5ee5222ae0ecbb5ab676",
+              "state": "state_minimal",
+              "term": "(State state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_69366024739619661c2c8d430382",
+              "state": "state_minimal",
+              "term": "(OriginalActor state_minimal white)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_6deb76cd9f9ebbcf8b575e610536",
+              "state": "state_minimal",
+              "term": "(History state_minimal history_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_4f6b363221c51988dfc14c73cb6c",
+              "state": "state_minimal",
+              "term": "(PieceKind attacker_minimal rook state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_ad796249daeffa4b5ff19ef8a83b",
+              "state": "state_minimal",
+              "term": "(Owner attacker_minimal black state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_5e9298eb25085d810052cc25ec78",
+              "state": "state_minimal",
+              "term": "(Occupies attacker_minimal cell_0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_0f756cf350de7157c6f00d9eeb3a",
+              "state": "state_minimal",
+              "term": "(PieceKind target_minimal king state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_f4fc5389d6959f9996852131cca3",
+              "state": "state_minimal",
+              "term": "(Owner target_minimal white state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_45236e7d1b4809c019dc14045c9b",
+              "state": "state_minimal",
+              "term": "(Occupies target_minimal cell_3 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_ec3ee70ff77638da4cbce3fb3875",
+              "state": "state_minimal",
+              "term": "(Occupied cell_0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_e761312fb4f1773f37138db18234",
+              "state": "state_minimal",
+              "term": "(Empty cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_8b8af4f8c49af021b49c2f21bba2",
+              "state": "state_minimal",
+              "term": "(Empty cell_2 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_02994a81e8fe891ea251371f2363",
+              "state": "state_minimal",
+              "term": "(Occupied cell_3 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_6ff99807c95ea5bd366b2443a64e",
+              "state": "state_minimal",
+              "term": "(RelativeOffset attacker_minimal target_minimal 3 0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_a4eba9dc8c509f3bbb18fc18e96a",
+              "state": "state_minimal",
+              "term": "(RayPath attacker_minimal target_minimal (Cons cell_1 (Cons cell_2 Nil)) orthogonal state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_443c6c60fb91a147097df1126f6f",
+              "state": "state_minimal",
+              "term": "(RayMember attacker_minimal target_minimal cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_2df6d4f1581076cfe0bfe468b72c",
+              "state": "state_minimal",
+              "term": "(OrderedRayCell attacker_minimal target_minimal 0 cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_5a5d3157c67a4001b8589173533a",
+              "state": "state_minimal",
+              "term": "(RayMember attacker_minimal target_minimal cell_2 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_d7bf27b64fb5875a4111460319f7",
+              "state": "state_minimal",
+              "term": "(OrderedRayCell attacker_minimal target_minimal 1 cell_2 state_minimal)"
+            }
+          ],
+          "full_scope": false,
+          "history": "history_minimal",
+          "pieces": 2,
+          "relevant_ray_cells": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "root": "root_minimal",
+          "scope_kind": "host-selected dependency neighborhood, not a proof",
+          "selection": "Whole structural endpoint ray and supplied moved piece; independent of occupancy answer and labels",
+          "shape": "orthogonal",
+          "state_id": "state_minimal",
+          "state_identity": "c334d27aac11a214dd15bb4d2d374c169384aae10f33ecfec7874762ce7c035a",
+          "target": "target_minimal",
+          "target_present": true
+        },
+        "proof": {
+          "bytes": 205515,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/c48cb3c3369ac3d43fda9b8e3d7371ef9bc3e0813c8dc25c80b90101185732ce.json",
+          "sha256": "c48cb3c3369ac3d43fda9b8e3d7371ef9bc3e0813c8dc25c80b90101185732ce"
+        },
+        "proof_status": "native selected tasks, returned beliefs/stamps; no complete fired-rule tree",
+        "query_domain_valid": true,
+        "stages": {
+          "Attack": {
+            "answer": null,
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "unknown",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 40720,
+            "proof": {
+              "bytes": 59623,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/63c179f0a3722435d6c5593d5c63b24b10ba2e062395052a800b2c191724104f.json",
+              "sha256": "63c179f0a3722435d6c5593d5c63b24b10ba2e062395052a800b2c191724104f"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(Attack attacker_minimal target_minimal state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 13,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 30,
+              "initial_tasks": 30,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 43,
+              "retained_tasks": 0,
+              "selected_tasks": 43
+            },
+            "wall_seconds": 2.08645130507648
+          },
+          "Clear": {
+            "answer": null,
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "unknown",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 40496,
+            "proof": {
+              "bytes": 59361,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/1b03481e8e9c37f6757542a5429418fe2caab4007b02bf565f8cd23b62a4d487.json",
+              "sha256": "1b03481e8e9c37f6757542a5429418fe2caab4007b02bf565f8cd23b62a4d487"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(Clear attacker_minimal target_minimal orthogonal state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 13,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 30,
+              "initial_tasks": 30,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 43,
+              "retained_tasks": 0,
+              "selected_tasks": 43
+            },
+            "wall_seconds": 1.703849595040083
+          },
+          "Exposure": {
+            "answer": null,
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "unknown",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 40564,
+            "proof": {
+              "bytes": 59602,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/994b788b26c0fa2ef9e8239d714670d800d79a75dcddaed257cdff3ad8e3b7a2.json",
+              "sha256": "994b788b26c0fa2ef9e8239d714670d800d79a75dcddaed257cdff3ad8e3b7a2"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(KingExposed target_minimal white state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 13,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 30,
+              "initial_tasks": 30,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 43,
+              "retained_tasks": 0,
+              "selected_tasks": 43
+            },
+            "wall_seconds": 2.322293147444725
+          }
+        },
+        "target_semantics": "Occupancy-constrained sliding influence, including friendly destination; not legal capture or move legality"
+      },
+      "R": {
+        "arm": "R",
+        "checkpoint_identity": null,
+        "domain_reason": null,
+        "inference_boundary": "raw facts and entire registered knowledge; no label or clearance oracle",
+        "knowledge_identity": "b083d4a52524ce54c147d8ed76ab533ba14e145faaf275f35f0fac0912529657",
+        "observation_scope": {
+          "attacker": "attacker_minimal",
+          "attacker_present": true,
+          "cell_roles": {
+            "cell_0": [
+              1,
+              1
+            ],
+            "cell_1": [
+              2,
+              1
+            ],
+            "cell_2": [
+              3,
+              1
+            ],
+            "cell_3": [
+              4,
+              1
+            ]
+          },
+          "fact_origins": [
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_556511cf5ee5222ae0ecbb5ab676",
+              "state": "state_minimal",
+              "term": "(State state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_69366024739619661c2c8d430382",
+              "state": "state_minimal",
+              "term": "(OriginalActor state_minimal white)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_6deb76cd9f9ebbcf8b575e610536",
+              "state": "state_minimal",
+              "term": "(History state_minimal history_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_4f6b363221c51988dfc14c73cb6c",
+              "state": "state_minimal",
+              "term": "(PieceKind attacker_minimal rook state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_ad796249daeffa4b5ff19ef8a83b",
+              "state": "state_minimal",
+              "term": "(Owner attacker_minimal black state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_5e9298eb25085d810052cc25ec78",
+              "state": "state_minimal",
+              "term": "(Occupies attacker_minimal cell_0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_0f756cf350de7157c6f00d9eeb3a",
+              "state": "state_minimal",
+              "term": "(PieceKind target_minimal king state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_f4fc5389d6959f9996852131cca3",
+              "state": "state_minimal",
+              "term": "(Owner target_minimal white state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_45236e7d1b4809c019dc14045c9b",
+              "state": "state_minimal",
+              "term": "(Occupies target_minimal cell_3 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_ec3ee70ff77638da4cbce3fb3875",
+              "state": "state_minimal",
+              "term": "(Occupied cell_0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_e761312fb4f1773f37138db18234",
+              "state": "state_minimal",
+              "term": "(Empty cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_8b8af4f8c49af021b49c2f21bba2",
+              "state": "state_minimal",
+              "term": "(Empty cell_2 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "raw-observation",
+              "stamp": "obs_02994a81e8fe891ea251371f2363",
+              "state": "state_minimal",
+              "term": "(Occupied cell_3 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_6ff99807c95ea5bd366b2443a64e",
+              "state": "state_minimal",
+              "term": "(RelativeOffset attacker_minimal target_minimal 3 0 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_a4eba9dc8c509f3bbb18fc18e96a",
+              "state": "state_minimal",
+              "term": "(RayPath attacker_minimal target_minimal (Cons cell_1 (Cons cell_2 Nil)) orthogonal state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_443c6c60fb91a147097df1126f6f",
+              "state": "state_minimal",
+              "term": "(RayMember attacker_minimal target_minimal cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_2df6d4f1581076cfe0bfe468b72c",
+              "state": "state_minimal",
+              "term": "(OrderedRayCell attacker_minimal target_minimal 0 cell_1 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_5a5d3157c67a4001b8589173533a",
+              "state": "state_minimal",
+              "term": "(RayMember attacker_minimal target_minimal cell_2 state_minimal)"
+            },
+            {
+              "ancestry": "root_minimal",
+              "category": "environmental-observation",
+              "source": "structural-geometry",
+              "stamp": "obs_d7bf27b64fb5875a4111460319f7",
+              "state": "state_minimal",
+              "term": "(OrderedRayCell attacker_minimal target_minimal 1 cell_2 state_minimal)"
+            }
+          ],
+          "full_scope": false,
+          "history": "history_minimal",
+          "pieces": 2,
+          "relevant_ray_cells": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "root": "root_minimal",
+          "scope_kind": "host-selected dependency neighborhood, not a proof",
+          "selection": "Whole structural endpoint ray and supplied moved piece; independent of occupancy answer and labels",
+          "shape": "orthogonal",
+          "state_id": "state_minimal",
+          "state_identity": "c334d27aac11a214dd15bb4d2d374c169384aae10f33ecfec7874762ce7c035a",
+          "target": "target_minimal",
+          "target_present": true
+        },
+        "proof": {
+          "bytes": 205511,
+          "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/bf9e493041d8adb6e15a34ed7189eeb952eaca3867436b8c3dc30f38e59f4a88.json",
+          "sha256": "bf9e493041d8adb6e15a34ed7189eeb952eaca3867436b8c3dc30f38e59f4a88"
+        },
+        "proof_status": "native selected tasks, returned beliefs/stamps; no complete fired-rule tree",
+        "query_domain_valid": true,
+        "stages": {
+          "Attack": {
+            "answer": null,
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "unknown",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 40568,
+            "proof": {
+              "bytes": 59624,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/9d25d7c131dbea9469c0d708888a73c2c131ca50f90d68585e469d396660ef74.json",
+              "sha256": "9d25d7c131dbea9469c0d708888a73c2c131ca50f90d68585e469d396660ef74"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(Attack attacker_minimal target_minimal state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 13,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 30,
+              "initial_tasks": 30,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 43,
+              "retained_tasks": 0,
+              "selected_tasks": 43
+            },
+            "wall_seconds": 2.058719778433442
+          },
+          "Clear": {
+            "answer": null,
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "unknown",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 40572,
+            "proof": {
+              "bytes": 59362,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/8029edbe35559807988be89a20423668a2bbcb93a43ffa1fd28cd1ed25000715.json",
+              "sha256": "8029edbe35559807988be89a20423668a2bbcb93a43ffa1fd28cd1ed25000715"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(Clear attacker_minimal target_minimal orthogonal state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 13,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 30,
+              "initial_tasks": 30,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 43,
+              "retained_tasks": 0,
+              "selected_tasks": 43
+            },
+            "wall_seconds": 1.8080427516251802
+          },
+          "Exposure": {
+            "answer": null,
+            "budgets": {
+              "beliefs": 512,
+              "steps": 128,
+              "tasks": 256,
+              "timeout": 30
+            },
+            "classification": "unknown",
+            "completion": "task queue exhausted",
+            "contrary": null,
+            "incomplete": false,
+            "peak_rss_kib": 40692,
+            "proof": {
+              "bytes": 59602,
+              "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/ad8c060d11e1db8dbb7146641fb59aa14f6b872f8c2f0f66a5be616fd6b21d18.json",
+              "sha256": "ad8c060d11e1db8dbb7146641fb59aa14f6b872f8c2f0f66a5be616fd6b21d18"
+            },
+            "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+            "query": "(KingExposed target_minimal white state_minimal)",
+            "usage": {
+              "derivation_calls": 1,
+              "derived_statements": 13,
+              "host_grounded_instances": 0,
+              "initial_beliefs": 30,
+              "initial_tasks": 30,
+              "native_processes": 1,
+              "native_schema_instances": "Not completely observable in native trace",
+              "repeated_selected_terms": 0,
+              "retained_beliefs": 43,
+              "retained_tasks": 0,
+              "selected_tasks": 43
+            },
+            "wall_seconds": 1.5063217021524906
+          }
+        },
+        "target_semantics": "Occupancy-constrained sliding influence, including friendly destination; not legal capture or move legality"
+      }
+    },
+    "diagnostic": {
+      "incomplete": false,
+      "left": {
+        "confidence": 0.9405,
+        "stamps": [
+          "obs_audit_c1",
+          "rule_extend-empty"
+        ],
+        "strength": 1.0,
+        "term": "(Implication (PathEmpty $_3 audit_state) (PathEmpty (Cons audit_c1 $_3) audit_state))"
+      },
+      "markers": [
+        [
+          "C16DISJOINT",
+          "false"
+        ],
+        [
+          "C16STRUCTURAL",
+          []
+        ],
+        [
+          "C16STRUCTURAL_REVERSE",
+          [
+            [
+              [
+                "PathEmpty",
+                [
+                  "Cons",
+                  "audit_c1",
+                  [
+                    "Cons",
+                    "audit_c2",
+                    "Nil"
+                  ]
+                ],
+                "audit_state"
+              ],
+              [
+                "stv",
+                "1.0",
+                "0.8319101051250001"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "overlap": [
+        "rule_extend-empty"
+      ],
+      "proof": {
+        "bytes": 6004,
+        "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/3af0b243f4e3e2d232509874932e6901c2af3cf584e7a54dd0bbd493c5db24d6.json",
+        "sha256": "3af0b243f4e3e2d232509874932e6901c2af3cf584e7a54dd0bbd493c5db24d6"
+      },
+      "right": {
+        "confidence": 0.88454025,
+        "stamps": [
+          "obs_audit_c2",
+          "obs_audit_state",
+          "rule_empty-tail",
+          "rule_extend-empty"
+        ],
+        "strength": 1.0,
+        "term": "(PathEmpty (Cons audit_c2 Nil) audit_state)"
+      },
+      "scope": "Admissibility and structural witness only; no claim the scheduler attempted this pair"
+    },
+    "first_extension": {
+      "confidence": 0.88454025,
+      "stamps": [
+        "obs_audit_c2",
+        "obs_audit_state",
+        "rule_empty-tail",
+        "rule_extend-empty"
+      ],
+      "strength": 1.0,
+      "term": "(PathEmpty (Cons audit_c2 Nil) audit_state)"
+    },
+    "gate": "Minimal comparison executed before corpus expansion; success is reported separately",
+    "initial_empty_tail": {
+      "confidence": 0.9405,
+      "stamps": [
+        "obs_audit_state",
+        "rule_empty-tail"
+      ],
+      "strength": 1.0,
+      "term": "(PathEmpty Nil audit_state)"
+    },
+    "partial_other_cell": {
+      "confidence": 0.9405,
+      "stamps": [
+        "obs_audit_c1",
+        "rule_extend-empty"
+      ],
+      "strength": 1.0,
+      "term": "(Implication (PathEmpty $_3 audit_state) (PathEmpty (Cons audit_c1 $_3) audit_state))"
+    },
+    "symbolic": {
+      "answer": null,
+      "budgets": {
+        "beliefs": 512,
+        "steps": 128,
+        "tasks": 256,
+        "timeout": 30
+      },
+      "classification": "unknown",
+      "completion": "task queue exhausted",
+      "contrary": null,
+      "incomplete": false,
+      "peak_rss_kib": 24988,
+      "proof": {
+        "bytes": 15393,
+        "path": "/data/pln-chess-cycle21-evidence/anchors/recursive/raw/d06dda436169e3f80c3727a0a901d3f61ec57e5e65918825d1adc44615630ed6.json",
+        "sha256": "d06dda436169e3f80c3727a0a901d3f61ec57e5e65918825d1adc44615630ed6"
+      },
+      "proof_status": "native-selected-tasks-and-returned-evidence-stamps; no reconstructed fired-rule tree",
+      "query": "(PathEmpty (Cons audit_c1 (Cons audit_c2 Nil)) audit_state)",
+      "usage": {
+        "derivation_calls": 1,
+        "derived_statements": 5,
+        "host_grounded_instances": 0,
+        "initial_beliefs": 5,
+        "initial_tasks": 5,
+        "native_processes": 1,
+        "native_schema_instances": "Not completely observable in native trace",
+        "repeated_selected_terms": 0,
+        "retained_beliefs": 10,
+        "retained_tasks": 0,
+        "selected_tasks": 10
+      },
+      "wall_seconds": 0.7661015875637531
+    }
+  },
+  "schema": "cycle19-historical-anchors-v1",
+  "scope": "Exact original inputs and answer/selection/retention parity; reference outputs never passed to native execution"
+}

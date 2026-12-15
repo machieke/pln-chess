@@ -1,0 +1,1679 @@
+{
+  "paired_repetitions": 7,
+  "serving": {
+    "cache_hit": {
+      "median": 0.016249705106019974,
+      "range": [
+        0.015193339437246323,
+        0.018608374521136284
+      ]
+    },
+    "cold_load": {
+      "median": 2.335081059485674,
+      "range": [
+        1.2078178375959396,
+        3.1571364868432283
+      ]
+    },
+    "construct": {
+      "median": 0.0068236831575632095,
+      "range": [
+        0.0065052807331085205,
+        0.022718751803040504
+      ]
+    },
+    "correction_rebuild": {
+      "median": 2.3556967861950397,
+      "range": [
+        1.0018530581146479,
+        3.1387407407164574
+      ]
+    },
+    "resident_read": {
+      "median": 0.03916783072054386,
+      "range": [
+        0.02356468141078949,
+        0.046451687812805176
+      ]
+    },
+    "serialized_restore": {
+      "median": 5.239365227520466,
+      "range": [
+        2.64327060431242,
+        5.745481062680483
+      ]
+    }
+  },
+  "workloads": [
+    {
+      "arm": "F",
+      "case": 0,
+      "l1": {
+        "classifications": [
+          "unknown",
+          "supported-negative"
+        ],
+        "construction": {
+          "median": 0.009448235854506493,
+          "range": [
+            0.0048895180225372314,
+            0.009772315621376038
+          ]
+        },
+        "cpu": {
+          "median": 0.96,
+          "range": [
+            0.62,
+            1.13
+          ]
+        },
+        "derivations": {
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "frames": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "input_bytes": {
+          "median": 12499,
+          "range": [
+            12499,
+            12499
+          ]
+        },
+        "native_wall": {
+          "median": 1.0356186889111996,
+          "range": [
+            0.6307927053421736,
+            2.0479670837521553
+          ]
+        },
+        "output_bytes": {
+          "median": 21773,
+          "range": [
+            21773,
+            21773
+          ]
+        },
+        "parse": {
+          "median": 0.0031262487173080444,
+          "range": [
+            0.002956552430987358,
+            0.0064287129789590836
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.009518494829535484,
+          "range": [
+            0.007754569873213768,
+            0.01817731000483036
+          ]
+        },
+        "policy": "L1",
+        "requested_steps": {
+          "median": 64,
+          "range": [
+            64,
+            64
+          ]
+        },
+        "retained": {
+          "median": 53,
+          "range": [
+            53,
+            53
+          ]
+        },
+        "rss": {
+          "median": 27460,
+          "range": [
+            27444,
+            27616
+          ]
+        },
+        "selected": {
+          "median": 53,
+          "range": [
+            53,
+            53
+          ]
+        },
+        "selectors": {
+          "median": 3,
+          "range": [
+            3,
+            3
+          ]
+        },
+        "starts": {
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "support": 1,
+        "wall": {
+          "median": 1.1126188077032566,
+          "range": [
+            0.6986197289079428,
+            2.2021697741001844
+          ]
+        }
+      },
+      "matched_repetitions": 7,
+      "matched_wall_ratio": 1.072247948720132,
+      "selected": {
+        "classifications": [
+          "unknown",
+          "supported-negative"
+        ],
+        "construction": {
+          "median": 0.009658785536885262,
+          "range": [
+            0.0065898168832063675,
+            0.024373134598135948
+          ]
+        },
+        "cpu": {
+          "median": 1.02,
+          "range": [
+            0.8,
+            1.06
+          ]
+        },
+        "derivations": {
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "frames": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "input_bytes": {
+          "median": 12499,
+          "range": [
+            12499,
+            12499
+          ]
+        },
+        "native_wall": {
+          "median": 1.0666983351111412,
+          "range": [
+            0.8171060644090176,
+            2.51816139370203
+          ]
+        },
+        "output_bytes": {
+          "median": 21773,
+          "range": [
+            21773,
+            21773
+          ]
+        },
+        "parse": {
+          "median": 0.0057437606155872345,
+          "range": [
+            0.005263339728116989,
+            0.016784681007266045
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.0159623846411705,
+          "range": [
+            0.007772142067551613,
+            0.028856078162789345
+          ]
+        },
+        "policy": "P2",
+        "requested_steps": {
+          "median": 64,
+          "range": [
+            64,
+            64
+          ]
+        },
+        "retained": {
+          "median": 53,
+          "range": [
+            53,
+            53
+          ]
+        },
+        "rss": {
+          "median": 27492,
+          "range": [
+            27416,
+            27624
+          ]
+        },
+        "selected": {
+          "median": 53,
+          "range": [
+            53,
+            53
+          ]
+        },
+        "selectors": {
+          "median": 3,
+          "range": [
+            3,
+            3
+          ]
+        },
+        "starts": {
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "support": 1,
+        "wall": {
+          "median": 1.150934148579836,
+          "range": [
+            0.9220982287079096,
+            2.7040056567639112
+          ]
+        }
+      },
+      "workload": 0
+    },
+    {
+      "arm": "D-AB",
+      "case": 30,
+      "l1": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "supported-positive",
+          "supported-positive"
+        ],
+        "construction": {
+          "median": 0.01889314316213131,
+          "range": [
+            0.01687837578356266,
+            0.04351060278713703
+          ]
+        },
+        "cpu": {
+          "median": 2.14,
+          "range": [
+            1.81,
+            2.19
+          ]
+        },
+        "derivations": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "frames": {
+          "median": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "input_bytes": {
+          "median": 26692,
+          "range": [
+            26692,
+            26692
+          ]
+        },
+        "native_wall": {
+          "median": 2.340922512114048,
+          "range": [
+            2.2077686842530966,
+            2.7982537671923637
+          ]
+        },
+        "output_bytes": {
+          "median": 58336,
+          "range": [
+            58336,
+            58336
+          ]
+        },
+        "parse": {
+          "median": 0.012103991582989693,
+          "range": [
+            0.008458958938717842,
+            0.031924108043313026
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.021320765838027,
+          "range": [
+            0.020825592800974846,
+            0.04159632325172424
+          ]
+        },
+        "policy": "L1",
+        "requested_steps": {
+          "median": 128,
+          "range": [
+            128,
+            128
+          ]
+        },
+        "retained": {
+          "median": 97,
+          "range": [
+            97,
+            97
+          ]
+        },
+        "rss": {
+          "median": 27576,
+          "range": [
+            27476,
+            27656
+          ]
+        },
+        "selected": {
+          "median": 97,
+          "range": [
+            97,
+            97
+          ]
+        },
+        "selectors": {
+          "median": 6,
+          "range": [
+            6,
+            6
+          ]
+        },
+        "starts": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "support": 3,
+        "wall": {
+          "median": 2.5084573421627283,
+          "range": [
+            2.393035748973489,
+            3.1041721533983946
+          ]
+        }
+      },
+      "matched_repetitions": 7,
+      "matched_wall_ratio": 0.5730611194503562,
+      "selected": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "supported-positive",
+          "supported-positive"
+        ],
+        "construction": {
+          "median": 0.010321879759430885,
+          "range": [
+            0.0063015855848789215,
+            0.02380133606493473
+          ]
+        },
+        "cpu": {
+          "median": 1.35,
+          "range": [
+            0.91,
+            1.5
+          ]
+        },
+        "derivations": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "frames": {
+          "median": 3,
+          "range": [
+            3,
+            3
+          ]
+        },
+        "input_bytes": {
+          "median": 20369,
+          "range": [
+            20369,
+            20369
+          ]
+        },
+        "native_wall": {
+          "median": 1.4212200976908207,
+          "range": [
+            0.9172206316143274,
+            2.102124013006687
+          ]
+        },
+        "output_bytes": {
+          "median": 76091,
+          "range": [
+            76091,
+            76091
+          ]
+        },
+        "parse": {
+          "median": 0.014746908098459244,
+          "range": [
+            0.010791650041937828,
+            0.05277280882000923
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.021459724754095078,
+          "range": [
+            0.016875270754098892,
+            0.03395518660545349
+          ]
+        },
+        "policy": "P2",
+        "requested_steps": {
+          "median": 128,
+          "range": [
+            128,
+            128
+          ]
+        },
+        "retained": {
+          "median": 80,
+          "range": [
+            80,
+            80
+          ]
+        },
+        "rss": {
+          "median": 36820,
+          "range": [
+            36776,
+            36916
+          ]
+        },
+        "selected": {
+          "median": 80,
+          "range": [
+            80,
+            80
+          ]
+        },
+        "selectors": {
+          "median": 12,
+          "range": [
+            12,
+            12
+          ]
+        },
+        "starts": {
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "support": 3,
+        "wall": {
+          "median": 1.5955460872501135,
+          "range": [
+            1.0248325187712908,
+            2.314264414831996
+          ]
+        }
+      },
+      "workload": 1
+    },
+    {
+      "arm": "S-AA",
+      "case": 2,
+      "l1": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative"
+        ],
+        "construction": {
+          "median": 0.03825540840625763,
+          "range": [
+            0.0318735521286726,
+            0.06368214078247547
+          ]
+        },
+        "cpu": {
+          "median": 4.29,
+          "range": [
+            3.8600000000000003,
+            4.4
+          ]
+        },
+        "derivations": {
+          "median": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "frames": {
+          "median": 8,
+          "range": [
+            8,
+            8
+          ]
+        },
+        "input_bytes": {
+          "median": 59504,
+          "range": [
+            59504,
+            59504
+          ]
+        },
+        "native_wall": {
+          "median": 4.613774914294481,
+          "range": [
+            4.309060171246529,
+            5.413592567667365
+          ]
+        },
+        "output_bytes": {
+          "median": 108194,
+          "range": [
+            108194,
+            108194
+          ]
+        },
+        "parse": {
+          "median": 0.020741350948810577,
+          "range": [
+            0.01820719987154007,
+            0.024543926119804382
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.041512927040457726,
+          "range": [
+            0.036632418632507324,
+            0.07404737919569016
+          ]
+        },
+        "policy": "L1",
+        "requested_steps": {
+          "median": 256,
+          "range": [
+            256,
+            256
+          ]
+        },
+        "retained": {
+          "median": 198,
+          "range": [
+            198,
+            198
+          ]
+        },
+        "rss": {
+          "median": 29512,
+          "range": [
+            29444,
+            29580
+          ]
+        },
+        "selected": {
+          "median": 198,
+          "range": [
+            198,
+            198
+          ]
+        },
+        "selectors": {
+          "median": 12,
+          "range": [
+            12,
+            12
+          ]
+        },
+        "starts": {
+          "median": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "support": 4,
+        "wall": {
+          "median": 5.029819551855326,
+          "range": [
+            4.694165708497167,
+            5.874920800328255
+          ]
+        }
+      },
+      "matched_repetitions": 7,
+      "matched_wall_ratio": 0.7105168369887167,
+      "selected": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative"
+        ],
+        "construction": {
+          "median": 0.027716437354683876,
+          "range": [
+            0.02540913224220276,
+            0.0485328771173954
+          ]
+        },
+        "cpu": {
+          "median": 2.99,
+          "range": [
+            2.3600000000000003,
+            3.15
+          ]
+        },
+        "derivations": {
+          "median": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "frames": {
+          "median": 6,
+          "range": [
+            6,
+            6
+          ]
+        },
+        "input_bytes": {
+          "median": 44960,
+          "range": [
+            44960,
+            44960
+          ]
+        },
+        "native_wall": {
+          "median": 3.3234331719577312,
+          "range": [
+            2.4085713122040033,
+            4.778748977929354
+          ]
+        },
+        "output_bytes": {
+          "median": 131111,
+          "range": [
+            131111,
+            131111
+          ]
+        },
+        "parse": {
+          "median": 0.026272568851709366,
+          "range": [
+            0.024031691253185272,
+            0.057015642523765564
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.04935653321444988,
+          "range": [
+            0.03271957486867905,
+            0.07663470506668091
+          ]
+        },
+        "policy": "P2",
+        "requested_steps": {
+          "median": 256,
+          "range": [
+            256,
+            256
+          ]
+        },
+        "retained": {
+          "median": 151,
+          "range": [
+            151,
+            151
+          ]
+        },
+        "rss": {
+          "median": 36920,
+          "range": [
+            36840,
+            37032
+          ]
+        },
+        "selected": {
+          "median": 151,
+          "range": [
+            151,
+            151
+          ]
+        },
+        "selectors": {
+          "median": 24,
+          "range": [
+            24,
+            24
+          ]
+        },
+        "starts": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "support": 4,
+        "wall": {
+          "median": 3.5737714786082506,
+          "range": [
+            2.6696050502359867,
+            5.199075346812606
+          ]
+        }
+      },
+      "workload": 2
+    },
+    {
+      "arm": "D-AB",
+      "case": 6,
+      "l1": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "supported-positive",
+          "supported-positive",
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative",
+          "supported-positive",
+          "supported-positive"
+        ],
+        "construction": {
+          "median": 0.05401873402297497,
+          "range": [
+            0.04711729474365711,
+            0.07744095288217068
+          ]
+        },
+        "cpu": {
+          "median": 5.07,
+          "range": [
+            4.09,
+            5.44
+          ]
+        },
+        "derivations": {
+          "median": 5,
+          "range": [
+            5,
+            5
+          ]
+        },
+        "frames": {
+          "median": 10,
+          "range": [
+            10,
+            10
+          ]
+        },
+        "input_bytes": {
+          "median": 71535,
+          "range": [
+            71535,
+            71535
+          ]
+        },
+        "native_wall": {
+          "median": 5.63445807248354,
+          "range": [
+            4.185872051864862,
+            7.996624851599336
+          ]
+        },
+        "output_bytes": {
+          "median": 147675,
+          "range": [
+            147675,
+            147675
+          ]
+        },
+        "parse": {
+          "median": 0.02630145289003849,
+          "range": [
+            0.02374194748699665,
+            0.02942456491291523
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.05529647506773472,
+          "range": [
+            0.03950547054409981,
+            0.07797726429998875
+          ]
+        },
+        "policy": "L1",
+        "requested_steps": {
+          "median": 320,
+          "range": [
+            320,
+            320
+          ]
+        },
+        "retained": {
+          "median": 237,
+          "range": [
+            237,
+            237
+          ]
+        },
+        "rss": {
+          "median": 27548,
+          "range": [
+            27464,
+            27624
+          ]
+        },
+        "selected": {
+          "median": 237,
+          "range": [
+            237,
+            237
+          ]
+        },
+        "selectors": {
+          "median": 15,
+          "range": [
+            15,
+            15
+          ]
+        },
+        "starts": {
+          "median": 5,
+          "range": [
+            5,
+            5
+          ]
+        },
+        "support": 7,
+        "wall": {
+          "median": 6.106122525408864,
+          "range": [
+            4.593955526128411,
+            8.728719750419259
+          ]
+        }
+      },
+      "matched_repetitions": 7,
+      "matched_wall_ratio": 0.7850087433403753,
+      "selected": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "supported-positive",
+          "supported-positive",
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative",
+          "supported-positive",
+          "supported-positive"
+        ],
+        "construction": {
+          "median": 0.03736979700624943,
+          "range": [
+            0.03485087864100933,
+            0.06457338482141495
+          ]
+        },
+        "cpu": {
+          "median": 3.71,
+          "range": [
+            3.6100000000000003,
+            4.1
+          ]
+        },
+        "derivations": {
+          "median": 5,
+          "range": [
+            5,
+            5
+          ]
+        },
+        "frames": {
+          "median": 8,
+          "range": [
+            8,
+            8
+          ]
+        },
+        "input_bytes": {
+          "median": 58125,
+          "range": [
+            58125,
+            58125
+          ]
+        },
+        "native_wall": {
+          "median": 4.0930347088724375,
+          "range": [
+            3.6590804886072874,
+            7.347983123734593
+          ]
+        },
+        "output_bytes": {
+          "median": 197950,
+          "range": [
+            197950,
+            197950
+          ]
+        },
+        "parse": {
+          "median": 0.038598936051130295,
+          "range": [
+            0.031032530590891838,
+            0.04391614347696304
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.062024831771850586,
+          "range": [
+            0.050631508231163025,
+            0.10169423557817936
+          ]
+        },
+        "policy": "P2",
+        "requested_steps": {
+          "median": 320,
+          "range": [
+            320,
+            320
+          ]
+        },
+        "retained": {
+          "median": 209,
+          "range": [
+            209,
+            209
+          ]
+        },
+        "rss": {
+          "median": 36964,
+          "range": [
+            36812,
+            37040
+          ]
+        },
+        "selected": {
+          "median": 209,
+          "range": [
+            209,
+            209
+          ]
+        },
+        "selectors": {
+          "median": 27,
+          "range": [
+            27,
+            27
+          ]
+        },
+        "starts": {
+          "median": 3,
+          "range": [
+            3,
+            3
+          ]
+        },
+        "support": 7,
+        "wall": {
+          "median": 4.499306213110685,
+          "range": [
+            4.002089636400342,
+            7.874244287610054
+          ]
+        }
+      },
+      "workload": 3
+    },
+    {
+      "arm": "S-AA",
+      "case": 34,
+      "l1": {
+        "classifications": [
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown"
+        ],
+        "construction": {
+          "median": 0.0860272478312254,
+          "range": [
+            0.072320107370615,
+            0.09727487340569496
+          ]
+        },
+        "cpu": {
+          "median": 7.800000000000001,
+          "range": [
+            7.72,
+            8.450000000000001
+          ]
+        },
+        "derivations": {
+          "median": 8,
+          "range": [
+            8,
+            8
+          ]
+        },
+        "frames": {
+          "median": 16,
+          "range": [
+            16,
+            16
+          ]
+        },
+        "input_bytes": {
+          "median": 103718,
+          "range": [
+            103718,
+            103718
+          ]
+        },
+        "native_wall": {
+          "median": 8.744362810626626,
+          "range": [
+            8.372578540816903,
+            14.005180362612009
+          ]
+        },
+        "output_bytes": {
+          "median": 218934,
+          "range": [
+            218934,
+            218934
+          ]
+        },
+        "parse": {
+          "median": 0.047740012407302856,
+          "range": [
+            0.039270758628845215,
+            0.05286156199872494
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.08832976594567299,
+          "range": [
+            0.06092439033091068,
+            0.10681606456637383
+          ]
+        },
+        "policy": "L1",
+        "requested_steps": {
+          "median": 512,
+          "range": [
+            512,
+            512
+          ]
+        },
+        "retained": {
+          "median": 360,
+          "range": [
+            360,
+            360
+          ]
+        },
+        "rss": {
+          "median": 27560,
+          "range": [
+            27536,
+            27652
+          ]
+        },
+        "selected": {
+          "median": 360,
+          "range": [
+            360,
+            360
+          ]
+        },
+        "selectors": {
+          "median": 24,
+          "range": [
+            24,
+            24
+          ]
+        },
+        "starts": {
+          "median": 8,
+          "range": [
+            8,
+            8
+          ]
+        },
+        "support": 8,
+        "wall": {
+          "median": 9.555020337924361,
+          "range": [
+            9.173634679988027,
+            14.994394892826676
+          ]
+        }
+      },
+      "matched_repetitions": 7,
+      "matched_wall_ratio": 0.6001502211148674,
+      "selected": {
+        "classifications": [
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown",
+          "supported-positive",
+          "unknown"
+        ],
+        "construction": {
+          "median": 0.046212514862418175,
+          "range": [
+            0.041673483327031136,
+            0.05850742198526859
+          ]
+        },
+        "cpu": {
+          "median": 5.1,
+          "range": [
+            4.41,
+            5.49
+          ]
+        },
+        "derivations": {
+          "median": 8,
+          "range": [
+            8,
+            8
+          ]
+        },
+        "frames": {
+          "median": 12,
+          "range": [
+            12,
+            12
+          ]
+        },
+        "input_bytes": {
+          "median": 76378,
+          "range": [
+            76378,
+            76378
+          ]
+        },
+        "native_wall": {
+          "median": 5.493233669549227,
+          "range": [
+            4.533389370888472,
+            8.22584448941052
+          ]
+        },
+        "output_bytes": {
+          "median": 271194,
+          "range": [
+            271194,
+            271194
+          ]
+        },
+        "parse": {
+          "median": 0.04538513347506523,
+          "range": [
+            0.039736250415444374,
+            0.051853686571121216
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.0827303547412157,
+          "range": [
+            0.06892653368413448,
+            0.1171158142387867
+          ]
+        },
+        "policy": "P2",
+        "requested_steps": {
+          "median": 512,
+          "range": [
+            512,
+            512
+          ]
+        },
+        "retained": {
+          "median": 277,
+          "range": [
+            277,
+            277
+          ]
+        },
+        "rss": {
+          "median": 36816,
+          "range": [
+            36752,
+            36820
+          ]
+        },
+        "selected": {
+          "median": 277,
+          "range": [
+            277,
+            277
+          ]
+        },
+        "selectors": {
+          "median": 48,
+          "range": [
+            48,
+            48
+          ]
+        },
+        "starts": {
+          "median": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "support": 8,
+        "wall": {
+          "median": 5.982799775898457,
+          "range": [
+            5.024673847481608,
+            8.826243670657277
+          ]
+        }
+      },
+      "workload": 4
+    },
+    {
+      "arm": "F",
+      "case": 1,
+      "l1": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative"
+        ],
+        "construction": {
+          "median": 0.01796453818678856,
+          "range": [
+            0.014105362817645073,
+            0.04085757024586201
+          ]
+        },
+        "cpu": {
+          "median": 2.01,
+          "range": [
+            1.87,
+            2.12
+          ]
+        },
+        "derivations": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "frames": {
+          "median": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "input_bytes": {
+          "median": 24126,
+          "range": [
+            24126,
+            24126
+          ]
+        },
+        "native_wall": {
+          "median": 2.464009616523981,
+          "range": [
+            1.895887330174446,
+            3.768099995329976
+          ]
+        },
+        "output_bytes": {
+          "median": 42928,
+          "range": [
+            42928,
+            42928
+          ]
+        },
+        "parse": {
+          "median": 0.010978644713759422,
+          "range": [
+            0.008437037467956543,
+            0.015247421339154243
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.0253720972687006,
+          "range": [
+            0.015569746494293213,
+            0.034941624850034714
+          ]
+        },
+        "policy": "L1",
+        "requested_steps": {
+          "median": 128,
+          "range": [
+            128,
+            128
+          ]
+        },
+        "retained": {
+          "median": 104,
+          "range": [
+            104,
+            104
+          ]
+        },
+        "rss": {
+          "median": 27548,
+          "range": [
+            27440,
+            27600
+          ]
+        },
+        "selected": {
+          "median": 104,
+          "range": [
+            104,
+            104
+          ]
+        },
+        "selectors": {
+          "median": 6,
+          "range": [
+            6,
+            6
+          ]
+        },
+        "starts": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "support": 2,
+        "wall": {
+          "median": 2.7016655802726746,
+          "range": [
+            2.050479458644986,
+            4.0018790028989315
+          ]
+        }
+      },
+      "matched_repetitions": 7,
+      "matched_wall_ratio": 0.6453052307220757,
+      "selected": {
+        "classifications": [
+          "unknown",
+          "supported-negative",
+          "unknown",
+          "supported-negative"
+        ],
+        "construction": {
+          "median": 0.011979516595602036,
+          "range": [
+            0.011389702558517456,
+            0.05879504792392254
+          ]
+        },
+        "cpu": {
+          "median": 1.34,
+          "range": [
+            1.31,
+            1.37
+          ]
+        },
+        "derivations": {
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "frames": {
+          "median": 3,
+          "range": [
+            3,
+            3
+          ]
+        },
+        "input_bytes": {
+          "median": 18755,
+          "range": [
+            18755,
+            18755
+          ]
+        },
+        "native_wall": {
+          "median": 1.504917211830616,
+          "range": [
+            1.3494810089468956,
+            1.760687479749322
+          ]
+        },
+        "output_bytes": {
+          "median": 50017,
+          "range": [
+            50017,
+            50017
+          ]
+        },
+        "parse": {
+          "median": 0.012305330485105515,
+          "range": [
+            0.010221315547823906,
+            0.012456350028514862
+          ]
+        },
+        "pending": {
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "persist": {
+          "median": 0.0187071505934,
+          "range": [
+            0.01652911677956581,
+            0.02411980926990509
+          ]
+        },
+        "policy": "P2",
+        "requested_steps": {
+          "median": 128,
+          "range": [
+            128,
+            128
+          ]
+        },
+        "retained": {
+          "median": 74,
+          "range": [
+            74,
+            74
+          ]
+        },
+        "rss": {
+          "median": 35752,
+          "range": [
+            35660,
+            35820
+          ]
+        },
+        "selected": {
+          "median": 74,
+          "range": [
+            74,
+            74
+          ]
+        },
+        "selectors": {
+          "median": 12,
+          "range": [
+            12,
+            12
+          ]
+        },
+        "starts": {
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "support": 2,
+        "wall": {
+          "median": 1.6522844657301903,
+          "range": [
+            1.4672340601682663,
+            1.909648658707738
+          ]
+        }
+      },
+      "workload": 5
+    }
+  ]
+}
