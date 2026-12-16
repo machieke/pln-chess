@@ -1,5 +1,6 @@
 """Versioned partitions over the existing generation-safe native Owner."""
 
+from contextlib import contextmanager
 from dataclasses import dataclass, asdict
 from threading import RLock, Lock
 from pln_chess.common import digest, read_json
@@ -24,6 +25,12 @@ class Group:
     owner: Owner
     scope: object
     initial_queries: list
+    entry: object
+    operations: int = 0
+
+    def alive(self):
+        process = self.entry.live.proc
+        return process is not None and process.poll() is None
 
 
 class Workspaces:
@@ -37,6 +44,24 @@ class Workspaces:
         self.epoch = 0
         self.partition = None
         self.closed = False
+        self.retiring = []
+
+    def _retire(self, groups):
+        for group in groups:
+            group.owner.close()
+            if group.entry.live.proc is not None:
+                self.retiring.append(group.entry)
+
+    def _make_room(self, active):
+        # A retired pipe may still be unwinding a native call. Count it until
+        # its process closes, including across successive rapid replacements.
+        self.retiring = [
+            entry for entry in self.retiring if entry.live.proc is not None
+        ]
+        while active + len(self.retiring) >= 4:
+            entry = self.retiring.pop(0)
+            with entry.request:
+                entry.live.close()
 
     def replace(
         self,
@@ -72,28 +97,35 @@ class Workspaces:
             with self.lock:
                 if self.closed:
                     raise ValueError("Partition owner is closed")
-                if self.partition == pid:
+                if self.partition == pid and all(
+                    g.alive() for g in self.active.values()
+                ):
                     return self.tickets()
                 self.epoch += 1
                 self.partition = None
                 previous = self.active
+                # A call leased under the old epoch can still publish inside
+                # its native Owner. Rebuild that group even if its key matches.
+                kept = {
+                    k: v
+                    for k, v in previous.items()
+                    if k in specs and not v.operations and v.alive()
+                }
                 self.active = {}
-            kept = {k: v for k, v in previous.items() if k in specs}
-            for k, entry in previous.items():
-                if k not in kept:
-                    entry.owner.close()
+            self._retire(v for k, v in previous.items() if k not in kept)
             try:
                 for k, (scope, qs) in specs.items():
                     if k in kept:
                         continue
+                    self._make_room(len(kept))
                     owner = Owner(self.meter, self.hook)
-                    kept[k] = Group(owner, scope, qs)
                     native = owner.replace(
                         {k: scope.workspace},
                         steps=steps,
                         caps=caps,
                         initial_queries={k: qs},
                     )[k]
+                    kept[k] = Group(owner, scope, qs, owner.current[k])
                     with self.lock:
                         self.history[native.snapshot] = owner.history[native.snapshot]
                 with self.lock:
@@ -101,8 +133,7 @@ class Workspaces:
                     self.partition = pid
                     return self.tickets()
             except BaseException:
-                for entry in kept.values():
-                    entry.owner.close()
+                self._retire(kept.values())
                 raise
 
     def tickets(self):
@@ -129,23 +160,32 @@ class Workspaces:
             raise Stale("Obsolete prefix")
         return group
 
+    @contextmanager
+    def _operation(self, ticket):
+        with self.lock:
+            group = self._checked(ticket)
+            group.operations += 1
+        try:
+            yield group
+        finally:
+            with self.lock:
+                group.operations -= 1
+
     def read(self, t, queries):
-        with self.lock:
-            g = self._checked(t)
-        rows, hit = g.owner.read(t.native, queries)
-        with self.lock:
-            self._checked(t)
-            return rows, hit
+        with self._operation(t) as g:
+            rows, hit = g.owner.read(t.native, queries)
+            with self.lock:
+                self._checked(t)
+                return rows, hit
 
     def advance(self, t, steps=64):
-        with self.lock:
-            g = self._checked(t)
-        new = g.owner.advance(t.native, g.scope.workspace.queries, steps)
-        with self.lock:
-            if (self.partition, self.epoch) != (t.partition, t.epoch):
-                raise Stale("Advanced a retired partition")
-            self.history[new.snapshot] = g.owner.history[new.snapshot]
-            return ScopedTicket(self.partition, self.epoch, t.group, new)
+        with self._operation(t) as g:
+            new = g.owner.advance(t.native, g.scope.workspace.queries, steps)
+            with self.lock:
+                if (self.partition, self.epoch) != (t.partition, t.epoch):
+                    raise Stale("Advanced a retired partition")
+                self.history[new.snapshot] = g.owner.history[new.snapshot]
+                return ScopedTicket(self.partition, self.epoch, t.group, new)
 
     def capture(self, t):
         """Return the exact native derivation frame and validated snapshot at this ticket."""

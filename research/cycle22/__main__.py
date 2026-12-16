@@ -66,6 +66,7 @@ def compact(out, meter):
             for k, v in c["examples"].items()
         },
         lifecycle=life["passed"],
+        retained_pair_race=life["evidence"]["retained_pair_race"]["native_stdout"],
         live_stdout=[
             digest(f["stdout"])
             for f in read_json(out / "lifecycle/derived-frames.json")

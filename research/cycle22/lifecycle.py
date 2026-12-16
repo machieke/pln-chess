@@ -12,6 +12,50 @@ from .baseline import ART
 from .resident import Workspaces
 
 
+def regroup_in_flight(state, meter):
+    """An old advance must not update a retained pair in a new partition."""
+    original = [("a", "k"), ("a", "x"), ("b", "k")]
+    entered, release = Event(), Event()
+    with Workspaces(meter) as host, ThreadPoolExecutor(1) as pool:
+        old = host.replace(state, original, steps=1)[0]
+
+        def dispatched(event, native):
+            if event == "native-dispatched" and native == old.native:
+                entered.set()
+                if not release.wait(25):
+                    raise TimeoutError("In-flight regroup gate")
+
+        host.active[old.group].owner.hook = dispatched
+        job = pool.submit(host.advance, old, 48)
+        try:
+            assert entered.wait(12)
+            fresh = host.replace(state, [*original, ("b", "x")], steps=1)[0]
+        finally:
+            release.set()
+        try:
+            job.result()
+        except Stale:
+            pass
+        else:
+            raise AssertionError("Obsolete group advance published")
+        assert (
+            old.group == fresh.group
+            and old.native.session != fresh.native.session
+            and host.tickets()[0] == fresh
+        )
+        scope, s, frame = host.capture(fresh)
+        assert s["selected_steps"] == 1
+        return dict(
+            previous=asdict(old),
+            published=asdict(fresh),
+            current=asdict(host.tickets()[0]),
+            rays=scope.workspace.rays,
+            native_prefix=s["selected_steps"],
+            native_stdout=digest(frame["stdout"]),
+            stale_rejected=True,
+        )
+
+
 def run(out, meter):
     root = next(
         r
@@ -181,6 +225,7 @@ def run(out, meter):
         restored = clean.restore(p, historic_id, t.native.snapshot, [query])
         assert restored[0]["answer"] == first[0]["answer"]
         evidence["restore"] = dict(snapshot=t.native.snapshot, readout=restored[0])
+    evidence["retained_pair_race"] = regroup_in_flight(s, meter)
     record(out / "derived-frames.json", frames)
     return record(out / "verified.json", dict(passed=True, evidence=evidence))
 

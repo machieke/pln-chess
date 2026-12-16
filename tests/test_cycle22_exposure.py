@@ -70,3 +70,51 @@ def test_native_partition_history_and_roles(state, tmp_path):
             host.historic(t.native.snapshot, [exposed])[0]["answer"]
             == rows[0]["answer"]
         )
+
+
+def test_regroup_during_advance_cannot_publish_into_retained_pair(state, tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Event
+
+    meter = Meter(
+        Path(os.environ.get("C22_TEST_METER", tmp_path / "meter")), "verify-c22-regroup"
+    )
+    original = [("a", "k"), ("a", "x"), ("b", "k")]
+    entered, release = Event(), Event()
+    with Workspaces(meter) as host, ThreadPoolExecutor(1) as pool:
+        ticket = host.replace(state, original, steps=1)[0]
+
+        def dispatched(event, native):
+            if event == "native-dispatched" and native == ticket.native:
+                entered.set()
+                if not release.wait(25):
+                    raise TimeoutError("Regrouping synchronization")
+
+        host.active[ticket.group].owner.hook = dispatched
+        running = pool.submit(host.advance, ticket, 48)
+        try:
+            assert entered.wait(10)
+            published = host.replace(state, [*original, ("b", "x")], steps=1)[0]
+        finally:
+            release.set()
+        with pytest.raises(Stale):
+            running.result()
+        current = host.tickets()[0]
+        assert current == published
+        assert current.native.session != ticket.native.session
+        assert host.capture(current)[1]["selected_steps"] == 1
+        host.export(current.native.snapshot, tmp_path / "current.json")
+
+
+def test_replacing_same_inputs_reopens_dead_group(state, tmp_path):
+    meter = Meter(
+        Path(os.environ.get("C22_TEST_METER", tmp_path / "meter")), "verify-c22-restart"
+    )
+    with Workspaces(meter) as host:
+        (old,) = host.replace(state, [("b", "k")])
+        host.active[old.group].entry.live.close()
+        (fresh,) = host.replace(state, [("b", "k")])
+        assert old.group == fresh.group and fresh.native.session != old.native.session
+        assert host.result(fresh)["records"][-1]["answer"]
+        with pytest.raises(Stale):
+            host.read(old, [f"(State {state['id']})"])
