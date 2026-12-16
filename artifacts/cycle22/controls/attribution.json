@@ -1,0 +1,2344 @@
+{
+  "after": "after_1b0bacde82dce03cb5384ac0",
+  "before": "state_development_mixed",
+  "checks": {
+    "after_both_open": true,
+    "blocked_source": true,
+    "both_withheld": true,
+    "last_support_removed": true,
+    "open_source": true,
+    "role_and_input_controls": true,
+    "shared": true,
+    "surviving_other": true,
+    "symmetry": true
+  },
+  "examples": {
+    "irrelevant-ray": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "a",
+            "x"
+          ]
+        ],
+        "receipt": "f1ce6dfacbaa73a1fed018ecb6817b832bf7a821c0b8c3c48cfe2644e5321811",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_3dbe1b57899630cd601f4d40bb8a",
+                "obs_6d602c0412128b271bbdd7b66658",
+                "obs_f784f80f4a53d828b9a39920a69c",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "x",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_374d5a24176d33ab81fae71c orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_3dbe1b57899630cd601f4d40bb8a",
+                "obs_6d602c0412128b271bbdd7b66658",
+                "obs_7f53255b903f1d56b7c15c5d2d3d",
+                "obs_f784f80f4a53d828b9a39920a69c",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "a",
+            "target": "x",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_374d5a24176d33ab81fae71c state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "82092c860cb7b65b20812b3dc044c1790070b57d72e8b11efa950a507d3216d9",
+        "snapshot": "ff897e23a41dafbd6e7cb05fa5b8bc714f0fc460a57ccc50bdeaacbcbf221e9d"
+      },
+      {
+        "rays": [
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "f98bd62dc5bc4dc7a3f365fe9d6f1f226ecfb7f60ea7fb466d1afc68789f2b48",
+        "records": [
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "892e7253a8cb17cbaf49863f982b3a092d975b6ae6f597d93b12e286a9e9485f",
+        "snapshot": "e9bbcf942586cee0ebfd8e665306420fe53aaf04a2aac52b9d372984735b5b7d"
+      }
+    ],
+    "missing-actor": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "bbe83668a9afe0bac784f75e5342fb8c0f58168cfc25bbb0e77443dda0d5079f",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "ec08940bf20561623355eb5dcb5f250aa83179e59df5a6ae3038574a610c1976",
+        "snapshot": "c67e171ee45d6e8b6462da5b640ec315a37678cd3f35f49b9dfd3aa09ff80e69"
+      }
+    ],
+    "missing-owner": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "8d07070fd39825cb7abb50941ed5d8162690111332730bb765cc3a3c6e86d3e5",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "cfc591cba8456e4a53c2e7c0a3f89bc4e0a914a34cd213b9fb4863322eb902bd",
+        "snapshot": "3c7d98a2e9acbf73ea359b7d580971a832b668bfa8e0377b07be4e6253917c5d"
+      }
+    ],
+    "mixed": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "45e2ce8fdfdb8922ff5cbc45e678244b41c9e72f1d02e90bf9919a4d3c680d62",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "fa5b1d11d929b5d1c14e0352aa9cc4d11c612fbc214b277f3d6cc19bbbf18ea5",
+        "snapshot": "0cc7fe01826bf323def6e08a454cc29238a98958472ac7787edb96cfcfb1fa17"
+      }
+    ],
+    "nonking": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "65fccbbab98952f8d80af6485ef7655c18349c3d58806b72a440c73db02ba7f9",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_3b5b5cbb0f8dcd1eef5ddadd p_510cf1b380428235e5efc413 orthogonal state_fb9c4ae347ea5551fa445f96)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_c19ca2d17d2b98945f261a362f4e",
+                "obs_d3e940b7af81bd4eaa3f22f2367d",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_3b5b5cbb0f8dcd1eef5ddadd p_510cf1b380428235e5efc413 state_fb9c4ae347ea5551fa445f96)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_3b5b5cbb0f8dcd1eef5ddadd p_510cf1b380428235e5efc413 state_fb9c4ae347ea5551fa445f96) (KingExposed p_510cf1b380428235e5efc413 white state_fb9c4ae347ea5551fa445f96))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_82049ee38357d5e69c6e40d3c993",
+                "obs_da9f7da43fd9a6ea5e0e2227b28e",
+                "obs_fcc76d6f8062366061962b610d2a",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_c037a3f61facb62127d6ec72 p_510cf1b380428235e5efc413 orthogonal state_fb9c4ae347ea5551fa445f96)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_2d447ae733260e2d00c98e6d5568",
+                "obs_82049ee38357d5e69c6e40d3c993",
+                "obs_da9f7da43fd9a6ea5e0e2227b28e",
+                "obs_fcc76d6f8062366061962b610d2a",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_c037a3f61facb62127d6ec72 p_510cf1b380428235e5efc413 state_fb9c4ae347ea5551fa445f96)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_c037a3f61facb62127d6ec72 p_510cf1b380428235e5efc413 state_fb9c4ae347ea5551fa445f96) (KingExposed p_510cf1b380428235e5efc413 white state_fb9c4ae347ea5551fa445f96))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_510cf1b380428235e5efc413 white state_fb9c4ae347ea5551fa445f96)"
+          }
+        ],
+        "scope": "12cbdce36229bc30baf591549a3bed73c4ce481b27f41c521e55c4f0b1418c11",
+        "snapshot": "ff5d063074e351e522e1c40af70c34adf023c80da23febebbe8cdbeb691f2708"
+      }
+    ],
+    "partial-path": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "39320e15fba6e6fb006860c683e1f5ee8d1cfae5c5fbf0e4b6b476d3d316225f",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_ee8df23171a157fe89028759 p_5a84c27ccf21c12da0bfb241 orthogonal state_61591ff28422030f725e8dad)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_d79b8ee6755a89eb650304badfdb",
+                "obs_dda97719afa52edb0881f7b57b11",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_ee8df23171a157fe89028759 p_5a84c27ccf21c12da0bfb241 state_61591ff28422030f725e8dad)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_4f6a86974b34ace7b64b1e3ac8ea",
+                "obs_5f1ae58b5b31864e0d886fcc2684",
+                "obs_9f6431e6b7af3efaed8c933a350e",
+                "obs_c8f3d1de2629f0628b96e3035c10",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_ee8df23171a157fe89028759 p_5a84c27ccf21c12da0bfb241 state_61591ff28422030f725e8dad) (KingExposed p_5a84c27ccf21c12da0bfb241 white state_61591ff28422030f725e8dad))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_b79e7bd82d30b0712f5a9d27 p_5a84c27ccf21c12da0bfb241 orthogonal state_61591ff28422030f725e8dad)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_b79e7bd82d30b0712f5a9d27 p_5a84c27ccf21c12da0bfb241 state_61591ff28422030f725e8dad)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_5f1ae58b5b31864e0d886fcc2684",
+                "obs_9f6431e6b7af3efaed8c933a350e",
+                "obs_bfe70c7edad2b1d65f2e8b99ce82",
+                "obs_c8f3d1de2629f0628b96e3035c10",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_b79e7bd82d30b0712f5a9d27 p_5a84c27ccf21c12da0bfb241 state_61591ff28422030f725e8dad) (KingExposed p_5a84c27ccf21c12da0bfb241 white state_61591ff28422030f725e8dad))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_5a84c27ccf21c12da0bfb241 white state_61591ff28422030f725e8dad)"
+          }
+        ],
+        "scope": "9ceec8fca65c7300480b077a3841ac72b4d1cf86f8ad8db006a776be85694ba3",
+        "snapshot": "63ae09e343e29e7f615b23495343d5386a0c7638ddb5061f3b8d849740bbaf8d"
+      }
+    ],
+    "reflected": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "d2e0791d30f32e7a9c347a69289ba37f57fa1c2841428ef5ede7c63aec93f6c4",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_fce437d1a7281700966de1d0 p_d40ca084c420c4d5ddf77950 orthogonal state_0a42c65885eefe4be1df5661)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_52913ed4487f917ab789b6c3935a",
+                "obs_bdb4977a71b8ef86049c05ee502c",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_fce437d1a7281700966de1d0 p_d40ca084c420c4d5ddf77950 state_0a42c65885eefe4be1df5661)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_1a263d355404d0d6cb0101d38eee",
+                "obs_2ece068ce849323e270889afc1e4",
+                "obs_c335f3d404f19d189f7f64d52676",
+                "obs_c45bfa071447e119d4f1a6bc6df3",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_fce437d1a7281700966de1d0 p_d40ca084c420c4d5ddf77950 state_0a42c65885eefe4be1df5661) (KingExposed p_d40ca084c420c4d5ddf77950 white state_0a42c65885eefe4be1df5661))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_336d29b3cdaec44e811f5bdb74da",
+                "obs_7f33175752d98c1f36a1ec946100",
+                "obs_d7805ec2168f534745ff00b8fc31",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_29e9c41385dcdb68108608a5 p_d40ca084c420c4d5ddf77950 orthogonal state_0a42c65885eefe4be1df5661)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_336d29b3cdaec44e811f5bdb74da",
+                "obs_7f33175752d98c1f36a1ec946100",
+                "obs_977b22ead818e0cdde05824316f5",
+                "obs_d7805ec2168f534745ff00b8fc31",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_29e9c41385dcdb68108608a5 p_d40ca084c420c4d5ddf77950 state_0a42c65885eefe4be1df5661)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_1a263d355404d0d6cb0101d38eee",
+                "obs_2ece068ce849323e270889afc1e4",
+                "obs_c45bfa071447e119d4f1a6bc6df3",
+                "obs_c5c8a974a28a0b2c2bcc545fc75b",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_29e9c41385dcdb68108608a5 p_d40ca084c420c4d5ddf77950 state_0a42c65885eefe4be1df5661) (KingExposed p_d40ca084c420c4d5ddf77950 white state_0a42c65885eefe4be1df5661))"
+          },
+          {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_1a263d355404d0d6cb0101d38eee",
+                "obs_2ece068ce849323e270889afc1e4",
+                "obs_336d29b3cdaec44e811f5bdb74da",
+                "obs_7f33175752d98c1f36a1ec946100",
+                "obs_977b22ead818e0cdde05824316f5",
+                "obs_c45bfa071447e119d4f1a6bc6df3",
+                "obs_c5c8a974a28a0b2c2bcc545fc75b",
+                "obs_d7805ec2168f534745ff00b8fc31",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_d40ca084c420c4d5ddf77950 white state_0a42c65885eefe4be1df5661)"
+          }
+        ],
+        "scope": "460797bcebcd23d40d96f2d7fb16ff8b544ff5fe48350a41b5514575fcf1670f",
+        "snapshot": "301ff3d6c7e695f6d539ed494130af089ad545d992c397af169b99f3204359ee"
+      }
+    ],
+    "remove-piece": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ]
+        ],
+        "receipt": "376b57c4fe1857d43d3147b34af647bb61c2984c4bfd41ff4774e749724b5ffd",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_b4587af67e65c6d4a53ecf68 p_95407db76d9f252a0aa5fdda orthogonal state_df84d9bb20d65e1a7b1d826a)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_1f63dbdf39a6474af06f9adb006e",
+                "obs_48c93344270f4e7bf3a2a136f4ed",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_b4587af67e65c6d4a53ecf68 p_95407db76d9f252a0aa5fdda state_df84d9bb20d65e1a7b1d826a)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_4df934f05e6968f2159584e0e4e1",
+                "obs_6af4744c5c5235a65643967c60c1",
+                "obs_8bcd5198efbec88e4297f8ecf944",
+                "obs_ebe68dc5e50cddeb65ee0ad72638",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_b4587af67e65c6d4a53ecf68 p_95407db76d9f252a0aa5fdda state_df84d9bb20d65e1a7b1d826a) (KingExposed p_95407db76d9f252a0aa5fdda white state_df84d9bb20d65e1a7b1d826a))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_95407db76d9f252a0aa5fdda white state_df84d9bb20d65e1a7b1d826a)"
+          }
+        ],
+        "scope": "bc44bb22e1e488d7b3618b690ee583824edaa6f61ecd23b89cf78a3239678b4f",
+        "snapshot": "9acfa4281a0305a83edb791a15c5f34771adc1ac237d928c1ed06cfc7d35a3d3"
+      }
+    ],
+    "renamed": [
+      {
+        "rays": [
+          [
+            "n_ac8d8342bbb2362d13f0",
+            "n_37664d5895f78758ec8e"
+          ],
+          [
+            "n_c100f95c1913f9c72fc1",
+            "n_37664d5895f78758ec8e"
+          ]
+        ],
+        "receipt": "43ea7237ed60122a9cefb5cd007303d627a42487963fef39e55441437e483a42",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "n_ac8d8342bbb2362d13f0",
+            "target": "n_37664d5895f78758ec8e",
+            "term": "(Clear p_200a0423e83434040f1889db p_c022b7d74be440fd4e7225ac orthogonal state_6815967e48c252595503416a)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_00b124e2f2ae0978dcfb2826290d",
+                "obs_40f4ed4b961e46efd61acf602b76",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "n_ac8d8342bbb2362d13f0",
+            "target": "n_37664d5895f78758ec8e",
+            "term": "(Attack p_200a0423e83434040f1889db p_c022b7d74be440fd4e7225ac state_6815967e48c252595503416a)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2d9e21aa6390a019e90616785fdc",
+                "obs_5e884a17f9b4fb4b11156962d9f6",
+                "obs_a46a7bf001c612242b15436e89da",
+                "obs_fca061c250d1058ef75502078e71",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "n_ac8d8342bbb2362d13f0",
+            "target": "n_37664d5895f78758ec8e",
+            "term": "(Implication (Attack p_200a0423e83434040f1889db p_c022b7d74be440fd4e7225ac state_6815967e48c252595503416a) (KingExposed p_c022b7d74be440fd4e7225ac white state_6815967e48c252595503416a))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_5de4709ac16094ac0456b87fda95",
+                "obs_a65e0c932ff55822e8442ba9468a",
+                "obs_ed3b5ddff44a497ed3d449ce7cdb",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "n_c100f95c1913f9c72fc1",
+            "target": "n_37664d5895f78758ec8e",
+            "term": "(Clear p_051d0edc6cdbfe0683930dc8 p_c022b7d74be440fd4e7225ac orthogonal state_6815967e48c252595503416a)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5de4709ac16094ac0456b87fda95",
+                "obs_a65e0c932ff55822e8442ba9468a",
+                "obs_ed3b5ddff44a497ed3d449ce7cdb",
+                "obs_f27db64686b40a0c133589a44425",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "n_c100f95c1913f9c72fc1",
+            "target": "n_37664d5895f78758ec8e",
+            "term": "(Attack p_051d0edc6cdbfe0683930dc8 p_c022b7d74be440fd4e7225ac state_6815967e48c252595503416a)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_0f07d39fdd75504bf3202c9ec3ae",
+                "obs_5e884a17f9b4fb4b11156962d9f6",
+                "obs_a46a7bf001c612242b15436e89da",
+                "obs_fca061c250d1058ef75502078e71",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "n_c100f95c1913f9c72fc1",
+            "target": "n_37664d5895f78758ec8e",
+            "term": "(Implication (Attack p_051d0edc6cdbfe0683930dc8 p_c022b7d74be440fd4e7225ac state_6815967e48c252595503416a) (KingExposed p_c022b7d74be440fd4e7225ac white state_6815967e48c252595503416a))"
+          },
+          {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_0f07d39fdd75504bf3202c9ec3ae",
+                "obs_5de4709ac16094ac0456b87fda95",
+                "obs_5e884a17f9b4fb4b11156962d9f6",
+                "obs_a46a7bf001c612242b15436e89da",
+                "obs_a65e0c932ff55822e8442ba9468a",
+                "obs_ed3b5ddff44a497ed3d449ce7cdb",
+                "obs_f27db64686b40a0c133589a44425",
+                "obs_fca061c250d1058ef75502078e71",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "n_37664d5895f78758ec8e",
+            "term": "(KingExposed p_c022b7d74be440fd4e7225ac white state_6815967e48c252595503416a)"
+          }
+        ],
+        "scope": "2694b84d9f56e34d28caa5a447ee4982dfb59bb77050451b2012dd4b053654f3",
+        "snapshot": "a5327bdd8923b0085eb1d305455c27d6e6c67c26483346d401f09f61dc3294b6"
+      }
+    ],
+    "single-blocked": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ]
+        ],
+        "receipt": "f25a9065dc06c15cfcb8490d96bb486f57d1433f16c7a0dc7c52ca213f137790",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "dd553859d6b83c7f34fc24698ebf6e2cbf66f0f321cc6be2eb4e1444a9c30b68",
+        "snapshot": "5a564fac634bf5f146cf45f3be6ce020c635f48775462808aa19575b88353d3b"
+      }
+    ],
+    "single-open": [
+      {
+        "rays": [
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "9df70e98f36e1bfc3fd9f7c93ca24405b132e478ed7da5590ececefcc09827f8",
+        "records": [
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "892e7253a8cb17cbaf49863f982b3a092d975b6ae6f597d93b12e286a9e9485f",
+        "snapshot": "51e9b2bf53968578d97fb5dc9bc52d65d04699e6f0d8c6b93ecfd5aa885ca027"
+      }
+    ],
+    "two-open": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "19c8cbe20b2e2cbd66144128e412e7dc87c5b53c3d2e7a979e1129f1b439a7e8",
+        "records": [
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_0b0f91310217ba30fe53c8ecce96",
+                "obs_ae45424f497c1f34c6bcb8de28d2",
+                "obs_db2076b31f2d874e09d2efa72dab",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_ea85d91cf23d9bb4bb5fdd53 p_8e1d475fd883ba294369fba8 orthogonal after_1b0bacde82dce03cb5384ac0)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_0b0f91310217ba30fe53c8ecce96",
+                "obs_ae45424f497c1f34c6bcb8de28d2",
+                "obs_db2076b31f2d874e09d2efa72dab",
+                "obs_fc0cab4c545831d5076985042fd6",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_ea85d91cf23d9bb4bb5fdd53 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_0abcd9384b6341bb4b538e89d54d",
+                "obs_78c45de11f6749f4916f61ff4f84",
+                "obs_f0c457fb90d2e070db007efb9198",
+                "obs_f685dbc6165983bb1dcaea327e8a",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_ea85d91cf23d9bb4bb5fdd53 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0) (KingExposed p_8e1d475fd883ba294369fba8 white after_1b0bacde82dce03cb5384ac0))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_6da020315aa5dfa11bde88423618",
+                "obs_9913293a356de420a7b0def2910e",
+                "obs_acfa9fc74a4834c68700a94367a3",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_144ea07b517d8b9bd0d2b5e2 p_8e1d475fd883ba294369fba8 orthogonal after_1b0bacde82dce03cb5384ac0)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_6da020315aa5dfa11bde88423618",
+                "obs_9913293a356de420a7b0def2910e",
+                "obs_acfa9fc74a4834c68700a94367a3",
+                "obs_d3c4c6b9e2179c4ce09030ab1815",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_144ea07b517d8b9bd0d2b5e2 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_0abcd9384b6341bb4b538e89d54d",
+                "obs_6d32e3df9b32e2e48b3a09f44fd0",
+                "obs_78c45de11f6749f4916f61ff4f84",
+                "obs_f0c457fb90d2e070db007efb9198",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_144ea07b517d8b9bd0d2b5e2 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0) (KingExposed p_8e1d475fd883ba294369fba8 white after_1b0bacde82dce03cb5384ac0))"
+          },
+          {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_0abcd9384b6341bb4b538e89d54d",
+                "obs_0b0f91310217ba30fe53c8ecce96",
+                "obs_78c45de11f6749f4916f61ff4f84",
+                "obs_ae45424f497c1f34c6bcb8de28d2",
+                "obs_db2076b31f2d874e09d2efa72dab",
+                "obs_f0c457fb90d2e070db007efb9198",
+                "obs_f685dbc6165983bb1dcaea327e8a",
+                "obs_fc0cab4c545831d5076985042fd6",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_8e1d475fd883ba294369fba8 white after_1b0bacde82dce03cb5384ac0)"
+          }
+        ],
+        "scope": "edbd4f2f35fc4670ac42632986212182296b80f62a32cab5511ecb90c7f3571f",
+        "snapshot": "d3567187da8d813927faaad119065f988b3c3a69dbcfbf9ab00c2e4459efe741"
+      }
+    ],
+    "withdraw-blocked-path": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "f0bd0eb519cb101ee803f1cc46e16044279fcedbdfa94b42daaaf65d248297db",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "e0468279c91269bd08cc7c4e0b58459adb9046ef66f2f73ca09e3e703f25ab53",
+        "snapshot": "152cf72b46ed61fb38b442475e056292d0fb484cf6e7fe4a1491ca1ca0af96ac"
+      }
+    ],
+    "withdraw-both": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "0f2ea58afff7140d68c09770f6823a13661f4a0afaa89ade39935d2a1632538c",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "f4e55120022740664a0688984726db7f63386d3cd8b38f2c0c9b954955604516",
+        "snapshot": "37c5bf5ca3234e7b8040fe5a55e6360f549f9ac1c07426cfeebf0bf73998efe4"
+      }
+    ],
+    "withdraw-open-path": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "c1ceec7915488ef088fcdaf78aa1cd4d7f7f5a66d62fa96524cf5599d1a98ddc",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "b98091e8a4505e32d5259b42d3e7b49c6f8e51be130b5ab984a17f2622b0c273",
+        "snapshot": "01634751f3f33fb27bc1182369dd1c10e5a6c1cd23d8ab44a500e9f6e3bfff85"
+      }
+    ],
+    "withheld-exposure-rule": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "777ea95e01d197a0e9ded786700319b1050f9d1c090c1cc93d7febf8f61eba8b",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)"
+          }
+        ],
+        "scope": "feb9d5cbb389beea7dc730f4eaec9d4e299364ed8e423ba5f850e8811f158461",
+        "snapshot": "a1c03a0ed3617de2d7e262b71059a725353896fb45a4aa224069da74e0de7e57"
+      }
+    ],
+    "wrong-actor": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "2461dc8cfec4a6435d3ecedb65f9368701fbbb016672d2b06f5440277a601ef7",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_6ffd874a5f6c594ae2f6e1ca p_b2288cb6073484005fa41848 orthogonal state_fddadd611f061ab3e43f581c)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_5c65553dace458858f396262d67f",
+                "obs_ccbd1e0387354e2dc0b2595f3760",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_6ffd874a5f6c594ae2f6e1ca p_b2288cb6073484005fa41848 state_fddadd611f061ab3e43f581c)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_6ffd874a5f6c594ae2f6e1ca p_b2288cb6073484005fa41848 state_fddadd611f061ab3e43f581c) (KingExposed p_b2288cb6073484005fa41848 black state_fddadd611f061ab3e43f581c))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_339ad8bd95954e6b93804907014c",
+                "obs_be8dca2da86a4b9d1e34af1b3858",
+                "obs_d90dfe295c0142c46caea94ff384",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_9358b75084cded26a8ac2daf p_b2288cb6073484005fa41848 orthogonal state_fddadd611f061ab3e43f581c)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_15856eb107d6f160feec2619af45",
+                "obs_339ad8bd95954e6b93804907014c",
+                "obs_be8dca2da86a4b9d1e34af1b3858",
+                "obs_d90dfe295c0142c46caea94ff384",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_9358b75084cded26a8ac2daf p_b2288cb6073484005fa41848 state_fddadd611f061ab3e43f581c)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_9358b75084cded26a8ac2daf p_b2288cb6073484005fa41848 state_fddadd611f061ab3e43f581c) (KingExposed p_b2288cb6073484005fa41848 black state_fddadd611f061ab3e43f581c))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_b2288cb6073484005fa41848 black state_fddadd611f061ab3e43f581c)"
+          }
+        ],
+        "scope": "4b49eefbfc73ae34f061275b02e0efd7ca6aa2a1645fb1cda8ba7c9d9e64ef3c",
+        "snapshot": "e081f47e16e11cb4ece2d798972c9d50597d2be7d453707efd6e64acd33196b4"
+      }
+    ],
+    "wrong-attacker": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "7f5a20506396f73c1acad6e887a80aa17c689223794163dc86a55f841c809c35",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_8a8fc01d21dd01b81c4e3451 p_12fcab60720f085c677daf3e orthogonal state_24c20e80df0b3b61b7ae8297)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_85fdf2cbb19dc2a8abf97f4a8a21",
+                "obs_f290efbb696eb031068354cba934",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_8a8fc01d21dd01b81c4e3451 p_12fcab60720f085c677daf3e state_24c20e80df0b3b61b7ae8297)"
+          },
+          {
+            "answer": {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_04f6f384d6342d4787683ec3b2a0",
+                "obs_3fb63d350ff33ab7c37d4d587aea",
+                "obs_5a5bd740627b9b4c330a4a3ba5d9",
+                "obs_85682d0ebc44a876317c46e9fbc9",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_8a8fc01d21dd01b81c4e3451 p_12fcab60720f085c677daf3e state_24c20e80df0b3b61b7ae8297) (KingExposed p_12fcab60720f085c677daf3e white state_24c20e80df0b3b61b7ae8297))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_6073619696a898249360d80f789f",
+                "obs_a7b919674857edb6e95cbafc8baf",
+                "obs_d97948372c250a05689cf6f71b17",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_8c0474f5fde1ce4752ea83f0 p_12fcab60720f085c677daf3e orthogonal state_24c20e80df0b3b61b7ae8297)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_6073619696a898249360d80f789f",
+                "obs_74e77db8d74ad600e7e02591544a",
+                "obs_a7b919674857edb6e95cbafc8baf",
+                "obs_d97948372c250a05689cf6f71b17",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_8c0474f5fde1ce4752ea83f0 p_12fcab60720f085c677daf3e state_24c20e80df0b3b61b7ae8297)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_8c0474f5fde1ce4752ea83f0 p_12fcab60720f085c677daf3e state_24c20e80df0b3b61b7ae8297) (KingExposed p_12fcab60720f085c677daf3e white state_24c20e80df0b3b61b7ae8297))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_12fcab60720f085c677daf3e white state_24c20e80df0b3b61b7ae8297)"
+          }
+        ],
+        "scope": "7543fcd4fd95034c33b0a560f970f4b1de20dfa457973dda83256846b9a90251",
+        "snapshot": "8c4f57c279e9044f28495f239a20743f389f4926edd41c77afdabce78657928e"
+      }
+    ],
+    "wrong-king-owner": [
+      {
+        "rays": [
+          [
+            "a",
+            "k"
+          ],
+          [
+            "b",
+            "k"
+          ]
+        ],
+        "receipt": "37a4120e0efe319ec1568ecda3f25e2165d2ee49947c49b40f0bad6e672ceb1f",
+        "records": [
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "a",
+            "target": "k",
+            "term": "(Clear p_786dc6f6a5fefb4bfc3d0c65 p_42ac1107ae0700ed987a16ea orthogonal state_d5aa0fa75567ca56b68eea10)"
+          },
+          {
+            "answer": null,
+            "classification": "supported-negative",
+            "contrary_answer": {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_92ade9556484217fe6cbdff17fed",
+                "obs_930c9d5e8a69e6e7cd049f55f54e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            },
+            "kind": "Attack",
+            "source": "a",
+            "target": "k",
+            "term": "(Attack p_786dc6f6a5fefb4bfc3d0c65 p_42ac1107ae0700ed987a16ea state_d5aa0fa75567ca56b68eea10)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "a",
+            "target": "k",
+            "term": "(Implication (Attack p_786dc6f6a5fefb4bfc3d0c65 p_42ac1107ae0700ed987a16ea state_d5aa0fa75567ca56b68eea10) (KingExposed p_42ac1107ae0700ed987a16ea white state_d5aa0fa75567ca56b68eea10))"
+          },
+          {
+            "answer": {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_7cae1a041b38cb439b79354b3402",
+                "obs_987feb1c10eaaada5cf4c369a21e",
+                "obs_9e05a069ad1a6a36f07da725655d",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Clear",
+            "source": "b",
+            "target": "k",
+            "term": "(Clear p_f6ad8f65cfbb6f583e9f4e21 p_42ac1107ae0700ed987a16ea orthogonal state_d5aa0fa75567ca56b68eea10)"
+          },
+          {
+            "answer": {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_7cae1a041b38cb439b79354b3402",
+                "obs_987feb1c10eaaada5cf4c369a21e",
+                "obs_9e05a069ad1a6a36f07da725655d",
+                "obs_db04cbfbf092f177eec5e6faa17c",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            "classification": "supported-positive",
+            "contrary_answer": null,
+            "kind": "Attack",
+            "source": "b",
+            "target": "k",
+            "term": "(Attack p_f6ad8f65cfbb6f583e9f4e21 p_42ac1107ae0700ed987a16ea state_d5aa0fa75567ca56b68eea10)"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "Conditional",
+            "source": "b",
+            "target": "k",
+            "term": "(Implication (Attack p_f6ad8f65cfbb6f583e9f4e21 p_42ac1107ae0700ed987a16ea state_d5aa0fa75567ca56b68eea10) (KingExposed p_42ac1107ae0700ed987a16ea white state_d5aa0fa75567ca56b68eea10))"
+          },
+          {
+            "answer": null,
+            "classification": "unknown",
+            "contrary_answer": null,
+            "kind": "KingExposed",
+            "source": null,
+            "target": "k",
+            "term": "(KingExposed p_42ac1107ae0700ed987a16ea white state_d5aa0fa75567ca56b68eea10)"
+          }
+        ],
+        "scope": "414c90c33a00fa19b298b44e553dd414e8e8e3a0797d7ec38a6720fd206be181",
+        "snapshot": "0e74e139a3be3bac8fe1b68897609599c07d8f809e799aa045c3eb9d5238e911"
+      }
+    ]
+  },
+  "missing_endpoint_refusal": "Expected observed rook and target three orthogonal steps apart",
+  "scope": "Host comparison of independent native states",
+  "transition": {
+    "archived_turn": "white",
+    "hypothetical": true,
+    "kind": "remove-blocker",
+    "known_empty": true,
+    "legality": "unassessed",
+    "move": {
+      "destination": [
+        0,
+        0
+      ],
+      "id": "move_a95eb278033d530a638c4f0f",
+      "piece": "n"
+    },
+    "origin": [
+      2,
+      4
+    ],
+    "queried_actor": "white",
+    "requested_kind": "remove-blocker",
+    "successor_game_turn": null
+  }
+}

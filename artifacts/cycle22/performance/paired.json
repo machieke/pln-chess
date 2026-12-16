@@ -1,0 +1,4513 @@
+{
+  "environment": {
+    "cpus": 8,
+    "exclusive": false,
+    "hostname": "joynode",
+    "os": "Linux-5.4.0-216-generic-x86_64-with-glibc2.31"
+  },
+  "groups": {
+    "all": {
+      "matched": 30,
+      "median_ratio": 0.8307080870820938,
+      "median_wall": {
+        "L1": 1.3794984053820372,
+        "P2": 0.9597998075187206,
+        "cache": 0.015992322005331516,
+        "reconstruction": 1.1336993342265487,
+        "resident": 0.02030795905739069
+      },
+      "pairs": 30
+    },
+    "archive": {
+      "matched": 20,
+      "median_ratio": 0.9157369711756786,
+      "median_wall": {
+        "L1": 0.9497915860265493,
+        "P2": 0.9436005102470517,
+        "cache": 0.015907377935945988,
+        "reconstruction": 0.9990209108218551,
+        "resident": 0.02053719386458397
+      },
+      "pairs": 20
+    },
+    "constructed": {
+      "matched": 10,
+      "median_ratio": 0.677038306956677,
+      "median_wall": {
+        "L1": 2.047733599320054,
+        "P2": 1.3115069949999452,
+        "cache": 0.016023662872612476,
+        "reconstruction": 1.475023727864027,
+        "resident": 0.02009530831128359
+      },
+      "pairs": 10
+    }
+  },
+  "samples": [
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "01154925aa4c97dfe3036eb7ce4374845f8b81ec1142f0f7be927088367a349b",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "28f03b2945bc49b6dfc53bf0d713c2ed1b5bd3d24cef0e4f480149f8198a33aa"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "01154925aa4c97dfe3036eb7ce4374845f8b81ec1142f0f7be927088367a349b",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "28f03b2945bc49b6dfc53bf0d713c2ed1b5bd3d24cef0e4f480149f8198a33aa"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "01154925aa4c97dfe3036eb7ce4374845f8b81ec1142f0f7be927088367a349b",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "28f03b2945bc49b6dfc53bf0d713c2ed1b5bd3d24cef0e4f480149f8198a33aa"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "6e5b62242441d4b49e518cb242d020126e532968ca862f9edb4f8a8a9a4a528f",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "28f03b2945bc49b6dfc53bf0d713c2ed1b5bd3d24cef0e4f480149f8198a33aa"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "6e5b62242441d4b49e518cb242d020126e532968ca862f9edb4f8a8a9a4a528f",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "28f03b2945bc49b6dfc53bf0d713c2ed1b5bd3d24cef0e4f480149f8198a33aa"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "563140aa214589b293b36289832c932b34de8b3a860084a2d51429084a72cef5",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "d7adecb38a8a63bdd876b7471b579c4776fde9f9031ccc44eca8a6964ec0c6af"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "563140aa214589b293b36289832c932b34de8b3a860084a2d51429084a72cef5",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "d7adecb38a8a63bdd876b7471b579c4776fde9f9031ccc44eca8a6964ec0c6af"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 0,
+      "root": "c19root_f7954d69b1b64a481197",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.127635264,
+          "input_bytes": 33717,
+          "native_wall": 2.4534726720303297,
+          "output_bytes": 60794,
+          "resources": {
+            "cpu": 5.41,
+            "derivations": 3.0,
+            "frames": 6.0,
+            "selected": 144.0,
+            "selectors": 11.0,
+            "starts": 3.0
+          },
+          "rss_kib": 27564,
+          "wall": 2.7282516416162252
+        },
+        "P2": {
+          "host_cpu": 0.10058074300000003,
+          "input_bytes": 30038,
+          "native_wall": 1.3433409631252289,
+          "output_bytes": 69410,
+          "resources": {
+            "cpu": 3.31,
+            "derivations": 3.0,
+            "frames": 5.0,
+            "selected": 121.0,
+            "selectors": 19.0,
+            "starts": 2.0
+          },
+          "rss_kib": 35804,
+          "wall": 1.5533156841993332
+        },
+        "cache": {
+          "host_cpu": 0.0018096730000000116,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014520395547151566
+        },
+        "reconstruction": {
+          "host_cpu": 0.06632751500000006,
+          "input_bytes": 26806,
+          "native_wall": 1.5301662106066942,
+          "output_bytes": 51254,
+          "resources": {
+            "cpu": 3.52,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 112.0,
+            "selectors": 11.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36960,
+          "wall": 1.6823747660964727
+        },
+        "resident": {
+          "host_cpu": 0.002738266999999961,
+          "input_bytes": 306,
+          "native_wall": 0.0009839236736297607,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 35612,
+          "wall": 0.020598025992512703
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "c8b464fbfc5dcd90b31bfb032fd6c61365b2a81ede8fadfaf4189c4343ddd846",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "dc60b8fd64cc83cbb440d162e3c5f41b8bda7f38aa17f056acedf0693fa269cc"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "c8b464fbfc5dcd90b31bfb032fd6c61365b2a81ede8fadfaf4189c4343ddd846",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "dc60b8fd64cc83cbb440d162e3c5f41b8bda7f38aa17f056acedf0693fa269cc"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "c8b464fbfc5dcd90b31bfb032fd6c61365b2a81ede8fadfaf4189c4343ddd846",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "dc60b8fd64cc83cbb440d162e3c5f41b8bda7f38aa17f056acedf0693fa269cc"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "c9616378945f0b43710ec8b39535d2c5a38a05ae64fd3c005a5e85311d8c7264",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "dc60b8fd64cc83cbb440d162e3c5f41b8bda7f38aa17f056acedf0693fa269cc"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "c9616378945f0b43710ec8b39535d2c5a38a05ae64fd3c005a5e85311d8c7264",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "dc60b8fd64cc83cbb440d162e3c5f41b8bda7f38aa17f056acedf0693fa269cc"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "de2aa4f91d8bda1999506592db8e2d3958fceb90abbc7ce48cebd540b3a41a24",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "4c56646a0db8661deec67c6323b9420272ec246429af7c443ff2e26fb9424674"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "de2aa4f91d8bda1999506592db8e2d3958fceb90abbc7ce48cebd540b3a41a24",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "4c56646a0db8661deec67c6323b9420272ec246429af7c443ff2e26fb9424674"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 1,
+      "root": "c19root_f7954d69b1b64a481197",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.12462181300000008,
+          "input_bytes": 33717,
+          "native_wall": 1.9021051805466413,
+          "output_bytes": 60794,
+          "resources": {
+            "cpu": 4.87,
+            "derivations": 3.0,
+            "frames": 6.0,
+            "selected": 144.0,
+            "selectors": 11.0,
+            "starts": 3.0
+          },
+          "rss_kib": 27564,
+          "wall": 2.1688796877861023
+        },
+        "P2": {
+          "host_cpu": 0.10377899000000002,
+          "input_bytes": 30038,
+          "native_wall": 1.5220441799610853,
+          "output_bytes": 69410,
+          "resources": {
+            "cpu": 3.51,
+            "derivations": 3.0,
+            "frames": 5.0,
+            "selected": 121.0,
+            "selectors": 19.0,
+            "starts": 2.0
+          },
+          "rss_kib": 35800,
+          "wall": 1.736535008996725
+        },
+        "cache": {
+          "host_cpu": 0.0020349299999999904,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01633428782224655
+        },
+        "reconstruction": {
+          "host_cpu": 0.068677239,
+          "input_bytes": 26806,
+          "native_wall": 1.4086369518190622,
+          "output_bytes": 51254,
+          "resources": {
+            "cpu": 3.38,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 112.0,
+            "selectors": 11.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36816,
+          "wall": 1.5449266154319048
+        },
+        "resident": {
+          "host_cpu": 0.0029505389999999743,
+          "input_bytes": 306,
+          "native_wall": 0.0012983251363039017,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 35616,
+          "wall": 0.04231271706521511
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "2936c9a4a908c9101dca32043f602d8f8044fd70888ad87be3e067da83e35471",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "3523577fe61ab551d9c27b77cdd43848086b2eddcdc16fd3f579f8dd2b579915"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "2936c9a4a908c9101dca32043f602d8f8044fd70888ad87be3e067da83e35471",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "3523577fe61ab551d9c27b77cdd43848086b2eddcdc16fd3f579f8dd2b579915"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "2936c9a4a908c9101dca32043f602d8f8044fd70888ad87be3e067da83e35471",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "3523577fe61ab551d9c27b77cdd43848086b2eddcdc16fd3f579f8dd2b579915"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "b23c80e339674324c453f2b7fdc767248c7e3c444120b5b6e92ab0bed1d197b2",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "3523577fe61ab551d9c27b77cdd43848086b2eddcdc16fd3f579f8dd2b579915"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "b23c80e339674324c453f2b7fdc767248c7e3c444120b5b6e92ab0bed1d197b2",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "3523577fe61ab551d9c27b77cdd43848086b2eddcdc16fd3f579f8dd2b579915"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "2dde5afca8490b84cb4073766c3091f6d3dc71092a1b5e436ff0e7d6e0cd42ae",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "c37a9122f62d6f73c96ebfa18e3913e6e7dae8a3148def9ed6e3aea1b4dcb22f"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "2dde5afca8490b84cb4073766c3091f6d3dc71092a1b5e436ff0e7d6e0cd42ae",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "c37a9122f62d6f73c96ebfa18e3913e6e7dae8a3148def9ed6e3aea1b4dcb22f"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 2,
+      "root": "c19root_f7954d69b1b64a481197",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.10948046999999994,
+          "input_bytes": 33717,
+          "native_wall": 2.43567368760705,
+          "output_bytes": 60794,
+          "resources": {
+            "cpu": 5.41,
+            "derivations": 3.0,
+            "frames": 6.0,
+            "selected": 144.0,
+            "selectors": 11.0,
+            "starts": 3.0
+          },
+          "rss_kib": 27548,
+          "wall": 2.680837033316493
+        },
+        "P2": {
+          "host_cpu": 0.09989935100000014,
+          "input_bytes": 30038,
+          "native_wall": 2.000547716394067,
+          "output_bytes": 69410,
+          "resources": {
+            "cpu": 3.98,
+            "derivations": 3.0,
+            "frames": 5.0,
+            "selected": 121.0,
+            "selectors": 19.0,
+            "starts": 2.0
+          },
+          "rss_kib": 35576,
+          "wall": 2.2021326906979084
+        },
+        "cache": {
+          "host_cpu": 0.0021451740000000274,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.03332215175032616
+        },
+        "reconstruction": {
+          "host_cpu": 0.07946093600000004,
+          "input_bytes": 26806,
+          "native_wall": 2.1609603725373745,
+          "output_bytes": 51254,
+          "resources": {
+            "cpu": 4.12,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 112.0,
+            "selectors": 11.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36880,
+          "wall": 2.377744972705841
+        },
+        "resident": {
+          "host_cpu": 0.003909164999999826,
+          "input_bytes": 306,
+          "native_wall": 0.0016826093196868896,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 35660,
+          "wall": 0.02145230583846569
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "715f5fd46d7e95d5089b8d0bd8f99651477d484b2f5e39ab8da4c2750643724f",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "5cbde358bde97988ac4506673d77b63bad1fff34f147411130ccbbc9f8cd78a4"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "715f5fd46d7e95d5089b8d0bd8f99651477d484b2f5e39ab8da4c2750643724f",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "5cbde358bde97988ac4506673d77b63bad1fff34f147411130ccbbc9f8cd78a4"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "715f5fd46d7e95d5089b8d0bd8f99651477d484b2f5e39ab8da4c2750643724f",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "5cbde358bde97988ac4506673d77b63bad1fff34f147411130ccbbc9f8cd78a4"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "6b23f5d95902422e83e952b9a3efd46b5e8cec14816d1ea48cbf3297fe33f287",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "5cbde358bde97988ac4506673d77b63bad1fff34f147411130ccbbc9f8cd78a4"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "6b23f5d95902422e83e952b9a3efd46b5e8cec14816d1ea48cbf3297fe33f287",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "5cbde358bde97988ac4506673d77b63bad1fff34f147411130ccbbc9f8cd78a4"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "8958ce05c677143a63ed17aa77d0839b066528597cfc8e49258caa37d55c9069",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "755c6209d8d7f921b380eb109154074c00139ebe8c16139a70de4b011223bbd5"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "8958ce05c677143a63ed17aa77d0839b066528597cfc8e49258caa37d55c9069",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "755c6209d8d7f921b380eb109154074c00139ebe8c16139a70de4b011223bbd5"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 3,
+      "root": "c19root_f7954d69b1b64a481197",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.1184354219999999,
+          "input_bytes": 33717,
+          "native_wall": 1.7940757852047682,
+          "output_bytes": 60794,
+          "resources": {
+            "cpu": 4.7700000000000005,
+            "derivations": 3.0,
+            "frames": 6.0,
+            "selected": 144.0,
+            "selectors": 11.0,
+            "starts": 3.0
+          },
+          "rss_kib": 27576,
+          "wall": 2.057047789916396
+        },
+        "P2": {
+          "host_cpu": 0.10273786299999998,
+          "input_bytes": 30038,
+          "native_wall": 1.35728588886559,
+          "output_bytes": 69410,
+          "resources": {
+            "cpu": 3.33,
+            "derivations": 3.0,
+            "frames": 5.0,
+            "selected": 121.0,
+            "selectors": 19.0,
+            "starts": 2.0
+          },
+          "rss_kib": 35688,
+          "wall": 1.575204448774457
+        },
+        "cache": {
+          "host_cpu": 0.0020265349999999405,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014525825157761574
+        },
+        "reconstruction": {
+          "host_cpu": 0.0626355569999999,
+          "input_bytes": 26806,
+          "native_wall": 1.2606879230588675,
+          "output_bytes": 51254,
+          "resources": {
+            "cpu": 3.25,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 112.0,
+            "selectors": 11.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36776,
+          "wall": 1.4082869980484247
+        },
+        "resident": {
+          "host_cpu": 0.0031900089999998826,
+          "input_bytes": 306,
+          "native_wall": 0.0016107931733131409,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 35664,
+          "wall": 0.025953542441129684
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "77a1c7066d06463f9aa7fed3d09f5277a24ab8bd50ebdd90f1a288b49361cd50",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "462a712a01802ac10334461c44f82e6324de2130e74cbfe36793943f1beb629c"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "77a1c7066d06463f9aa7fed3d09f5277a24ab8bd50ebdd90f1a288b49361cd50",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "462a712a01802ac10334461c44f82e6324de2130e74cbfe36793943f1beb629c"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "77a1c7066d06463f9aa7fed3d09f5277a24ab8bd50ebdd90f1a288b49361cd50",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_6c97c3a1a7d3d9527c5d"
+          ],
+          "right": "unknown",
+          "right_receipt": "462a712a01802ac10334461c44f82e6324de2130e74cbfe36793943f1beb629c"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "5788c04b4ba6148c69f1a28673a719ea07047ea8e6ed6bef4242f533cd4e6976",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "462a712a01802ac10334461c44f82e6324de2130e74cbfe36793943f1beb629c"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "5788c04b4ba6148c69f1a28673a719ea07047ea8e6ed6bef4242f533cd4e6976",
+          "ray": [
+            "entity_5074cca9dd2fad6ba35e",
+            "entity_d893ec721eec3a1cf5f4"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "462a712a01802ac10334461c44f82e6324de2130e74cbfe36793943f1beb629c"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "a527711834b91bbc8cfb40d246cf5f5d1ca4c126f9bd372de8e1a8ecb514d663",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "0192838108ea59b828f2a112a0b3cc985c95a2a12077eca2548be1dffa51d851"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "a527711834b91bbc8cfb40d246cf5f5d1ca4c126f9bd372de8e1a8ecb514d663",
+          "ray": [
+            "entity_d893ec721eec3a1cf5f4",
+            "entity_5074cca9dd2fad6ba35e"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "0192838108ea59b828f2a112a0b3cc985c95a2a12077eca2548be1dffa51d851"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 4,
+      "root": "c19root_f7954d69b1b64a481197",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.11910523000000017,
+          "input_bytes": 33717,
+          "native_wall": 1.8686328437179327,
+          "output_bytes": 60794,
+          "resources": {
+            "cpu": 4.85,
+            "derivations": 3.0,
+            "frames": 6.0,
+            "selected": 144.0,
+            "selectors": 11.0,
+            "starts": 3.0
+          },
+          "rss_kib": 27476,
+          "wall": 2.122882694005966
+        },
+        "P2": {
+          "host_cpu": 0.0988964189999999,
+          "input_bytes": 30038,
+          "native_wall": 2.0116942301392555,
+          "output_bytes": 69410,
+          "resources": {
+            "cpu": 3.8899999999999997,
+            "derivations": 3.0,
+            "frames": 5.0,
+            "selected": 121.0,
+            "selectors": 19.0,
+            "starts": 2.0
+          },
+          "rss_kib": 35616,
+          "wall": 2.2232365049421787
+        },
+        "cache": {
+          "host_cpu": 0.001778449999999987,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.0161285437643528
+        },
+        "reconstruction": {
+          "host_cpu": 0.06741658500000014,
+          "input_bytes": 26806,
+          "native_wall": 1.311426904052496,
+          "output_bytes": 51254,
+          "resources": {
+            "cpu": 3.29,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 112.0,
+            "selectors": 11.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36800,
+          "wall": 1.4705235455185175
+        },
+        "resident": {
+          "host_cpu": 0.0030649209999999982,
+          "input_bytes": 306,
+          "native_wall": 0.0010174624621868134,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 35708,
+          "wall": 0.021132413297891617
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "7d22e5d55a7c696bbd225f6ea3df7736f3ccd1d4df882d9085c039a1292f7a11",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "858b30a90cd37c04cf2352c52bdc4df0f08e65220c003e39f80a01d6c97e7e5c"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "7d22e5d55a7c696bbd225f6ea3df7736f3ccd1d4df882d9085c039a1292f7a11",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "858b30a90cd37c04cf2352c52bdc4df0f08e65220c003e39f80a01d6c97e7e5c"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "7d22e5d55a7c696bbd225f6ea3df7736f3ccd1d4df882d9085c039a1292f7a11",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "858b30a90cd37c04cf2352c52bdc4df0f08e65220c003e39f80a01d6c97e7e5c"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 0,
+      "root": "c19root_2372603a633f54fa7e4c",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.0466192900000002,
+          "input_bytes": 15229,
+          "native_wall": 0.602194007486105,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.59,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27572,
+          "wall": 0.6970536727458239
+        },
+        "P2": {
+          "host_cpu": 0.04517335300000003,
+          "input_bytes": 15229,
+          "native_wall": 0.8638194315135479,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.85,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27760,
+          "wall": 0.9554071817547083
+        },
+        "cache": {
+          "host_cpu": 0.0018083979999996558,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014491770416498184
+        },
+        "reconstruction": {
+          "host_cpu": 0.03898551300000008,
+          "input_bytes": 14349,
+          "native_wall": 0.9781089071184397,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.96,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27544,
+          "wall": 1.062706507742405
+        },
+        "resident": {
+          "host_cpu": 0.0028769639999999264,
+          "input_bytes": 306,
+          "native_wall": 0.0015090983361005783,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27456,
+          "wall": 0.019495442509651184
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "e9420230d1210eac52a163f03554c9812f1a8480f877364ff7d2ed85cdfe28f1",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "debba5f865723a6cfbeba1c7dcaf1efef7a702a7f88ed4fde23e4ba112a531c3"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "e9420230d1210eac52a163f03554c9812f1a8480f877364ff7d2ed85cdfe28f1",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "debba5f865723a6cfbeba1c7dcaf1efef7a702a7f88ed4fde23e4ba112a531c3"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "e9420230d1210eac52a163f03554c9812f1a8480f877364ff7d2ed85cdfe28f1",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "debba5f865723a6cfbeba1c7dcaf1efef7a702a7f88ed4fde23e4ba112a531c3"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 1,
+      "root": "c19root_2372603a633f54fa7e4c",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.047018930000000125,
+          "input_bytes": 15229,
+          "native_wall": 0.6345136724412441,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.6300000000000001,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27592,
+          "wall": 0.7305233925580978
+        },
+        "P2": {
+          "host_cpu": 0.038635044999999923,
+          "input_bytes": 15229,
+          "native_wall": 0.6106694899499416,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.6,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27500,
+          "wall": 0.6959957703948021
+        },
+        "cache": {
+          "host_cpu": 0.0013429009999996744,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.013767572119832039
+        },
+        "reconstruction": {
+          "host_cpu": 0.03738380799999996,
+          "input_bytes": 14349,
+          "native_wall": 0.5815427731722593,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.57,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27376,
+          "wall": 0.6629484836012125
+        },
+        "resident": {
+          "host_cpu": 0.002089801999999974,
+          "input_bytes": 306,
+          "native_wall": 0.0010250024497509003,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27468,
+          "wall": 0.018191970884799957
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "f5af3f12a4dfa10b270c5a54e0f1d296f332c4ecc3899bcb221a8d6aa2ae4517",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "0ae5b3311fc9bbe241d2a8934fc352a84c368fea89a182368c19c63fadbc4bd8"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "f5af3f12a4dfa10b270c5a54e0f1d296f332c4ecc3899bcb221a8d6aa2ae4517",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "0ae5b3311fc9bbe241d2a8934fc352a84c368fea89a182368c19c63fadbc4bd8"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "f5af3f12a4dfa10b270c5a54e0f1d296f332c4ecc3899bcb221a8d6aa2ae4517",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "0ae5b3311fc9bbe241d2a8934fc352a84c368fea89a182368c19c63fadbc4bd8"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 2,
+      "root": "c19root_2372603a633f54fa7e4c",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.05168959299999987,
+          "input_bytes": 15229,
+          "native_wall": 0.9533204846084118,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.95,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27560,
+          "wall": 1.054909037426114
+        },
+        "P2": {
+          "host_cpu": 0.0341415679999999,
+          "input_bytes": 15229,
+          "native_wall": 0.8436098862439394,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.83,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27604,
+          "wall": 0.926988834515214
+        },
+        "cache": {
+          "host_cpu": 0.002223220999999942,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.04650159738957882
+        },
+        "reconstruction": {
+          "host_cpu": 0.03843657800000022,
+          "input_bytes": 14349,
+          "native_wall": 0.6822228897362947,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.67,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27384,
+          "wall": 0.7643983978778124
+        },
+        "resident": {
+          "host_cpu": 0.003448716000000296,
+          "input_bytes": 306,
+          "native_wall": 0.002319641411304474,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27468,
+          "wall": 0.04184100218117237
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "2bbff4e12af7651b717b988ffa8f2babc87ac0fba8c2ae851d0c8b585b119806",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "a6c4cc52520206085e1211ca30f9a1588543862cf7083486deb44470c96237ec"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "2bbff4e12af7651b717b988ffa8f2babc87ac0fba8c2ae851d0c8b585b119806",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "a6c4cc52520206085e1211ca30f9a1588543862cf7083486deb44470c96237ec"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "2bbff4e12af7651b717b988ffa8f2babc87ac0fba8c2ae851d0c8b585b119806",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "a6c4cc52520206085e1211ca30f9a1588543862cf7083486deb44470c96237ec"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 3,
+      "root": "c19root_2372603a633f54fa7e4c",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.043218978000000075,
+          "input_bytes": 15229,
+          "native_wall": 0.7088879439979792,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.7,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27660,
+          "wall": 0.8030180241912603
+        },
+        "P2": {
+          "host_cpu": 0.0415741810000001,
+          "input_bytes": 15229,
+          "native_wall": 0.5983388721942902,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.59,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27604,
+          "wall": 0.6881631761789322
+        },
+        "cache": {
+          "host_cpu": 0.0017757180000002037,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01625245250761509
+        },
+        "reconstruction": {
+          "host_cpu": 0.03818337399999994,
+          "input_bytes": 14349,
+          "native_wall": 0.8510081730782986,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.8399999999999999,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27528,
+          "wall": 0.9353353139013052
+        },
+        "resident": {
+          "host_cpu": 0.002743418999999747,
+          "input_bytes": 306,
+          "native_wall": 0.0020714253187179565,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27592,
+          "wall": 0.01830125041306019
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "c6d71dc410887a6d96029d15d58ba32aba59cd3ce1eee5e72597f95b5f4ced54",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "de3743ddfcded68a3fcf4c0dacb5a991863864ef86e64accf12554c5a09fd6b8"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "c6d71dc410887a6d96029d15d58ba32aba59cd3ce1eee5e72597f95b5f4ced54",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "de3743ddfcded68a3fcf4c0dacb5a991863864ef86e64accf12554c5a09fd6b8"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "c6d71dc410887a6d96029d15d58ba32aba59cd3ce1eee5e72597f95b5f4ced54",
+          "ray": [
+            "entity_96a9b959783e4edbb671",
+            "entity_30629ff327581078925e"
+          ],
+          "right": "unknown",
+          "right_receipt": "de3743ddfcded68a3fcf4c0dacb5a991863864ef86e64accf12554c5a09fd6b8"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 4,
+      "root": "c19root_2372603a633f54fa7e4c",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.048664947000000236,
+          "input_bytes": 15229,
+          "native_wall": 1.1135100740939379,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 2.06,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27536,
+          "wall": 1.2591275684535503
+        },
+        "P2": {
+          "host_cpu": 0.04688788700000002,
+          "input_bytes": 15229,
+          "native_wall": 0.6876221243292093,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.68,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27616,
+          "wall": 0.783471267670393
+        },
+        "cache": {
+          "host_cpu": 0.002530442999999938,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01512867957353592
+        },
+        "reconstruction": {
+          "host_cpu": 0.04086456500000013,
+          "input_bytes": 14349,
+          "native_wall": 0.6435873862355947,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.63,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27460,
+          "wall": 0.7264874596148729
+        },
+        "resident": {
+          "host_cpu": 0.0026563200000002674,
+          "input_bytes": 306,
+          "native_wall": 0.0010324008762836456,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27588,
+          "wall": 0.01892467774450779
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "7da4257b3bfe0ba18c18c007d0021a98487ec8e7a8996aaf34e1b6f1af08607c",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "ab164cfd7912ec192b1779cab2897e91c3edeebda3cc6e2a14ac1bab63174b39"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "7da4257b3bfe0ba18c18c007d0021a98487ec8e7a8996aaf34e1b6f1af08607c",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "ab164cfd7912ec192b1779cab2897e91c3edeebda3cc6e2a14ac1bab63174b39"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "7da4257b3bfe0ba18c18c007d0021a98487ec8e7a8996aaf34e1b6f1af08607c",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "ab164cfd7912ec192b1779cab2897e91c3edeebda3cc6e2a14ac1bab63174b39"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 0,
+      "root": "c19root_70c91bd0985699bdf609",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.041605622000000064,
+          "input_bytes": 13067,
+          "native_wall": 0.5856336001306772,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.57,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27528,
+          "wall": 0.6771603636443615
+        },
+        "P2": {
+          "host_cpu": 0.04236126300000009,
+          "input_bytes": 13067,
+          "native_wall": 0.6084950286895037,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.6,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27352,
+          "wall": 0.6945855859667063
+        },
+        "cache": {
+          "host_cpu": 0.0018312439999998986,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014456244185566902
+        },
+        "reconstruction": {
+          "host_cpu": 0.036817418999999685,
+          "input_bytes": 13057,
+          "native_wall": 1.0109992809593678,
+          "output_bytes": 23854,
+          "resources": {
+            "cpu": 2.0,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27436,
+          "wall": 1.0964311696588993
+        },
+        "resident": {
+          "host_cpu": 0.0031388500000000263,
+          "input_bytes": 306,
+          "native_wall": 0.001553315669298172,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.010000000000000009,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27412,
+          "wall": 0.01965898461639881
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "af91648424b37e38f2a669d69e7c2dacdedc3c70168db42bf448c1da385e5c5f",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "8215edc53aa26e9413c1870191960679270741d908389b88268159cd48464d34"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "af91648424b37e38f2a669d69e7c2dacdedc3c70168db42bf448c1da385e5c5f",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "8215edc53aa26e9413c1870191960679270741d908389b88268159cd48464d34"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "af91648424b37e38f2a669d69e7c2dacdedc3c70168db42bf448c1da385e5c5f",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "8215edc53aa26e9413c1870191960679270741d908389b88268159cd48464d34"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 1,
+      "root": "c19root_70c91bd0985699bdf609",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.04507187600000018,
+          "input_bytes": 13067,
+          "native_wall": 0.5814686827361584,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.57,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27468,
+          "wall": 0.6759222932159901
+        },
+        "P2": {
+          "host_cpu": 0.04929671899999999,
+          "input_bytes": 13067,
+          "native_wall": 1.0486970040947199,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 2.04,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27568,
+          "wall": 1.1471637766808271
+        },
+        "cache": {
+          "host_cpu": 0.0014596239999997707,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.019239278510212898
+        },
+        "reconstruction": {
+          "host_cpu": 0.03145701199999973,
+          "input_bytes": 13057,
+          "native_wall": 0.6636339817196131,
+          "output_bytes": 23854,
+          "resources": {
+            "cpu": 1.65,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27548,
+          "wall": 0.7426203340291977
+        },
+        "resident": {
+          "host_cpu": 0.002391336000000077,
+          "input_bytes": 306,
+          "native_wall": 0.0009916871786117554,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.010000000000000009,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27552,
+          "wall": 0.018529430031776428
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "96adb256f07c72216c8b5ebde7cc7e36919903eca8b9498ac2027ed82bb4b5ba",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "4e70095686fbbc053c8a5c390f5cbba359aefdf66e028793859016c4221c1fe5"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "96adb256f07c72216c8b5ebde7cc7e36919903eca8b9498ac2027ed82bb4b5ba",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "4e70095686fbbc053c8a5c390f5cbba359aefdf66e028793859016c4221c1fe5"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "96adb256f07c72216c8b5ebde7cc7e36919903eca8b9498ac2027ed82bb4b5ba",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "4e70095686fbbc053c8a5c390f5cbba359aefdf66e028793859016c4221c1fe5"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 2,
+      "root": "c19root_70c91bd0985699bdf609",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.03583922900000003,
+          "input_bytes": 13067,
+          "native_wall": 0.6169929318130016,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.6099999999999999,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27536,
+          "wall": 0.7025052830576897
+        },
+        "P2": {
+          "host_cpu": 0.026764664999999965,
+          "input_bytes": 13067,
+          "native_wall": 0.6684794947504997,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.66,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27464,
+          "wall": 0.7400869969278574
+        },
+        "cache": {
+          "host_cpu": 0.0019038149999999199,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014464784413576126
+        },
+        "reconstruction": {
+          "host_cpu": 0.03152834299999974,
+          "input_bytes": 13057,
+          "native_wall": 1.0609551686793566,
+          "output_bytes": 23854,
+          "resources": {
+            "cpu": 2.04,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27448,
+          "wall": 1.1422319170087576
+        },
+        "resident": {
+          "host_cpu": 0.003136544999999824,
+          "input_bytes": 306,
+          "native_wall": 0.0016213972121477127,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.010000000000000009,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27572,
+          "wall": 0.02202286757528782
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "ed8429df016d6e4b2156525590677ed2dbdd806b3586cbe1caf44b1b1c181796",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "241c020eb02548ee7365122eda57113d1d836770109b48942061b35dce505209"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "ed8429df016d6e4b2156525590677ed2dbdd806b3586cbe1caf44b1b1c181796",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "241c020eb02548ee7365122eda57113d1d836770109b48942061b35dce505209"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "ed8429df016d6e4b2156525590677ed2dbdd806b3586cbe1caf44b1b1c181796",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "241c020eb02548ee7365122eda57113d1d836770109b48942061b35dce505209"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 3,
+      "root": "c19root_70c91bd0985699bdf609",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.038001182999999994,
+          "input_bytes": 13067,
+          "native_wall": 0.7862832732498646,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.77,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27392,
+          "wall": 0.8775906525552273
+        },
+        "P2": {
+          "host_cpu": 0.03596478900000033,
+          "input_bytes": 13067,
+          "native_wall": 0.6710423119366169,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.66,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27324,
+          "wall": 0.7637502290308475
+        },
+        "cache": {
+          "host_cpu": 0.0014413470000000927,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.0158366896212101
+        },
+        "reconstruction": {
+          "host_cpu": 0.036694712000000074,
+          "input_bytes": 13057,
+          "native_wall": 0.6433183830231428,
+          "output_bytes": 23854,
+          "resources": {
+            "cpu": 1.6300000000000001,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27492,
+          "wall": 0.7236893493682146
+        },
+        "resident": {
+          "host_cpu": 0.002132484000000101,
+          "input_bytes": 306,
+          "native_wall": 0.0010156501084566116,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27480,
+          "wall": 0.02004164084792137
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "e02ad6ef73e5083f46b2af000222bf19bee0589a2faa5c80078e2a5ebb9a1f33",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "b2393b987dfdd33cbb651256b9b567166d8d5e8ce3f23bfdcc8e164574a772cf"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "e02ad6ef73e5083f46b2af000222bf19bee0589a2faa5c80078e2a5ebb9a1f33",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "b2393b987dfdd33cbb651256b9b567166d8d5e8ce3f23bfdcc8e164574a772cf"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "e02ad6ef73e5083f46b2af000222bf19bee0589a2faa5c80078e2a5ebb9a1f33",
+          "ray": [
+            "entity_bb54f5d26b4f76295ea5",
+            "entity_693afaf8a1c7bcb3ad65"
+          ],
+          "right": "unknown",
+          "right_receipt": "b2393b987dfdd33cbb651256b9b567166d8d5e8ce3f23bfdcc8e164574a772cf"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 4,
+      "root": "c19root_70c91bd0985699bdf609",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.047374823999999816,
+          "input_bytes": 13067,
+          "native_wall": 0.6156774070113897,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.6099999999999999,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27372,
+          "wall": 0.7226744163781404
+        },
+        "P2": {
+          "host_cpu": 0.03487894800000024,
+          "input_bytes": 13067,
+          "native_wall": 0.8705386631190777,
+          "output_bytes": 23864,
+          "resources": {
+            "cpu": 1.8599999999999999,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27320,
+          "wall": 0.9545347429811954
+        },
+        "cache": {
+          "host_cpu": 0.0019749770000001554,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01656329445540905
+        },
+        "reconstruction": {
+          "host_cpu": 0.037004898000000175,
+          "input_bytes": 13057,
+          "native_wall": 1.0737731344997883,
+          "output_bytes": 23854,
+          "resources": {
+            "cpu": 2.0700000000000003,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 54.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27336,
+          "wall": 1.1514950152486563
+        },
+        "resident": {
+          "host_cpu": 0.0031511819999998636,
+          "input_bytes": 306,
+          "native_wall": 0.0015531107783317566,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27468,
+          "wall": 0.021546101197600365
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "394176664f55e0a7cf634144cb8904b235553d30c94ab5c54def6dd8308a6865",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "4e6c96bf114fd096d83dad4d1503b16146f699d62db8be4cf49da3e31166db5c"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "394176664f55e0a7cf634144cb8904b235553d30c94ab5c54def6dd8308a6865",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "4e6c96bf114fd096d83dad4d1503b16146f699d62db8be4cf49da3e31166db5c"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "394176664f55e0a7cf634144cb8904b235553d30c94ab5c54def6dd8308a6865",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "4e6c96bf114fd096d83dad4d1503b16146f699d62db8be4cf49da3e31166db5c"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 0,
+      "root": "c19root_7e392688fb5d569fe2cd",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.044779760999999585,
+          "input_bytes": 15229,
+          "native_wall": 0.9314471390098333,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.92,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27508,
+          "wall": 1.0219925194978714
+        },
+        "P2": {
+          "host_cpu": 0.03766603000000002,
+          "input_bytes": 15229,
+          "native_wall": 0.6118151750415564,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.6099999999999999,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27724,
+          "wall": 0.6961696036159992
+        },
+        "cache": {
+          "host_cpu": 0.001646566000000238,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.016150396317243576
+        },
+        "reconstruction": {
+          "host_cpu": 0.035570998999999937,
+          "input_bytes": 14349,
+          "native_wall": 0.5800227038562298,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.57,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27440,
+          "wall": 0.6769479569047689
+        },
+        "resident": {
+          "host_cpu": 0.0025852470000002903,
+          "input_bytes": 306,
+          "native_wall": 0.0010042879730463028,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27440,
+          "wall": 0.020476361736655235
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "9c4bdd065a6eb76a671775f8a02e3a3833a8a50f32eb889981c0890d4eb95f71",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "59005f727a8b8f65578d7dfd547720e526a1b4974290f7dc4d1fb208cca83800"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "9c4bdd065a6eb76a671775f8a02e3a3833a8a50f32eb889981c0890d4eb95f71",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "59005f727a8b8f65578d7dfd547720e526a1b4974290f7dc4d1fb208cca83800"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "9c4bdd065a6eb76a671775f8a02e3a3833a8a50f32eb889981c0890d4eb95f71",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "59005f727a8b8f65578d7dfd547720e526a1b4974290f7dc4d1fb208cca83800"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 1,
+      "root": "c19root_7e392688fb5d569fe2cd",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.04474869700000017,
+          "input_bytes": 15229,
+          "native_wall": 1.1966315880417824,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 2.0900000000000003,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27636,
+          "wall": 1.3126375768333673
+        },
+        "P2": {
+          "host_cpu": 0.046156065999999996,
+          "input_bytes": 15229,
+          "native_wall": 1.0103576853871346,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.99,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27640,
+          "wall": 1.102591184899211
+        },
+        "cache": {
+          "host_cpu": 0.0018555799999999678,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01619662158191204
+        },
+        "reconstruction": {
+          "host_cpu": 0.034816483999999814,
+          "input_bytes": 14349,
+          "native_wall": 0.5891355890780687,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.58,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27536,
+          "wall": 0.6662860047072172
+        },
+        "resident": {
+          "host_cpu": 0.0029079780000000888,
+          "input_bytes": 306,
+          "native_wall": 0.0009776577353477478,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27428,
+          "wall": 0.02077941969037056
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "79ddeb38ca704ac13276cfa5fdcb02aa89c2a3987cefa0d7ca1385134381f545",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "324b3a33d1de5238319597726e4720f82d599975b7744bb8c1f3c38233e22f8b"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "79ddeb38ca704ac13276cfa5fdcb02aa89c2a3987cefa0d7ca1385134381f545",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "324b3a33d1de5238319597726e4720f82d599975b7744bb8c1f3c38233e22f8b"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "79ddeb38ca704ac13276cfa5fdcb02aa89c2a3987cefa0d7ca1385134381f545",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "324b3a33d1de5238319597726e4720f82d599975b7744bb8c1f3c38233e22f8b"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 2,
+      "root": "c19root_7e392688fb5d569fe2cd",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.04597884100000016,
+          "input_bytes": 15229,
+          "native_wall": 0.5887961816042662,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.58,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27500,
+          "wall": 0.6844408884644508
+        },
+        "P2": {
+          "host_cpu": 0.03939435599999985,
+          "input_bytes": 15229,
+          "native_wall": 0.8276706170290709,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.81,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27436,
+          "wall": 0.932666277512908
+        },
+        "cache": {
+          "host_cpu": 0.00201562200000005,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01468951441347599
+        },
+        "reconstruction": {
+          "host_cpu": 0.04070340799999972,
+          "input_bytes": 14349,
+          "native_wall": 1.2122591733932495,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 2.0,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27272,
+          "wall": 1.3357015252113342
+        },
+        "resident": {
+          "host_cpu": 0.0034045250000005467,
+          "input_bytes": 306,
+          "native_wall": 0.0015879962593317032,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27548,
+          "wall": 0.02199648693203926
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "c9b80f38cbc92874bde721aece709a5b6e3f5cc8d49bf50490f7d45bcd377e3c",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "bad316851a6a24a89282a71a2118ee8ff5fa7d614118f20f866f13a1f00989be"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "c9b80f38cbc92874bde721aece709a5b6e3f5cc8d49bf50490f7d45bcd377e3c",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "bad316851a6a24a89282a71a2118ee8ff5fa7d614118f20f866f13a1f00989be"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "c9b80f38cbc92874bde721aece709a5b6e3f5cc8d49bf50490f7d45bcd377e3c",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "bad316851a6a24a89282a71a2118ee8ff5fa7d614118f20f866f13a1f00989be"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 3,
+      "root": "c19root_7e392688fb5d569fe2cd",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.03952677799999993,
+          "input_bytes": 15229,
+          "native_wall": 0.5948323272168636,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.59,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27712,
+          "wall": 0.698253221809864
+        },
+        "P2": {
+          "host_cpu": 0.03730988700000015,
+          "input_bytes": 15229,
+          "native_wall": 0.7370313946157694,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 1.72,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27572,
+          "wall": 0.8243913594633341
+        },
+        "cache": {
+          "host_cpu": 0.001712260000000576,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.015978066250681877
+        },
+        "reconstruction": {
+          "host_cpu": 0.04301923600000013,
+          "input_bytes": 14349,
+          "native_wall": 0.5865443982183933,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.5799999999999998,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27564,
+          "wall": 0.6694858651608229
+        },
+        "resident": {
+          "host_cpu": 0.0024276709999995205,
+          "input_bytes": 306,
+          "native_wall": 0.0017094183713197708,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27636,
+          "wall": 0.019265716895461082
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "15b13704d14d4563beccce4bfe77788383218e9391491240250d5a532eff11cf",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "cde0a4feba08aa08d9687179f023083554f3145304acb69d789d7aedb8c5ffa5"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "15b13704d14d4563beccce4bfe77788383218e9391491240250d5a532eff11cf",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "cde0a4feba08aa08d9687179f023083554f3145304acb69d789d7aedb8c5ffa5"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "15b13704d14d4563beccce4bfe77788383218e9391491240250d5a532eff11cf",
+          "ray": [
+            "entity_d79a0790daf36021bb01",
+            "entity_3433d22b31b1da473fc0"
+          ],
+          "right": "unknown",
+          "right_receipt": "cde0a4feba08aa08d9687179f023083554f3145304acb69d789d7aedb8c5ffa5"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "archive",
+      "rep": 4,
+      "root": "c19root_7e392688fb5d569fe2cd",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.04758533500000084,
+          "input_bytes": 15229,
+          "native_wall": 1.2439708393067122,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 2.12,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27576,
+          "wall": 1.3681251853704453
+        },
+        "P2": {
+          "host_cpu": 0.04300666700000022,
+          "input_bytes": 15229,
+          "native_wall": 1.2634192556142807,
+          "output_bytes": 26190,
+          "resources": {
+            "cpu": 2.12,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 48.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27508,
+          "wall": 1.3968843016773462
+        },
+        "cache": {
+          "host_cpu": 0.0013579620000001569,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.015643974766135216
+        },
+        "reconstruction": {
+          "host_cpu": 0.03335424899999939,
+          "input_bytes": 14349,
+          "native_wall": 0.595824658870697,
+          "output_bytes": 40772,
+          "resources": {
+            "cpu": 1.5899999999999999,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 49.0,
+            "selectors": 5.0,
+            "starts": 1.0
+          },
+          "rss_kib": 27568,
+          "wall": 0.674614055082202
+        },
+        "resident": {
+          "host_cpu": 0.002519208999999911,
+          "input_bytes": 306,
+          "native_wall": 0.0010036900639533997,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 27480,
+          "wall": 0.018224669620394707
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "700ad4651a86669916f56677d89097a5761e8b2dd71dae7f71f7db33fe56c3b8",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "3d7e9ac552c1a6261eeef4915b99efa4f331d31f9216b019e6901f5be30f8231"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "700ad4651a86669916f56677d89097a5761e8b2dd71dae7f71f7db33fe56c3b8",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "3d7e9ac552c1a6261eeef4915b99efa4f331d31f9216b019e6901f5be30f8231"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "700ad4651a86669916f56677d89097a5761e8b2dd71dae7f71f7db33fe56c3b8",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "3d7e9ac552c1a6261eeef4915b99efa4f331d31f9216b019e6901f5be30f8231"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "e735c79e557ce197720a0135e55106dbb179eecfc28cd4c5dedfca58e3f187fb",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "3d7e9ac552c1a6261eeef4915b99efa4f331d31f9216b019e6901f5be30f8231"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "e735c79e557ce197720a0135e55106dbb179eecfc28cd4c5dedfca58e3f187fb",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "3d7e9ac552c1a6261eeef4915b99efa4f331d31f9216b019e6901f5be30f8231"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "a4922a099740b3a2d99fe91d5f8f7fc537fc459b5630209a0895698842eba222",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1f5965aafc3b4142aacd56d1d56faefe544c7e5b5ea81cc4e88e80555c0779a6"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "a4922a099740b3a2d99fe91d5f8f7fc537fc459b5630209a0895698842eba222",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1f5965aafc3b4142aacd56d1d56faefe544c7e5b5ea81cc4e88e80555c0779a6"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "a4922a099740b3a2d99fe91d5f8f7fc537fc459b5630209a0895698842eba222",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1f5965aafc3b4142aacd56d1d56faefe544c7e5b5ea81cc4e88e80555c0779a6"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "d3ca4c0db342c3f2628b4ddb62008b37ace43ab00e93a183e007c786ab0177bb",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1f5965aafc3b4142aacd56d1d56faefe544c7e5b5ea81cc4e88e80555c0779a6"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "d3ca4c0db342c3f2628b4ddb62008b37ace43ab00e93a183e007c786ab0177bb",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1f5965aafc3b4142aacd56d1d56faefe544c7e5b5ea81cc4e88e80555c0779a6"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 0,
+      "root": "root_held_mixed",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.16136933800000008,
+          "input_bytes": 44184,
+          "native_wall": 2.7259763050824404,
+          "output_bytes": 84714,
+          "resources": {
+            "cpu": 6.67,
+            "derivations": 4.0,
+            "frames": 8.0,
+            "selected": 194.0,
+            "selectors": 16.0,
+            "starts": 4.0
+          },
+          "rss_kib": 27572,
+          "wall": 3.111208675429225
+        },
+        "P2": {
+          "host_cpu": 0.12674570500000026,
+          "input_bytes": 36826,
+          "native_wall": 2.245001293718815,
+          "output_bytes": 102072,
+          "resources": {
+            "cpu": 4.2,
+            "derivations": 4.0,
+            "frames": 6.0,
+            "selected": 148.0,
+            "selectors": 32.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36900,
+          "wall": 2.492612970992923
+        },
+        "cache": {
+          "host_cpu": 0.002176854000000006,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.0167081281542778
+        },
+        "reconstruction": {
+          "host_cpu": 0.08437327199999967,
+          "input_bytes": 30856,
+          "native_wall": 1.378479976207018,
+          "output_bytes": 56061,
+          "resources": {
+            "cpu": 3.37,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 128.0,
+            "selectors": 16.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36884,
+          "wall": 1.543964458629489
+        },
+        "resident": {
+          "host_cpu": 0.0024300430000003814,
+          "input_bytes": 306,
+          "native_wall": 0.0015529748052358627,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 37004,
+          "wall": 0.020849889144301414
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "a6092afe8473f207d1d2f5f805309b85e3fba410ecf9def02ce6614a9a2b8f74",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "26434532fb53341d76a025585859d89816be4d8ab022ba48cab24c9952786825"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "a6092afe8473f207d1d2f5f805309b85e3fba410ecf9def02ce6614a9a2b8f74",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "26434532fb53341d76a025585859d89816be4d8ab022ba48cab24c9952786825"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "a6092afe8473f207d1d2f5f805309b85e3fba410ecf9def02ce6614a9a2b8f74",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "26434532fb53341d76a025585859d89816be4d8ab022ba48cab24c9952786825"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "dba4113406c219a0d5190dbf092b1ae72a99ec747ca0e70688fff852eafc6fcb",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "26434532fb53341d76a025585859d89816be4d8ab022ba48cab24c9952786825"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "dba4113406c219a0d5190dbf092b1ae72a99ec747ca0e70688fff852eafc6fcb",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "26434532fb53341d76a025585859d89816be4d8ab022ba48cab24c9952786825"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "e3577fb45f3040368bc43b24104c6e481ac26ec0f8e4ae51d07b2693dfcb7738",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8451aed3c5a16a4cb74e9c16631873921a0e93814e35f18cdf922c794c4e8b06"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "e3577fb45f3040368bc43b24104c6e481ac26ec0f8e4ae51d07b2693dfcb7738",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8451aed3c5a16a4cb74e9c16631873921a0e93814e35f18cdf922c794c4e8b06"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "e3577fb45f3040368bc43b24104c6e481ac26ec0f8e4ae51d07b2693dfcb7738",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8451aed3c5a16a4cb74e9c16631873921a0e93814e35f18cdf922c794c4e8b06"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "dac2adbc1e078fcfdc4fcb78be3648099a8f7fd31ea3e02ba49d814a6cbedb49",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8451aed3c5a16a4cb74e9c16631873921a0e93814e35f18cdf922c794c4e8b06"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "dac2adbc1e078fcfdc4fcb78be3648099a8f7fd31ea3e02ba49d814a6cbedb49",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8451aed3c5a16a4cb74e9c16631873921a0e93814e35f18cdf922c794c4e8b06"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 1,
+      "root": "root_held_mixed",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.14118638800000038,
+          "input_bytes": 44184,
+          "native_wall": 2.1649459674954414,
+          "output_bytes": 84714,
+          "resources": {
+            "cpu": 6.130000000000001,
+            "derivations": 4.0,
+            "frames": 8.0,
+            "selected": 194.0,
+            "selectors": 16.0,
+            "starts": 4.0
+          },
+          "rss_kib": 27644,
+          "wall": 2.5532493237406015
+        },
+        "P2": {
+          "host_cpu": 0.13241830099999952,
+          "input_bytes": 36826,
+          "native_wall": 1.5950713474303484,
+          "output_bytes": 102072,
+          "resources": {
+            "cpu": 3.5700000000000003,
+            "derivations": 4.0,
+            "frames": 6.0,
+            "selected": 148.0,
+            "selectors": 32.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36824,
+          "wall": 1.8524653874337673
+        },
+        "cache": {
+          "host_cpu": 0.0030352969999993817,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.017429903149604797
+        },
+        "reconstruction": {
+          "host_cpu": 0.059626044999999905,
+          "input_bytes": 30856,
+          "native_wall": 1.3959057852625847,
+          "output_bytes": 56061,
+          "resources": {
+            "cpu": 3.37,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 128.0,
+            "selectors": 16.0,
+            "starts": 2.0
+          },
+          "rss_kib": 37112,
+          "wall": 1.5443266946822405
+        },
+        "resident": {
+          "host_cpu": 0.003019824999999976,
+          "input_bytes": 306,
+          "native_wall": 0.002065284177660942,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36960,
+          "wall": 0.02169862948358059
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "770294d16cd3b91d73bcd9d166b64d916f2b553d7577481014b79250d4fc2a54",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1e846b019ddbef333eece20cf0ce6fe117b2b55596d65d77be3bbe75fa011123"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "770294d16cd3b91d73bcd9d166b64d916f2b553d7577481014b79250d4fc2a54",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1e846b019ddbef333eece20cf0ce6fe117b2b55596d65d77be3bbe75fa011123"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "770294d16cd3b91d73bcd9d166b64d916f2b553d7577481014b79250d4fc2a54",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1e846b019ddbef333eece20cf0ce6fe117b2b55596d65d77be3bbe75fa011123"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "25edad058746d6b1609a34a8ec3cc6c739ee467ff6d78d969123c17fb9c6f501",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1e846b019ddbef333eece20cf0ce6fe117b2b55596d65d77be3bbe75fa011123"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "25edad058746d6b1609a34a8ec3cc6c739ee467ff6d78d969123c17fb9c6f501",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "1e846b019ddbef333eece20cf0ce6fe117b2b55596d65d77be3bbe75fa011123"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "f042a67dcf3b78894553e1645484e8c62c93e6446757ce7e534de19caf72f325",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8d3f7a6c1c1f7219320f8b4b25fb14440e8a3df9c4a68c1d2a6f5f1409439364"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "f042a67dcf3b78894553e1645484e8c62c93e6446757ce7e534de19caf72f325",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8d3f7a6c1c1f7219320f8b4b25fb14440e8a3df9c4a68c1d2a6f5f1409439364"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "f042a67dcf3b78894553e1645484e8c62c93e6446757ce7e534de19caf72f325",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8d3f7a6c1c1f7219320f8b4b25fb14440e8a3df9c4a68c1d2a6f5f1409439364"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "562da1b5b063be4ee595df66912ea15dabebf0ac60bc6e41210738e75753da28",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8d3f7a6c1c1f7219320f8b4b25fb14440e8a3df9c4a68c1d2a6f5f1409439364"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "562da1b5b063be4ee595df66912ea15dabebf0ac60bc6e41210738e75753da28",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "8d3f7a6c1c1f7219320f8b4b25fb14440e8a3df9c4a68c1d2a6f5f1409439364"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 2,
+      "root": "root_held_mixed",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.15456263000000003,
+          "input_bytes": 44184,
+          "native_wall": 2.269603706896305,
+          "output_bytes": 84714,
+          "resources": {
+            "cpu": 6.22,
+            "derivations": 4.0,
+            "frames": 8.0,
+            "selected": 194.0,
+            "selectors": 16.0,
+            "starts": 4.0
+          },
+          "rss_kib": 27596,
+          "wall": 2.5962883066385984
+        },
+        "P2": {
+          "host_cpu": 0.1129859419999999,
+          "input_bytes": 36826,
+          "native_wall": 1.4842505156993866,
+          "output_bytes": 102072,
+          "resources": {
+            "cpu": 3.46,
+            "derivations": 4.0,
+            "frames": 6.0,
+            "selected": 148.0,
+            "selectors": 32.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36972,
+          "wall": 1.7225747797638178
+        },
+        "cache": {
+          "host_cpu": 0.0015369249999999113,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01649143546819687
+        },
+        "reconstruction": {
+          "host_cpu": 0.07651563399999972,
+          "input_bytes": 30856,
+          "native_wall": 1.447240574285388,
+          "output_bytes": 56061,
+          "resources": {
+            "cpu": 3.4299999999999997,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 128.0,
+            "selectors": 16.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36852,
+          "wall": 1.6267117001116276
+        },
+        "resident": {
+          "host_cpu": 0.0023120949999997364,
+          "input_bytes": 306,
+          "native_wall": 0.0009759645909070969,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36920,
+          "wall": 0.020139556378126144
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "97c09a9830fc3839c4e966f06439df824fdbe5f481d0f22fe41bb857a3bc18a1",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "320cccc77be3b67a7c736cbc43b5a541e6b432f5c4f39fd3a952a2bf6b1b85be"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "97c09a9830fc3839c4e966f06439df824fdbe5f481d0f22fe41bb857a3bc18a1",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "320cccc77be3b67a7c736cbc43b5a541e6b432f5c4f39fd3a952a2bf6b1b85be"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "97c09a9830fc3839c4e966f06439df824fdbe5f481d0f22fe41bb857a3bc18a1",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "320cccc77be3b67a7c736cbc43b5a541e6b432f5c4f39fd3a952a2bf6b1b85be"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "ebe67c84a06ef5b06ae794ac1731baf89c00313f5c9cc876eb4042e9647775f4",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "320cccc77be3b67a7c736cbc43b5a541e6b432f5c4f39fd3a952a2bf6b1b85be"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "ebe67c84a06ef5b06ae794ac1731baf89c00313f5c9cc876eb4042e9647775f4",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "320cccc77be3b67a7c736cbc43b5a541e6b432f5c4f39fd3a952a2bf6b1b85be"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "d86ca473380314032563fc02c09a724b2accfa43bf250c9e056fca69ab355278",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "2b6bec625c34954ef75a6bc6a4a88d897d9debf5dcf59b0f7a338f48f638541a"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "d86ca473380314032563fc02c09a724b2accfa43bf250c9e056fca69ab355278",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "2b6bec625c34954ef75a6bc6a4a88d897d9debf5dcf59b0f7a338f48f638541a"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "d86ca473380314032563fc02c09a724b2accfa43bf250c9e056fca69ab355278",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "2b6bec625c34954ef75a6bc6a4a88d897d9debf5dcf59b0f7a338f48f638541a"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "6cc0935be581525b6ec6a780d5d60125d3cff15f19277f6e2ceef0a1b036f74a",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "2b6bec625c34954ef75a6bc6a4a88d897d9debf5dcf59b0f7a338f48f638541a"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "6cc0935be581525b6ec6a780d5d60125d3cff15f19277f6e2ceef0a1b036f74a",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "2b6bec625c34954ef75a6bc6a4a88d897d9debf5dcf59b0f7a338f48f638541a"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 3,
+      "root": "root_held_mixed",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.1565993670000001,
+          "input_bytes": 44184,
+          "native_wall": 2.2107700556516647,
+          "output_bytes": 84714,
+          "resources": {
+            "cpu": 6.18,
+            "derivations": 4.0,
+            "frames": 8.0,
+            "selected": 194.0,
+            "selectors": 16.0,
+            "starts": 4.0
+          },
+          "rss_kib": 27648,
+          "wall": 2.5594306476414204
+        },
+        "P2": {
+          "host_cpu": 0.11777232800000004,
+          "input_bytes": 36826,
+          "native_wall": 1.3950860258191824,
+          "output_bytes": 102072,
+          "resources": {
+            "cpu": 3.38,
+            "derivations": 4.0,
+            "frames": 6.0,
+            "selected": 148.0,
+            "selectors": 32.0,
+            "starts": 2.0
+          },
+          "rss_kib": 37012,
+          "wall": 1.6335493680089712
+        },
+        "cache": {
+          "host_cpu": 0.001998877000000121,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014826949685811996
+        },
+        "reconstruction": {
+          "host_cpu": 0.0740383609999995,
+          "input_bytes": 30856,
+          "native_wall": 1.660614313557744,
+          "output_bytes": 56061,
+          "resources": {
+            "cpu": 3.6300000000000003,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 128.0,
+            "selectors": 16.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36852,
+          "wall": 1.8223948441445827
+        },
+        "resident": {
+          "host_cpu": 0.0032247679999999335,
+          "input_bytes": 306,
+          "native_wall": 0.0015963166952133179,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36944,
+          "wall": 0.020051060244441032
+        }
+      }
+    },
+    {
+      "arm": "F",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "91d40a56eeb16635dbe79aca1aad1b581878dc8b9f27914eabc84f770e7fe5c3",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "823fd4425cc8243dd6df494eb5c0c3a08ff658f71c80397b33b03c870c078556"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "91d40a56eeb16635dbe79aca1aad1b581878dc8b9f27914eabc84f770e7fe5c3",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "823fd4425cc8243dd6df494eb5c0c3a08ff658f71c80397b33b03c870c078556"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "91d40a56eeb16635dbe79aca1aad1b581878dc8b9f27914eabc84f770e7fe5c3",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "823fd4425cc8243dd6df494eb5c0c3a08ff658f71c80397b33b03c870c078556"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "179818c97e0be023864df96c7cde023ff4cea1dca6f29d1dc8114cf969c6e284",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "823fd4425cc8243dd6df494eb5c0c3a08ff658f71c80397b33b03c870c078556"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "179818c97e0be023864df96c7cde023ff4cea1dca6f29d1dc8114cf969c6e284",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "823fd4425cc8243dd6df494eb5c0c3a08ff658f71c80397b33b03c870c078556"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "c73815e5b7fa357670ff2a830f2d50a786d93e7ca0ba99f20dcdfb822b7486fe",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "31aa313f64fdacb1a8883a191c8707436874a4ae7924ca375283dd2126f73c1f"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "c73815e5b7fa357670ff2a830f2d50a786d93e7ca0ba99f20dcdfb822b7486fe",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "31aa313f64fdacb1a8883a191c8707436874a4ae7924ca375283dd2126f73c1f"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "supported-positive",
+          "left_receipt": "c73815e5b7fa357670ff2a830f2d50a786d93e7ca0ba99f20dcdfb822b7486fe",
+          "ray": [
+            "b",
+            "k"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "31aa313f64fdacb1a8883a191c8707436874a4ae7924ca375283dd2126f73c1f"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "a5e5af1b251144f711c2f93207e8596de4d4e641b54a5bba317141f1cd8ac0c4",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "31aa313f64fdacb1a8883a191c8707436874a4ae7924ca375283dd2126f73c1f"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "a5e5af1b251144f711c2f93207e8596de4d4e641b54a5bba317141f1cd8ac0c4",
+          "ray": [
+            "b",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "31aa313f64fdacb1a8883a191c8707436874a4ae7924ca375283dd2126f73c1f"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 4,
+      "root": "root_held_mixed",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.14892987599999952,
+          "input_bytes": 44184,
+          "native_wall": 2.2542955558747053,
+          "output_bytes": 84714,
+          "resources": {
+            "cpu": 6.2,
+            "derivations": 4.0,
+            "frames": 8.0,
+            "selected": 194.0,
+            "selectors": 16.0,
+            "starts": 4.0
+          },
+          "rss_kib": 27576,
+          "wall": 2.6127693485468626
+        },
+        "P2": {
+          "host_cpu": 0.1134218709999999,
+          "input_bytes": 36826,
+          "native_wall": 1.9567107819020748,
+          "output_bytes": 102072,
+          "resources": {
+            "cpu": 3.93,
+            "derivations": 4.0,
+            "frames": 6.0,
+            "selected": 148.0,
+            "selectors": 32.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36808,
+          "wall": 2.203826589509845
+        },
+        "cache": {
+          "host_cpu": 0.0016064619999998087,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.016006577759981155
+        },
+        "reconstruction": {
+          "host_cpu": 0.06871078299999933,
+          "input_bytes": 30856,
+          "native_wall": 1.434015080332756,
+          "output_bytes": 56061,
+          "resources": {
+            "cpu": 3.41,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 128.0,
+            "selectors": 16.0,
+            "starts": 2.0
+          },
+          "rss_kib": 36872,
+          "wall": 1.5843210685998201
+        },
+        "resident": {
+          "host_cpu": 0.0025683020000002443,
+          "input_bytes": 306,
+          "native_wall": 0.0019835755228996277,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 37012,
+          "wall": 0.01796547695994377
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "171983605bae1f7c88814fdb45685d6c8b608a59c6410019a6dadf22a7b90255",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "d0691d6c3e523c2f988a6a5bce3f26b7a82b1008a44efd553a741dc8ad56ab26"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "171983605bae1f7c88814fdb45685d6c8b608a59c6410019a6dadf22a7b90255",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "d0691d6c3e523c2f988a6a5bce3f26b7a82b1008a44efd553a741dc8ad56ab26"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "171983605bae1f7c88814fdb45685d6c8b608a59c6410019a6dadf22a7b90255",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "d0691d6c3e523c2f988a6a5bce3f26b7a82b1008a44efd553a741dc8ad56ab26"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "8ed6a4218afb85f31c344c5cba5deca1f1a69daa70f78e00d2333bc99194eac2",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "d0691d6c3e523c2f988a6a5bce3f26b7a82b1008a44efd553a741dc8ad56ab26"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "8ed6a4218afb85f31c344c5cba5deca1f1a69daa70f78e00d2333bc99194eac2",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "d0691d6c3e523c2f988a6a5bce3f26b7a82b1008a44efd553a741dc8ad56ab26"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 0,
+      "root": "root_held_partial",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.09644101700000007,
+          "input_bytes": 29888,
+          "native_wall": 1.3528936598449945,
+          "output_bytes": 64385,
+          "resources": {
+            "cpu": 3.34,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 100.0,
+            "selectors": 8.0,
+            "starts": 2.0
+          },
+          "rss_kib": 27468,
+          "wall": 1.5422178748995066
+        },
+        "P2": {
+          "host_cpu": 0.08048068699999966,
+          "input_bytes": 22617,
+          "native_wall": 0.7931780088692904,
+          "output_bytes": 82534,
+          "resources": {
+            "cpu": 1.7800000000000002,
+            "derivations": 2.0,
+            "frames": 3.0,
+            "selected": 76.0,
+            "selectors": 16.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36772,
+          "wall": 0.9378698132932186
+        },
+        "cache": {
+          "host_cpu": 0.0020466140000001687,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.01647440530359745
+        },
+        "reconstruction": {
+          "host_cpu": 0.0575475799999996,
+          "input_bytes": 18489,
+          "native_wall": 0.8473653327673674,
+          "output_bytes": 45695,
+          "resources": {
+            "cpu": 1.84,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 64.0,
+            "selectors": 8.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36800,
+          "wall": 0.9479209072887897
+        },
+        "resident": {
+          "host_cpu": 0.0034568479999999013,
+          "input_bytes": 306,
+          "native_wall": 0.001376992091536522,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36824,
+          "wall": 0.018261658027768135
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "bc55c07b4b3d843b28869184e3d20fbe29b2fd019b60b3f4389895f30451a78d",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "ba5ccb43923805f7fc409cc2786fd744c48e8dab1c906333a9b8a40bab4307c5"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "bc55c07b4b3d843b28869184e3d20fbe29b2fd019b60b3f4389895f30451a78d",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "ba5ccb43923805f7fc409cc2786fd744c48e8dab1c906333a9b8a40bab4307c5"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "bc55c07b4b3d843b28869184e3d20fbe29b2fd019b60b3f4389895f30451a78d",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "ba5ccb43923805f7fc409cc2786fd744c48e8dab1c906333a9b8a40bab4307c5"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "50b6f737fb90b861e977bd6083a26f7b88dce9cbea2f1272eeb943fcd023d732",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "ba5ccb43923805f7fc409cc2786fd744c48e8dab1c906333a9b8a40bab4307c5"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "50b6f737fb90b861e977bd6083a26f7b88dce9cbea2f1272eeb943fcd023d732",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "ba5ccb43923805f7fc409cc2786fd744c48e8dab1c906333a9b8a40bab4307c5"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 1,
+      "root": "root_held_partial",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.07596982300000032,
+          "input_bytes": 29888,
+          "native_wall": 1.2236379757523537,
+          "output_bytes": 64385,
+          "resources": {
+            "cpu": 3.1999999999999997,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 100.0,
+            "selectors": 8.0,
+            "starts": 2.0
+          },
+          "rss_kib": 27684,
+          "wall": 1.3921842407435179
+        },
+        "P2": {
+          "host_cpu": 0.06191081800000031,
+          "input_bytes": 22617,
+          "native_wall": 0.7897579744458199,
+          "output_bytes": 82534,
+          "resources": {
+            "cpu": 1.7800000000000002,
+            "derivations": 2.0,
+            "frames": 3.0,
+            "selected": 76.0,
+            "selectors": 16.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36932,
+          "wall": 0.9149269070476294
+        },
+        "cache": {
+          "host_cpu": 0.00140488300000019,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.013988900929689407
+        },
+        "reconstruction": {
+          "host_cpu": 0.030736908999999812,
+          "input_bytes": 18489,
+          "native_wall": 0.9551239758729935,
+          "output_bytes": 45695,
+          "resources": {
+            "cpu": 1.9500000000000002,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 64.0,
+            "selectors": 8.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36804,
+          "wall": 1.032364409416914
+        },
+        "resident": {
+          "host_cpu": 0.002534792999999702,
+          "input_bytes": 306,
+          "native_wall": 0.0010144002735614777,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36816,
+          "wall": 0.018809648230671883
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "20de190c85031551768231d83a42cc27e6de44437ed567d9a67fc327944c8a03",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "bd029fc620239ec6466f5b453b94fbd97a76ac2c4bbdef6cbc24a629746e793c"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "20de190c85031551768231d83a42cc27e6de44437ed567d9a67fc327944c8a03",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "bd029fc620239ec6466f5b453b94fbd97a76ac2c4bbdef6cbc24a629746e793c"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "20de190c85031551768231d83a42cc27e6de44437ed567d9a67fc327944c8a03",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "bd029fc620239ec6466f5b453b94fbd97a76ac2c4bbdef6cbc24a629746e793c"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "1c66210876c34291c9ca5e9d109af34006dffa4fc65f7f89148115dbd7b0ac61",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "bd029fc620239ec6466f5b453b94fbd97a76ac2c4bbdef6cbc24a629746e793c"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "1c66210876c34291c9ca5e9d109af34006dffa4fc65f7f89148115dbd7b0ac61",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "bd029fc620239ec6466f5b453b94fbd97a76ac2c4bbdef6cbc24a629746e793c"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 2,
+      "root": "root_held_partial",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.07855537600000062,
+          "input_bytes": 29888,
+          "native_wall": 1.2209637835621834,
+          "output_bytes": 64385,
+          "resources": {
+            "cpu": 3.1999999999999997,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 100.0,
+            "selectors": 8.0,
+            "starts": 2.0
+          },
+          "rss_kib": 27592,
+          "wall": 1.3987206313759089
+        },
+        "P2": {
+          "host_cpu": 0.07421705199999984,
+          "input_bytes": 22617,
+          "native_wall": 0.824892420321703,
+          "output_bytes": 82534,
+          "resources": {
+            "cpu": 1.81,
+            "derivations": 2.0,
+            "frames": 3.0,
+            "selected": 76.0,
+            "selectors": 16.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36912,
+          "wall": 0.9894646219909191
+        },
+        "cache": {
+          "host_cpu": 0.0020419489999996543,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014773828908801079
+        },
+        "reconstruction": {
+          "host_cpu": 0.04636081600000086,
+          "input_bytes": 18489,
+          "native_wall": 1.0577194653451443,
+          "output_bytes": 45695,
+          "resources": {
+            "cpu": 2.0500000000000003,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 64.0,
+            "selectors": 8.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36908,
+          "wall": 1.1475042775273323
+        },
+        "resident": {
+          "host_cpu": 0.003214643999999822,
+          "input_bytes": 306,
+          "native_wall": 0.0016307104378938675,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.010000000000000009,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36912,
+          "wall": 0.019839642569422722
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "591c5ad1fb0282bd469815464a4fee3d22eef9d6d3103cb078781e10fc5c4e6b",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "c8cc2a5b7ff750dbb0ea44cb599c0e18c9c1738bcfc189cbfe19480017946c57"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "591c5ad1fb0282bd469815464a4fee3d22eef9d6d3103cb078781e10fc5c4e6b",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "c8cc2a5b7ff750dbb0ea44cb599c0e18c9c1738bcfc189cbfe19480017946c57"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "591c5ad1fb0282bd469815464a4fee3d22eef9d6d3103cb078781e10fc5c4e6b",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "c8cc2a5b7ff750dbb0ea44cb599c0e18c9c1738bcfc189cbfe19480017946c57"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "a33101ff67d47cd1c9e747e95864cc4e077a92e8349dcb29e275e164c75769b4",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "c8cc2a5b7ff750dbb0ea44cb599c0e18c9c1738bcfc189cbfe19480017946c57"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "a33101ff67d47cd1c9e747e95864cc4e077a92e8349dcb29e275e164c75769b4",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "c8cc2a5b7ff750dbb0ea44cb599c0e18c9c1738bcfc189cbfe19480017946c57"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 3,
+      "root": "root_held_partial",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.08725893199999923,
+          "input_bytes": 29888,
+          "native_wall": 1.2082877233624458,
+          "output_bytes": 64385,
+          "resources": {
+            "cpu": 3.19,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 100.0,
+            "selectors": 8.0,
+            "starts": 2.0
+          },
+          "rss_kib": 27628,
+          "wall": 1.390871625393629
+        },
+        "P2": {
+          "host_cpu": 0.06533737100000003,
+          "input_bytes": 22617,
+          "native_wall": 0.8100266456604004,
+          "output_bytes": 82534,
+          "resources": {
+            "cpu": 1.8000000000000003,
+            "derivations": 2.0,
+            "frames": 3.0,
+            "selected": 76.0,
+            "selectors": 16.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36828,
+          "wall": 0.9367566350847483
+        },
+        "cache": {
+          "host_cpu": 0.001532669000000375,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.016040747985243797
+        },
+        "reconstruction": {
+          "host_cpu": 0.04006747499999985,
+          "input_bytes": 18489,
+          "native_wall": 1.0422602780163288,
+          "output_bytes": 45695,
+          "resources": {
+            "cpu": 2.02,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 64.0,
+            "selectors": 8.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36892,
+          "wall": 1.1251667514443398
+        },
+        "resident": {
+          "host_cpu": 0.0027147190000000876,
+          "input_bytes": 306,
+          "native_wall": 0.0014991983771324158,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36952,
+          "wall": 0.021204335615038872
+        }
+      }
+    },
+    {
+      "arm": "D-AB",
+      "comparison": [
+        {
+          "kind": "Clear",
+          "left": "unknown",
+          "left_receipt": "83ceee02debc1571bbffbe78628e6759f2e3543a623ec9ce23615bcd37928dff",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "7f5b0e604e7c2fdd44b823e30ff08aee561a1ab6d93445c64e0ba0890972a53f"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-negative",
+          "left_receipt": "83ceee02debc1571bbffbe78628e6759f2e3543a623ec9ce23615bcd37928dff",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "supported-negative",
+          "right_receipt": "7f5b0e604e7c2fdd44b823e30ff08aee561a1ab6d93445c64e0ba0890972a53f"
+        },
+        {
+          "kind": "KingExposed",
+          "left": "unknown",
+          "left_receipt": "83ceee02debc1571bbffbe78628e6759f2e3543a623ec9ce23615bcd37928dff",
+          "ray": [
+            "a",
+            "k"
+          ],
+          "right": "unknown",
+          "right_receipt": "7f5b0e604e7c2fdd44b823e30ff08aee561a1ab6d93445c64e0ba0890972a53f"
+        },
+        {
+          "kind": "Clear",
+          "left": "supported-positive",
+          "left_receipt": "b01b1fab12c1a61e17aca466a266c661a2afb1f28d62ac621c4658d1d0152625",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "7f5b0e604e7c2fdd44b823e30ff08aee561a1ab6d93445c64e0ba0890972a53f"
+        },
+        {
+          "kind": "Attack",
+          "left": "supported-positive",
+          "left_receipt": "b01b1fab12c1a61e17aca466a266c661a2afb1f28d62ac621c4658d1d0152625",
+          "ray": [
+            "a",
+            "x"
+          ],
+          "right": "supported-positive",
+          "right_receipt": "7f5b0e604e7c2fdd44b823e30ff08aee561a1ab6d93445c64e0ba0890972a53f"
+        }
+      ],
+      "later_answer": null,
+      "matched": true,
+      "population": "constructed",
+      "rep": 4,
+      "root": "root_held_partial",
+      "timings": {
+        "L1": {
+          "host_cpu": 0.09459049300000011,
+          "input_bytes": 29888,
+          "native_wall": 1.2225539796054363,
+          "output_bytes": 64385,
+          "resources": {
+            "cpu": 3.1999999999999997,
+            "derivations": 2.0,
+            "frames": 4.0,
+            "selected": 100.0,
+            "selectors": 8.0,
+            "starts": 2.0
+          },
+          "rss_kib": 27612,
+          "wall": 1.4167355950921774
+        },
+        "P2": {
+          "host_cpu": 0.0796335250000002,
+          "input_bytes": 22617,
+          "native_wall": 0.8114494811743498,
+          "output_bytes": 82534,
+          "resources": {
+            "cpu": 1.8000000000000003,
+            "derivations": 2.0,
+            "frames": 3.0,
+            "selected": 76.0,
+            "selectors": 16.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36928,
+          "wall": 0.964192433282733
+        },
+        "cache": {
+          "host_cpu": 0.0020224520000002855,
+          "input_bytes": 0,
+          "native_wall": 0,
+          "output_bytes": 0,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 0.0,
+            "selected": 0.0,
+            "selectors": 0.0,
+            "starts": 0.0
+          },
+          "rss_kib": 0,
+          "wall": 0.014644935727119446
+        },
+        "reconstruction": {
+          "host_cpu": 0.04633231100000046,
+          "input_bytes": 18489,
+          "native_wall": 1.316010445356369,
+          "output_bytes": 45695,
+          "resources": {
+            "cpu": 2.3,
+            "derivations": 1.0,
+            "frames": 2.0,
+            "selected": 64.0,
+            "selectors": 8.0,
+            "starts": 1.0
+          },
+          "rss_kib": 36864,
+          "wall": 1.406082997098565
+        },
+        "resident": {
+          "host_cpu": 0.0036508680000002514,
+          "input_bytes": 306,
+          "native_wall": 0.0016494840383529663,
+          "output_bytes": 15,
+          "resources": {
+            "cpu": 0.0,
+            "derivations": 0.0,
+            "frames": 1.0,
+            "selected": 0.0,
+            "selectors": 1.0,
+            "starts": 0.0
+          },
+          "rss_kib": 36820,
+          "wall": 0.020645087584853172
+        }
+      }
+    }
+  ]
+}

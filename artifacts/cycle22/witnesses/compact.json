@@ -1,0 +1,947 @@
+{
+  "passed": true,
+  "science": {
+    "config": 64,
+    "controls": {
+      "after_both_open": true,
+      "blocked_source": true,
+      "both_withheld": true,
+      "last_support_removed": true,
+      "open_source": true,
+      "shared": true,
+      "surviving_other": true
+    },
+    "lifecycle": true,
+    "live_stdout": [
+      "7b76749a19b995d9bdb44366d7b909e381b97e5ec084bab4fd8a6497904b99c4",
+      "55e5f713c829b20355cb04732a5723f5257501e351f0d73e3d19646251b2cc45"
+    ],
+    "natural": {
+      "after": [
+        {
+          "decisions": [
+            [
+              "(Clear p_4f761375bd12c0ab0a4153d3 p_edcbba563209e5e547dc7b05 orthogonal after_8ec8c18b42f990953d0a9d5f)",
+              null,
+              null
+            ],
+            [
+              "(Attack p_4f761375bd12c0ab0a4153d3 p_edcbba563209e5e547dc7b05 after_8ec8c18b42f990953d0a9d5f)",
+              null,
+              {
+                "confidence": 0.931095,
+                "stamps": [
+                  "obs_6989dc7c914cc1c1b4b6ee583e4d",
+                  "obs_7a496f12bea50515c14b868f3396",
+                  "rule_obstruction"
+                ],
+                "strength": 1.0
+              }
+            ],
+            [
+              "(Clear p_0510cd30e56386e6e0253137 p_819235a76196fb4a239c143f orthogonal after_8ec8c18b42f990953d0a9d5f)",
+              {
+                "confidence": 0.92178405,
+                "stamps": [
+                  "obs_03f01dcf44ddef17f9c7790c9c54",
+                  "obs_1a90cdf434b2793fedf6188f0594",
+                  "obs_f0a1d4bf9e33681d6751bd3542aa",
+                  "rule_clear-two"
+                ],
+                "strength": 1.0
+              },
+              null
+            ],
+            [
+              "(Attack p_0510cd30e56386e6e0253137 p_819235a76196fb4a239c143f after_8ec8c18b42f990953d0a9d5f)",
+              {
+                "confidence": 0.866937899025,
+                "stamps": [
+                  "obs_03f01dcf44ddef17f9c7790c9c54",
+                  "obs_1a90cdf434b2793fedf6188f0594",
+                  "obs_b875e92896d629692bc518127d1b",
+                  "obs_f0a1d4bf9e33681d6751bd3542aa",
+                  "rule_clear-two",
+                  "rule_rook-attack"
+                ],
+                "strength": 1.0
+              },
+              null
+            ],
+            [
+              "(Implication (Attack p_0510cd30e56386e6e0253137 p_819235a76196fb4a239c143f after_8ec8c18b42f990953d0a9d5f) (KingExposed p_819235a76196fb4a239c143f white after_8ec8c18b42f990953d0a9d5f))",
+              {
+                "confidence": 0.9125662095,
+                "stamps": [
+                  "obs_4acbc3cdae94da9a347d81121e51",
+                  "obs_825270d375254bf259f3bde39c18",
+                  "obs_85f414629d48cf4c635c9da673b7",
+                  "obs_cc2b2f5c844f3ac227e502222b73",
+                  "rule_exposure-white"
+                ],
+                "strength": 1.0
+              },
+              null
+            ],
+            [
+              "(KingExposed p_819235a76196fb4a239c143f white after_8ec8c18b42f990953d0a9d5f)",
+              {
+                "confidence": 0.7911382323851379,
+                "stamps": [
+                  "obs_03f01dcf44ddef17f9c7790c9c54",
+                  "obs_1a90cdf434b2793fedf6188f0594",
+                  "obs_4acbc3cdae94da9a347d81121e51",
+                  "obs_825270d375254bf259f3bde39c18",
+                  "obs_85f414629d48cf4c635c9da673b7",
+                  "obs_b875e92896d629692bc518127d1b",
+                  "obs_cc2b2f5c844f3ac227e502222b73",
+                  "obs_f0a1d4bf9e33681d6751bd3542aa",
+                  "rule_clear-two",
+                  "rule_exposure-white",
+                  "rule_rook-attack"
+                ],
+                "strength": 1.0
+              },
+              null
+            ]
+          ],
+          "native_outputs": [
+            "0055aa6848a9482e4b2322efe066805f2b24bee2cffcc7b6300762ee75b8ab06",
+            "ae9a2c9393f898f88faafa979b996fc99c24fd8f9393491e061a16f91d3ce778"
+          ],
+          "rays": [
+            [
+              "entity_1be521de84a3e5afca4e",
+              "entity_a7a776e509d147072de3"
+            ],
+            [
+              "entity_617ef2ea035c2136933b",
+              "entity_bba3ab6c28796a1dc569"
+            ]
+          ]
+        },
+        {
+          "decisions": [
+            [
+              "(Clear p_792dbb2a5c527d0188c0fd1b p_7874f755921eb9400abcb616 orthogonal after_8ec8c18b42f990953d0a9d5f)",
+              null,
+              null
+            ],
+            [
+              "(Attack p_792dbb2a5c527d0188c0fd1b p_7874f755921eb9400abcb616 after_8ec8c18b42f990953d0a9d5f)",
+              null,
+              {
+                "confidence": 0.931095,
+                "stamps": [
+                  "obs_3afd9cd197b4858b574fb4dd05b3",
+                  "obs_e50fa89f5716655f0257e9731c3b",
+                  "rule_obstruction"
+                ],
+                "strength": 1.0
+              }
+            ]
+          ],
+          "native_outputs": [
+            "e5d1cd16709b8e44c5f03b43f97e18eb60fd4d933b51fa6927cbc3a71be3e69b"
+          ],
+          "rays": [
+            [
+              "entity_cd7a11142303ca4013de",
+              "entity_5525b6416c655712bf44"
+            ]
+          ]
+        }
+      ],
+      "before": [
+        {
+          "decisions": [
+            [
+              "(Clear p_d5e172901fb117887a238711 p_2109e018377b457e8c5ef306 orthogonal state_fb036e012f0d3a19e089f145)",
+              null,
+              null
+            ],
+            [
+              "(Attack p_d5e172901fb117887a238711 p_2109e018377b457e8c5ef306 state_fb036e012f0d3a19e089f145)",
+              null,
+              {
+                "confidence": 0.931095,
+                "stamps": [
+                  "obs_4bcc40d42254ad5b2f47f427db3e",
+                  "obs_51a3b03c4dc4a52b0fa8a40134ea",
+                  "rule_obstruction"
+                ],
+                "strength": 1.0
+              }
+            ],
+            [
+              "(Clear p_b448935058e18df62ae0508b p_a41acfdf1f434aa25ace20f3 orthogonal state_fb036e012f0d3a19e089f145)",
+              null,
+              null
+            ],
+            [
+              "(Attack p_b448935058e18df62ae0508b p_a41acfdf1f434aa25ace20f3 state_fb036e012f0d3a19e089f145)",
+              null,
+              {
+                "confidence": 0.931095,
+                "stamps": [
+                  "obs_560a321005256bac655e0d743d31",
+                  "obs_9a73d054c9d13cd754c40856e136",
+                  "rule_obstruction"
+                ],
+                "strength": 1.0
+              }
+            ],
+            [
+              "(Implication (Attack p_b448935058e18df62ae0508b p_a41acfdf1f434aa25ace20f3 state_fb036e012f0d3a19e089f145) (KingExposed p_a41acfdf1f434aa25ace20f3 white state_fb036e012f0d3a19e089f145))",
+              {
+                "confidence": 0.9125662095,
+                "stamps": [
+                  "obs_24305dad667adb987e49077a7205",
+                  "obs_47d4edb41d2b33316e5a603178de",
+                  "obs_ae7ec8d5af04919f2a1acf70e87c",
+                  "obs_eeb744f0d6924f14557a788767fe",
+                  "rule_exposure-white"
+                ],
+                "strength": 1.0
+              },
+              null
+            ],
+            [
+              "(KingExposed p_a41acfdf1f434aa25ace20f3 white state_fb036e012f0d3a19e089f145)",
+              null,
+              null
+            ]
+          ],
+          "native_outputs": [
+            "875edad8f621116d70d56fe6d40275ef3d6640b4c936eefde9ded2f9c778c742",
+            "c6cfab2f9c610269370cfc8293d00c104366e0d50b744f66090462b293da3824"
+          ],
+          "rays": [
+            [
+              "entity_1be521de84a3e5afca4e",
+              "entity_a7a776e509d147072de3"
+            ],
+            [
+              "entity_617ef2ea035c2136933b",
+              "entity_bba3ab6c28796a1dc569"
+            ]
+          ]
+        },
+        {
+          "decisions": [
+            [
+              "(Clear p_a6f31551a32802d3e5a59932 p_0a31f92196a500bf46728995 orthogonal state_fb036e012f0d3a19e089f145)",
+              null,
+              null
+            ],
+            [
+              "(Attack p_a6f31551a32802d3e5a59932 p_0a31f92196a500bf46728995 state_fb036e012f0d3a19e089f145)",
+              null,
+              {
+                "confidence": 0.931095,
+                "stamps": [
+                  "obs_4f865f6003f48c291e48b2506071",
+                  "obs_bb8370e5dada1dec917880e772bd",
+                  "rule_obstruction"
+                ],
+                "strength": 1.0
+              }
+            ]
+          ],
+          "native_outputs": [
+            "afbfd56ceaf9a2f5d3a4b47fbaf4152e9334315856a61973ad5b2b50eb077c9a"
+          ],
+          "rays": [
+            [
+              "entity_cd7a11142303ca4013de",
+              "entity_5525b6416c655712bf44"
+            ]
+          ]
+        }
+      ]
+    },
+    "residual": [
+      {
+        "arm": "D-AB",
+        "case": 10,
+        "query": "(Attack p_10de903f8731fe02cd75bb8a p_4eb032a59a170734c32555d5 state_6aa36b23a613e8a877cb014c)",
+        "traces": {
+          "(128, 256)": [
+            [
+              64,
+              "unknown",
+              false
+            ],
+            [
+              128,
+              "unknown",
+              false
+            ],
+            [
+              192,
+              "supported-positive",
+              true
+            ],
+            [
+              256,
+              "unknown",
+              false
+            ],
+            [
+              263,
+              "unknown",
+              false
+            ]
+          ]
+        }
+      },
+      {
+        "arm": "D-AB",
+        "case": 10,
+        "query": "(Attack p_5e8bab5fac93e82d540a6da6 p_0ed1f7fdeb516db614c98c70 state_6aa36b23a613e8a877cb014c)",
+        "traces": {
+          "(128, 256)": [
+            [
+              64,
+              "unknown",
+              false
+            ],
+            [
+              128,
+              "unknown",
+              false
+            ],
+            [
+              192,
+              "supported-positive",
+              true
+            ],
+            [
+              256,
+              "unknown",
+              false
+            ],
+            [
+              263,
+              "unknown",
+              false
+            ]
+          ]
+        }
+      }
+    ],
+    "scopes": {
+      "mixed": [
+        [
+          [
+            "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-negative",
+            null,
+            {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            }
+          ],
+          [
+            "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ]
+        ]
+      ],
+      "single-blocked": [
+        [
+          [
+            "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-negative",
+            null,
+            {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            }
+          ],
+          [
+            "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ]
+        ]
+      ],
+      "single-open": [
+        [
+          [
+            "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ]
+        ]
+      ],
+      "two-open": [
+        [
+          [
+            "(Clear p_ea85d91cf23d9bb4bb5fdd53 p_8e1d475fd883ba294369fba8 orthogonal after_1b0bacde82dce03cb5384ac0)",
+            "supported-positive",
+            {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_0b0f91310217ba30fe53c8ecce96",
+                "obs_ae45424f497c1f34c6bcb8de28d2",
+                "obs_db2076b31f2d874e09d2efa72dab",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Attack p_ea85d91cf23d9bb4bb5fdd53 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0)",
+            "supported-positive",
+            {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_0b0f91310217ba30fe53c8ecce96",
+                "obs_ae45424f497c1f34c6bcb8de28d2",
+                "obs_db2076b31f2d874e09d2efa72dab",
+                "obs_fc0cab4c545831d5076985042fd6",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Implication (Attack p_ea85d91cf23d9bb4bb5fdd53 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0) (KingExposed p_8e1d475fd883ba294369fba8 white after_1b0bacde82dce03cb5384ac0))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_0abcd9384b6341bb4b538e89d54d",
+                "obs_78c45de11f6749f4916f61ff4f84",
+                "obs_f0c457fb90d2e070db007efb9198",
+                "obs_f685dbc6165983bb1dcaea327e8a",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Clear p_144ea07b517d8b9bd0d2b5e2 p_8e1d475fd883ba294369fba8 orthogonal after_1b0bacde82dce03cb5384ac0)",
+            "supported-positive",
+            {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_6da020315aa5dfa11bde88423618",
+                "obs_9913293a356de420a7b0def2910e",
+                "obs_acfa9fc74a4834c68700a94367a3",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Attack p_144ea07b517d8b9bd0d2b5e2 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0)",
+            "supported-positive",
+            {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_6da020315aa5dfa11bde88423618",
+                "obs_9913293a356de420a7b0def2910e",
+                "obs_acfa9fc74a4834c68700a94367a3",
+                "obs_d3c4c6b9e2179c4ce09030ab1815",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Implication (Attack p_144ea07b517d8b9bd0d2b5e2 p_8e1d475fd883ba294369fba8 after_1b0bacde82dce03cb5384ac0) (KingExposed p_8e1d475fd883ba294369fba8 white after_1b0bacde82dce03cb5384ac0))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_0abcd9384b6341bb4b538e89d54d",
+                "obs_6d32e3df9b32e2e48b3a09f44fd0",
+                "obs_78c45de11f6749f4916f61ff4f84",
+                "obs_f0c457fb90d2e070db007efb9198",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(KingExposed p_8e1d475fd883ba294369fba8 white after_1b0bacde82dce03cb5384ac0)",
+            "supported-positive",
+            {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_0abcd9384b6341bb4b538e89d54d",
+                "obs_0b0f91310217ba30fe53c8ecce96",
+                "obs_78c45de11f6749f4916f61ff4f84",
+                "obs_ae45424f497c1f34c6bcb8de28d2",
+                "obs_db2076b31f2d874e09d2efa72dab",
+                "obs_f0c457fb90d2e070db007efb9198",
+                "obs_f685dbc6165983bb1dcaea327e8a",
+                "obs_fc0cab4c545831d5076985042fd6",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ]
+        ]
+      ],
+      "withdraw-blocked-path": [
+        [
+          [
+            "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-negative",
+            null,
+            {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            }
+          ],
+          [
+            "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.92178405,
+              "stamps": [
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.866937899025,
+              "stamps": [
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)",
+            "supported-positive",
+            {
+              "confidence": 0.7911382323851379,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5601e838b051011d2d6c2cc6356e",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "obs_cc993751d0ef61f2554319782f84",
+                "obs_e6c69f5130629039dcace4d68d3f",
+                "obs_ea7144d8423ad6bb1b930a95a322",
+                "rule_clear-two",
+                "rule_exposure-white",
+                "rule_rook-attack"
+              ],
+              "strength": 1.0
+            },
+            null
+          ]
+        ]
+      ],
+      "withdraw-both": [
+        [
+          [
+            "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-negative",
+            null,
+            {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            }
+          ],
+          [
+            "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ]
+        ]
+      ],
+      "withdraw-open-path": [
+        [
+          [
+            "(Clear p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "supported-negative",
+            null,
+            {
+              "confidence": 0.931095,
+              "stamps": [
+                "obs_79d1512e7fa227914afde4318b9b",
+                "obs_807e3365cdd2d7039f7eca531f8e",
+                "rule_obstruction"
+              ],
+              "strength": 1.0
+            }
+          ],
+          [
+            "(Implication (Attack p_f0386d2f10f3f994bc0eebcc p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_90bb24cdad08ed4d7cc83f33c418",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(Clear p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce orthogonal state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ],
+          [
+            "(Implication (Attack p_d126ae8a4b3f19ad44593e2d p_b494cf35aec19dd1c49e65ce state_development_mixed) (KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed))",
+            "supported-positive",
+            {
+              "confidence": 0.9125662095,
+              "stamps": [
+                "obs_2308b0df407db9cf5a69074c0bcb",
+                "obs_5a9de90095ab935dd019c0300f81",
+                "obs_9bc5c5a3b66ec6d41014ca643a1e",
+                "obs_bc9893918cdde0563f65e49e8a21",
+                "rule_exposure-white"
+              ],
+              "strength": 1.0
+            },
+            null
+          ],
+          [
+            "(KingExposed p_b494cf35aec19dd1c49e65ce white state_development_mixed)",
+            "unknown",
+            null,
+            null
+          ]
+        ]
+      ]
+    }
+  },
+  "signature": "a8c1fb44d1479445bcea86ebcd548cc697c632f2d341f0143a1b3c4ab9eac9f7"
+}
