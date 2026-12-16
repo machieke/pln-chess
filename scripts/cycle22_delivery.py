@@ -99,6 +99,11 @@ def summarize():
         peak_rss_kib=int(stat("Maximum resident set size (kbytes)")),
         cpu_scope="Full inherited driver and children, including canonical comparisons and the C22 test subset.",
     )
+    prior = read_json(OUT / "superseded-history/termination.json")
+    cost["superseded_run"] = prior
+    cost["total_observed_cpu_seconds"] = (
+        cost["user"] + cost["system"] + prior["observed_cpu_seconds"]
+    )
     publish("verification/source", f)
     publish(
         "verification/preservation",
@@ -171,6 +176,14 @@ def pack():
         item["asset"] = names[item["asset"]]
     m["study"] = "Cycle 22"
     write_json(dst, m)
+    if dst.stat().st_size >= 5 * 1024**2:
+        # Keep the established manifest schema, with one compact JSON row per file.
+        rows = m.pop("files")
+        header = json.dumps(m, sort_keys=True, indent=2)[:-1].rstrip()
+        encoded = ",\n".join(
+            json.dumps(r, sort_keys=True, separators=(",", ":")) for r in rows
+        )
+        dst.write_text(header + ',\n  "files": [\n' + encoded + "\n  ]\n}\n")
     m = packs.load(dst)
     assert packs.verify(OUT, m)["passed"]
     target = OUT / "restored-evidence"
