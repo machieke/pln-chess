@@ -1,0 +1,4058 @@
+{
+  "complete": true,
+  "conflicts": 0,
+  "controls": {
+    "backward": {
+      "kept": 388,
+      "losses": [],
+      "supported": 388
+    },
+    "checks": {
+      "actor": true,
+      "all-supplied": true,
+      "blocked": true,
+      "blocked_three": true,
+      "exposure_withdrawn_attack_intact": true,
+      "irrelevant": true,
+      "kind": true,
+      "king-owner": true,
+      "mixed-blocked-three": true,
+      "mixed-open": true,
+      "no-exposure": true,
+      "no-extension": true,
+      "no-terminal": true,
+      "open_two": true,
+      "refit": true,
+      "reflect": true,
+      "rename": true,
+      "source-owner": true,
+      "terminal_withdrawn_clear_intact": true,
+      "transpose-EEU": true,
+      "transpose-OEE": true,
+      "unknown": true,
+      "withdraw-paths-0": true,
+      "withdraw-paths-1": true,
+      "withdraw-paths-2": true
+    },
+    "cube_failures": []
+  },
+  "dependence_count": {
+    "development": 10,
+    "held": 20
+  },
+  "dependence_examples": {
+    "development": {
+      "attack": "(Attack p_dcfa6d66b05ef5c753d73607 p_49b43435652443334663de7a after_e1dd43e9a7875151e1ebeeca)",
+      "clear": "(Clear p_dcfa6d66b05ef5c753d73607 p_49b43435652443334663de7a orthogonal after_e1dd43e9a7875151e1ebeeca)",
+      "native_clear": [
+        [
+          "Sentence",
+          [
+            [
+              "Clear",
+              "p_dcfa6d66b05ef5c753d73607",
+              "p_49b43435652443334663de7a",
+              "orthogonal",
+              "after_e1dd43e9a7875151e1ebeeca"
+            ],
+            [
+              "stv",
+              "1.0",
+              "0.8867040092307691"
+            ]
+          ],
+          [
+            "obs_17517e57c27b62fbcee1405a6ba2",
+            "obs_49762c763ca2ed43314ea8e23fa3",
+            "obs_a26ce7d733f92059102f6a2f70c3",
+            "obs_c80829fc993c53b08fb705e53684",
+            "rule_clear-three",
+            "train_01ed4fdfd69add0e2c83450b",
+            "train_43512a1a608f8ca50462e9f9",
+            "train_48b83a59b7726309ea4649bd",
+            "train_49e4841a730f05058d2c8e64",
+            "train_7e08e278746cecf46a9c870f",
+            "train_7e56314dea54f09147d42d6f",
+            "train_9a932d558e8d5ef17e2312fb",
+            "train_c58b255d4036ad40f0d93c65",
+            "train_ddc15c886b7173cae80c14a5",
+            "train_ef7af5998eaf7e099caebc82",
+            "train_f460b4f4babaa725efac7883",
+            "train_fb379309628527814244662d"
+          ]
+        ]
+      ],
+      "native_conditional": [
+        "Sentence",
+        [
+          [
+            "Implication",
+            [
+              "Clear",
+              "p_dcfa6d66b05ef5c753d73607",
+              "$_12",
+              "orthogonal",
+              "after_e1dd43e9a7875151e1ebeeca"
+            ],
+            [
+              "Attack",
+              "p_dcfa6d66b05ef5c753d73607",
+              "$_12",
+              "after_e1dd43e9a7875151e1ebeeca"
+            ]
+          ],
+          [
+            "stv",
+            "1.0",
+            "0.9503999999999998"
+          ]
+        ],
+        [
+          "obs_22eba7749be0b99f5ab869277a2d",
+          "rule_rook-attack",
+          "train_01ed4fdfd69add0e2c83450b",
+          "train_124c4bbdc3d84b3897b16fcc",
+          "train_26df17037246768b136ea6f6",
+          "train_3865c739f371d9b718e64faa",
+          "train_43512a1a608f8ca50462e9f9",
+          "train_48b83a59b7726309ea4649bd",
+          "train_49e4841a730f05058d2c8e64",
+          "train_5cb0673ab5a0cd85f5ab3926",
+          "train_748746997b46c55c96e9aa93",
+          "train_7e08e278746cecf46a9c870f",
+          "train_7e56314dea54f09147d42d6f",
+          "train_7f7fe8212a7310289210889c",
+          "train_818f82089fae883a8ba87d86",
+          "train_927966ad15b55ddde21fcd44",
+          "train_9a932d558e8d5ef17e2312fb",
+          "train_a3a8729152d6450a6dfcf9a5",
+          "train_c385356016dedc1c82e21d2a",
+          "train_c58b255d4036ad40f0d93c65",
+          "train_c6735f66668c6b57f7233f35",
+          "train_cac9f3a1eb60c6f37da6c0bb",
+          "train_ddc15c886b7173cae80c14a5",
+          "train_ef7af5998eaf7e099caebc82",
+          "train_f460b4f4babaa725efac7883",
+          "train_fb379309628527814244662d"
+        ]
+      ],
+      "overlap": [
+        "train_01ed4fdfd69add0e2c83450b",
+        "train_43512a1a608f8ca50462e9f9",
+        "train_48b83a59b7726309ea4649bd",
+        "train_49e4841a730f05058d2c8e64",
+        "train_7e08e278746cecf46a9c870f",
+        "train_7e56314dea54f09147d42d6f",
+        "train_9a932d558e8d5ef17e2312fb",
+        "train_c58b255d4036ad40f0d93c65",
+        "train_ddc15c886b7173cae80c14a5",
+        "train_ef7af5998eaf7e099caebc82",
+        "train_f460b4f4babaa725efac7883",
+        "train_fb379309628527814244662d"
+      ],
+      "policy": "L1",
+      "prefix": 55,
+      "receipt": "1f8be7a68a02faf8ca4e5456f9e3ec8b0cfefdd9cf279cd2b68213a1a59a9f7d",
+      "root": "c19root_2e798956db130f08b4de",
+      "stage": "after"
+    },
+    "held": {
+      "attack": "(Attack p_2717d1412d199f4a4f8e3c1c p_072e70d0a6ed14851c574ea0 state_5cc552740c20e8998cc075dd)",
+      "clear": "(Clear p_2717d1412d199f4a4f8e3c1c p_072e70d0a6ed14851c574ea0 orthogonal state_5cc552740c20e8998cc075dd)",
+      "native_clear": [
+        [
+          "Sentence",
+          [
+            [
+              "Clear",
+              "p_2717d1412d199f4a4f8e3c1c",
+              "p_072e70d0a6ed14851c574ea0",
+              "orthogonal",
+              "state_5cc552740c20e8998cc075dd"
+            ],
+            [
+              "stv",
+              "1.0",
+              "0.8867040092307691"
+            ]
+          ],
+          [
+            "obs_072fcc39956bfe7d90aceac29e8d",
+            "obs_580f8fb4172e9f4d1b604483d7fc",
+            "obs_ed927ca043089ea612ab8b6c4897",
+            "obs_feb1f3f76146411d1bb7b6f57865",
+            "rule_clear-three",
+            "train_01ed4fdfd69add0e2c83450b",
+            "train_43512a1a608f8ca50462e9f9",
+            "train_48b83a59b7726309ea4649bd",
+            "train_49e4841a730f05058d2c8e64",
+            "train_7e08e278746cecf46a9c870f",
+            "train_7e56314dea54f09147d42d6f",
+            "train_9a932d558e8d5ef17e2312fb",
+            "train_c58b255d4036ad40f0d93c65",
+            "train_ddc15c886b7173cae80c14a5",
+            "train_ef7af5998eaf7e099caebc82",
+            "train_f460b4f4babaa725efac7883",
+            "train_fb379309628527814244662d"
+          ]
+        ]
+      ],
+      "native_conditional": [
+        "Sentence",
+        [
+          [
+            "Implication",
+            [
+              "Clear",
+              "p_2717d1412d199f4a4f8e3c1c",
+              "$_12",
+              "orthogonal",
+              "state_5cc552740c20e8998cc075dd"
+            ],
+            [
+              "Attack",
+              "p_2717d1412d199f4a4f8e3c1c",
+              "$_12",
+              "state_5cc552740c20e8998cc075dd"
+            ]
+          ],
+          [
+            "stv",
+            "1.0",
+            "0.9503999999999998"
+          ]
+        ],
+        [
+          "obs_5bfcd11abfe5891ea90032396371",
+          "rule_rook-attack",
+          "train_01ed4fdfd69add0e2c83450b",
+          "train_124c4bbdc3d84b3897b16fcc",
+          "train_26df17037246768b136ea6f6",
+          "train_3865c739f371d9b718e64faa",
+          "train_43512a1a608f8ca50462e9f9",
+          "train_48b83a59b7726309ea4649bd",
+          "train_49e4841a730f05058d2c8e64",
+          "train_5cb0673ab5a0cd85f5ab3926",
+          "train_748746997b46c55c96e9aa93",
+          "train_7e08e278746cecf46a9c870f",
+          "train_7e56314dea54f09147d42d6f",
+          "train_7f7fe8212a7310289210889c",
+          "train_818f82089fae883a8ba87d86",
+          "train_927966ad15b55ddde21fcd44",
+          "train_9a932d558e8d5ef17e2312fb",
+          "train_a3a8729152d6450a6dfcf9a5",
+          "train_c385356016dedc1c82e21d2a",
+          "train_c58b255d4036ad40f0d93c65",
+          "train_c6735f66668c6b57f7233f35",
+          "train_cac9f3a1eb60c6f37da6c0bb",
+          "train_ddc15c886b7173cae80c14a5",
+          "train_ef7af5998eaf7e099caebc82",
+          "train_f460b4f4babaa725efac7883",
+          "train_fb379309628527814244662d"
+        ]
+      ],
+      "overlap": [
+        "train_01ed4fdfd69add0e2c83450b",
+        "train_43512a1a608f8ca50462e9f9",
+        "train_48b83a59b7726309ea4649bd",
+        "train_49e4841a730f05058d2c8e64",
+        "train_7e08e278746cecf46a9c870f",
+        "train_7e56314dea54f09147d42d6f",
+        "train_9a932d558e8d5ef17e2312fb",
+        "train_c58b255d4036ad40f0d93c65",
+        "train_ddc15c886b7173cae80c14a5",
+        "train_ef7af5998eaf7e099caebc82",
+        "train_f460b4f4babaa725efac7883",
+        "train_fb379309628527814244662d"
+      ],
+      "policy": "L1",
+      "prefix": 55,
+      "receipt": "cdf7530dad9d2c6d902d32ca7ca7247e201831afb61b2eed4eadbc1b0e090a37",
+      "root": "c19root_22867ed3263805b29adb",
+      "stage": "before"
+    }
+  },
+  "held_sole_source": [
+    {
+      "arm": "L3-D",
+      "file": "witnesses/L3-D-L1.json.gz",
+      "policy": "L1",
+      "receipt": "97fbca10d49843367aeff615faae1c83d4479b4ce2b5d2dba18b8eac20177d7f",
+      "root": "c19root_22867ed3263805b29adb",
+      "sha256": "8b556c93d66671eae5fb6b3cf785ed26ff636eb9c28f385f48f95e7e18b289f1",
+      "stage": "before"
+    },
+    {
+      "arm": "L3-D",
+      "file": "witnesses/L3-D-P2.json.gz",
+      "policy": "P2",
+      "receipt": "96d7d994ae0ae07aaf0ff1b626a1a7036cc66cf02685b768c6d11c1cd25fba65",
+      "root": "c19root_22867ed3263805b29adb",
+      "sha256": "f307106f0448570e612d9470734e338105b03789accfb95d4bc0cf69b01a73b3",
+      "stage": "before"
+    },
+    {
+      "arm": "S3",
+      "file": "witnesses/S3-L1.json.gz",
+      "policy": "L1",
+      "receipt": "8d6b44c05e1767fdbc0dd01af28a28eb600b3c2041686e9e452ac0b821d5c82d",
+      "root": "c19root_22867ed3263805b29adb",
+      "sha256": "a6e2a65def5a23950197c4244f8da1176c5a64e1ab2c16c615f32b2f8496826e",
+      "stage": "before"
+    },
+    {
+      "arm": "S3",
+      "file": "witnesses/S3-P2.json.gz",
+      "policy": "P2",
+      "receipt": "7b943976a36c0676a43618e456e1449ff7d22989b1285379aa575bc70d3095dc",
+      "root": "c19root_22867ed3263805b29adb",
+      "sha256": "e4d7290202fc59bd8588ae74d1c80977ad1156efba9469978e6033159815ea9f",
+      "stage": "before"
+    }
+  ],
+  "matched": {
+    "development": {
+      "Attack": {
+        "available": 149,
+        "kept": 149
+      },
+      "Clear": {
+        "available": 73,
+        "kept": 73
+      },
+      "KingExposed": {
+        "available": 10,
+        "kept": 10
+      }
+    },
+    "held": {
+      "Attack": {
+        "available": 127,
+        "kept": 127
+      },
+      "Clear": {
+        "available": 67,
+        "kept": 67
+      },
+      "KingExposed": {
+        "available": 20,
+        "kept": 20
+      }
+    }
+  },
+  "metrics": [
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 15,
+        "unknown_pending": 4,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 5,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported-positive": 5,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 15,
+        "unknown_pending": 4,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 19,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 5,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported-positive": 5,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 19,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported_unmeasured": 0,
+        "unknown": 13,
+        "unknown_exhausted": 13,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported_unmeasured": 0,
+        "unknown": 7,
+        "unknown_exhausted": 7,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 15,
+        "unknown_pending": 4,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported_unmeasured": 0,
+        "unknown": 24,
+        "unknown_exhausted": 20,
+        "unknown_pending": 4,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported_unmeasured": 0,
+        "unknown": 13,
+        "unknown_exhausted": 13,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported_unmeasured": 0,
+        "unknown": 7,
+        "unknown_exhausted": 7,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 19,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported_unmeasured": 0,
+        "unknown": 24,
+        "unknown_exhausted": 24,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 15,
+        "unknown_pending": 4,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 5,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported-positive": 5,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 15,
+        "unknown_pending": 4,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 19,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 5,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported-positive": 5,
+        "supported_unmeasured": 0,
+        "unknown": 19,
+        "unknown_exhausted": 19,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported_unmeasured": 0,
+        "unknown": 7,
+        "unknown_exhausted": 7,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported_unmeasured": 0,
+        "unknown": 26,
+        "unknown_exhausted": 25,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported_unmeasured": 0,
+        "unknown": 24,
+        "unknown_exhausted": 23,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 5,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-negative": 5,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 18,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 5,
+        "unknown_exhausted": 5,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 19,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported-negative": 19,
+        "supported_unmeasured": 0,
+        "unknown": 7,
+        "unknown_exhausted": 7,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 26,
+        "supported_unmeasured": 0,
+        "unknown": 26,
+        "unknown_exhausted": 26,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 5,
+        "observations": 24,
+        "supported_unmeasured": 0,
+        "unknown": 24,
+        "unknown_exhausted": 24,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 13,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 10,
+        "measured_positive": 10,
+        "observations": 24,
+        "supported-positive": 10,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 13,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 4,
+        "supported_unmeasured": 0,
+        "unknown": 4,
+        "unknown_exhausted": 4,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 2,
+        "supported_unmeasured": 0,
+        "unknown": 2,
+        "unknown_exhausted": 2,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2,
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 14,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-D",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 10,
+        "measured_positive": 10,
+        "observations": 22,
+        "supported-positive": 10,
+        "supported_unmeasured": 0,
+        "unknown": 12,
+        "unknown_exhausted": 12,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported_unmeasured": 0,
+        "unknown": 7,
+        "unknown_exhausted": 7,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported_unmeasured": 0,
+        "unknown": 13,
+        "unknown_exhausted": 13,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 13,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 10,
+        "observations": 24,
+        "supported_unmeasured": 0,
+        "unknown": 24,
+        "unknown_exhausted": 23,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 0,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported_unmeasured": 0,
+        "unknown": 7,
+        "unknown_exhausted": 7,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 4,
+        "supported_unmeasured": 0,
+        "unknown": 4,
+        "unknown_exhausted": 4,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 2,
+        "supported_unmeasured": 0,
+        "unknown": 2,
+        "unknown_exhausted": 2,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2,
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported_unmeasured": 0,
+        "unknown": 13,
+        "unknown_exhausted": 13,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 14,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "L3-S",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 10,
+        "observations": 22,
+        "supported_unmeasured": 0,
+        "unknown": 22,
+        "unknown_exhausted": 22,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 13,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 10,
+        "measured_positive": 10,
+        "observations": 24,
+        "supported-positive": 10,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 13,
+        "unknown_pending": 1,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 4,
+        "supported_unmeasured": 0,
+        "unknown": 4,
+        "unknown_exhausted": 4,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 2,
+        "supported_unmeasured": 0,
+        "unknown": 2,
+        "unknown_exhausted": 2,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2,
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 13,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-positive": 13,
+        "supported_unmeasured": 0,
+        "unknown": 14,
+        "unknown_exhausted": 14,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "S3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 10,
+        "measured_positive": 10,
+        "observations": 22,
+        "supported-positive": 10,
+        "supported_unmeasured": 0,
+        "unknown": 12,
+        "unknown_exhausted": 12,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported_unmeasured": 0,
+        "unknown": 13,
+        "unknown_exhausted": 13,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported_unmeasured": 0,
+        "unknown": 27,
+        "unknown_exhausted": 27,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 10,
+        "observations": 24,
+        "supported_unmeasured": 0,
+        "unknown": 24,
+        "unknown_exhausted": 24,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 6,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-negative": 6,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 7,
+        "measured_positive": 7,
+        "observations": 13,
+        "supported-positive": 7,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 6,
+        "supported_unmeasured": 0,
+        "unknown": 6,
+        "unknown_exhausted": 6,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 4,
+        "supported_unmeasured": 0,
+        "unknown": 4,
+        "unknown_exhausted": 4,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 2,
+        "supported_unmeasured": 0,
+        "unknown": 2,
+        "unknown_exhausted": 2,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        2,
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 14,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported-negative": 14,
+        "supported_unmeasured": 0,
+        "unknown": 13,
+        "unknown_exhausted": 13,
+        "wrong": 0
+      },
+      "kind": "Attack",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 13,
+        "observations": 27,
+        "supported_unmeasured": 0,
+        "unknown": 27,
+        "unknown_exhausted": 27,
+        "wrong": 0
+      },
+      "kind": "Clear",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 0,
+        "observations": 24,
+        "supported-positive": 24,
+        "supported_unmeasured": 24,
+        "wrong": 0
+      },
+      "kind": "Conditional",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "arm": "Z3",
+      "counts": {
+        "correct_contrary": 0,
+        "correct_positive": 0,
+        "measured_positive": 10,
+        "observations": 22,
+        "supported_unmeasured": 0,
+        "unknown": 22,
+        "unknown_exhausted": 22,
+        "wrong": 0
+      },
+      "kind": "KingExposed",
+      "lengths": [
+        3
+      ],
+      "policy": "P2",
+      "split": "held"
+    }
+  ],
+  "models": {
+    "L3-D": "04169e0dc6f47c2beccb39d84a1be805bf7f244694b8ca854446cac247e4a1dd",
+    "L3-S": "7ba123ea3efce3da27b0f03df026a7e214b1aca7e167ac6a306d40f69fad6e32",
+    "S3": "b1ee0f441de2078d15bdd71d1b5c17c2f9f0fecb2e90f032f892e391589c186d",
+    "Z3": "46f673a167ed45b1bcf1e5d0e70eb82f284e7605aed5913591903637e8524b20"
+  },
+  "observation_file": "81a48fcb99eac4b924de095a1604fea146d04102c34af64e8fdaef9689519cfd",
+  "observations": {
+    "development": 1088,
+    "held": 1112
+  },
+  "outcome": "A",
+  "paired": [
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 4,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 4,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 10,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 1,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 3,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 4,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 4,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 10,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 12,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 4,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 4,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 10,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 1,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 3,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 8,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 1,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 3,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 2,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 1,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 15,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 12,
+      "policy": "L1",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 4,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 4,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 10,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 1,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 3,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 4,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 4,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 10,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 12,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 4,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 4,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 10,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 1,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 3,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 8,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 10,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 1,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 3,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 2,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 1,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 15,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 12,
+      "policy": "P2",
+      "split": "development"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 2,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 15,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 2,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 3,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 1,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 3,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 3,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 1,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 16,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 15,
+      "policy": "L1",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 2,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-D",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "L3-S",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "L3-S",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 14,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 2,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "supported-positive",
+      "kind": "KingExposed",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "S3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "supported-negative",
+      "kind": "Attack",
+      "n": 7,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 3,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Attack",
+      "n": 1,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-negative",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 6,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Attack",
+      "n": 3,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 3,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Clear",
+      "n": 1,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Clear",
+      "n": 16,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "supported-positive",
+      "arm": "Z3",
+      "before": "supported-positive",
+      "kind": "Conditional",
+      "n": 12,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "Conditional",
+      "n": 3,
+      "policy": "P2",
+      "split": "held"
+    },
+    {
+      "after": "unknown",
+      "arm": "Z3",
+      "before": "unknown",
+      "kind": "KingExposed",
+      "n": 14,
+      "policy": "P2",
+      "split": "held"
+    }
+  ],
+  "root_counts": {
+    "development": 12,
+    "held": 12
+  },
+  "wrong": 0
+}
