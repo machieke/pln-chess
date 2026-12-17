@@ -1,0 +1,1 @@
+(Rule clear-three (Implication (RayPath $a $t (Cons $c1 (Cons $c2 (Cons $c3 Nil))) $shape $s) (Implication (Empty $c1 $s) (Implication (Empty $c2 $s) (Implication (Empty $c3 $s) (Clear $a $t $shape $s))))))
