@@ -74,7 +74,7 @@ def validated_generation(name):
     return value
 
 
-def compile_model(arm, generation=None, *, extension=EXTENSION):
+def compile_model(arm, *, extension=EXTENSION):
     if arm not in (*ARMS, "prior", "refit", "all-supplied"):
         raise ValueError("Unregistered arm")
     parent_name = "S-AA" if arm == "L3-S" else "D-AB"
@@ -102,10 +102,10 @@ def compile_model(arm, generation=None, *, extension=EXTENSION):
         )
         imports.append(dict(name=name, payload=digest(payload), **payload))
     rules = list(base)
+    generation = None
     if arm in ("L3-D", "L3-S", "refit"):
-        if generation is None:
-            filename = "refit" if arm == "refit" else "learned"
-            generation = validated_generation(filename)
+        filename = "refit" if arm == "refit" else "learned"
+        generation = validated_generation(filename)
         tv = generation["truth_value"]
         ancestry = generation["ancestry"]
         evidence = generation["evidence"]
@@ -118,8 +118,6 @@ def compile_model(arm, generation=None, *, extension=EXTENSION):
             or not all(a.startswith("tcec_game_") for a in ancestry)
         ):
             raise ValueError("Invalid learned generation")
-    elif generation is not None:
-        raise ValueError("Unexpected learning generation")
     elif arm != "Z3":
         generation = component(
             dict(strength=0.5, confidence=0.0)

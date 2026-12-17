@@ -93,3 +93,26 @@ def test_live_refit_rejects_old_generation(tmp_path):
         with pytest.raises(Stale):
             host.result(t)
         assert old["identity"]["model"] != host.result(t2)["identity"]["model"]
+
+
+def test_native_revision_keeps_measured_false_consequent(tmp_path):
+    from research.cycle23.learning import fit
+    from research.cycle15.observations import ray
+    from pln_chess.common import digest
+
+    root = read_json(ART / "registration/cohort.json")["training"][0]
+    state = root["state"]
+    pieces = {p["id"]: p for p in state["pieces"]}
+    path = ray(pieces[root["attacker"]]["cell"], pieces[root["target"]]["cell"])[1]
+    reference = deepcopy(state)
+    reference["pieces"].append(
+        dict(id="reference_blocker", kind="pawn", owner="black", cell=list(path[0]))
+    )
+    row = annotate(root, state, reference)
+    meter = Meter(
+        Path(os.environ.get("C23_TEST_METER", tmp_path / "meter")),
+        "verify-c23-negative-revision",
+    )
+    value, steps, _ = fit([row], meter, reference_states={digest(reference): reference})
+    assert value["truth_value"] == {"strength": 0.0, "confidence": 0.5}
+    assert steps[0]["annotation"] == digest(row) and len(steps) == 1

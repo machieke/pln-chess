@@ -9,7 +9,10 @@ from research.cycle19.records import record
 from research.cycle21.transport import FileRunner
 from .baseline import ART, OUT, Meter
 from .reference import measure
-from .model import component, compile_model
+from research.cycle15.knowledge import load_rules
+from research.cycle19.learning import PATH
+from research.cycle20.observations import models
+from .model import component
 
 
 def annotate(root, observed=None, reference=None):
@@ -48,7 +51,8 @@ def annotate(root, observed=None, reference=None):
     )
 
 
-def fit(annotations, meter, *, exclude=()):
+def fit(annotations, meter, *, exclude=(), reference_states=None):
+    reference_states = reference_states or {}
     registered = {
         r["source_ancestry"]: r
         for r in read_json(ART / "registration/cohort.json")["training"]
@@ -91,7 +95,10 @@ def fit(annotations, meter, *, exclude=()):
                 )
             )
             continue
-        if row != annotate(registered[ancestry]):
+        reference = reference_states.get(
+            row["reference"], registered[ancestry]["state"]
+        )
+        if row != annotate(registered[ancestry], reference=reference):
             raise ValueError(
                 "First active measurement must match the preregistered source"
             )
@@ -156,21 +163,19 @@ def learning_run(out, meter):
         and prior["truth_value"] == TV(0.5, 0).json()
     )
     assert [r["output"] for r in revisions] == [r["output"] for r in again]
-    base = compile_model("L3-D", learned)
-    shared = compile_model("L3-S", learned)
+    parents = models()
+    base, shared = [load_rules(parents[arm], path=PATH) for arm in ("D-AB", "S-AA")]
 
     def terminal(m):
-        return next(r for r in m.rules if r.stamps[0] == "rule_rook-attack")
+        return next(r for r in m if r.stamps[0] == "rule_rook-attack")
 
     d, s = terminal(base), terminal(shared)
     assert (d.term, d.strength, d.confidence) == (s.term, s.strength, s.confidence)
-    assert base.rules[-1] == shared.rules[-1] and set(learned["ancestry"]).isdisjoint(
-        d.ancestry
-    )
+    assert set(learned["ancestry"]).isdisjoint(d.ancestry)
     assert set(learned["ancestry"]) <= set(s.ancestry)
-    two = next(r for r in base.rules if r.stamps[0] == "rule_clear-two")
+    two = next(r for r in base if r.stamps[0] == "rule_clear-two")
     assert (
-        two == next(r for r in shared.rules if r.stamps[0] == "rule_clear-two")
+        two == next(r for r in shared if r.stamps[0] == "rule_clear-two")
         and two.ancestry == s.ancestry
     )
     summary = dict(
