@@ -1,4 +1,5 @@
 """Construct C23 raw scopes with the shared C20 entity map and C22 probes."""
+
 from dataclasses import asdict, replace
 from pln_chess.common import digest
 from research.cycle20.native import fresh_input
@@ -6,17 +7,17 @@ from research.cycle20.observations import build
 from research.cycle20.state import query_list
 from research.cycle22.exposure import Query, Scope
 from .geometry import eligible
-from .model import model, compile_model
+from .model import model
 
 
-def prepare(state, rays, arm, *, legacy=False, withhold=(), probe_roles=False, generation=None):
+def prepare(state, rays, arm, *, legacy=False, withhold=(), probe_roles=False):
     admitted = set(eligible(state))
     rays = sorted(set(map(tuple, rays)))
     if not rays or set(rays) - admitted:
         raise ValueError(
             "Expected observed rook and target separated by two or three orthogonal cells"
         )
-    compiled = model(arm) if generation is None else compile_model(arm, generation)
+    compiled = model(arm)
     w = build(state, rays)
     w.rules = list(compiled.rules)
     w.identity = replace(w.identity, model=compiled.version)

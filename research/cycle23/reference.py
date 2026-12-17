@@ -2,22 +2,23 @@
 
 from itertools import product
 import chess
-from pln_chess.common import digest, ROOT, read_json
+from pln_chess.common import digest
 from research.cycle15.observations import validate_state
 
-from research.cycle19.records import record
 
 VERSION = "c23-fixed-rook-completions-v1"
 
 
 def binding(pieces, source, target):
     a, t = pieces.get(source), pieces.get(target)
-    if not a or not t or a['kind'] != 'rook':
+    if not a or not t or a["kind"] != "rook":
         return None
-    start, end = chess.square(*a['cell']), chess.square(*t['cell'])
+    start, end = chess.square(*a["cell"]), chess.square(*t["cell"])
     distance = chess.square_distance(start, end)
-    if distance not in (3, 4) or (chess.square_file(start) != chess.square_file(end)
-                                   and chess.square_rank(start) != chess.square_rank(end)):
+    if distance not in (3, 4) or (
+        chess.square_file(start) != chess.square_file(end)
+        and chess.square_rank(start) != chess.square_rank(end)
+    ):
         return None
     return tuple(chess.scan_forward(chess.between(start, end)))
 

@@ -34,7 +34,8 @@ class Group:
 
 
 class Workspaces:
-    def __init__(self, meter, hook=None):
+    def __init__(self, meter, hook=None, *, scope_factory=prepare):
+        self._scope_factory = scope_factory
         self.meter = meter
         self.hook = hook
         self.lock = RLock()
@@ -86,7 +87,7 @@ class Workspaces:
         # Construct the complete replacement before invalidating current results.
         specs = {}
         for g in groups(rays, policy):
-            scope = prepare(
+            scope = self._scope_factory(
                 state, g, arm, legacy=legacy, withhold=withhold, probe_roles=probe_roles
             )
             qs = scope.workspace.queries if initial is None else list(initial)
