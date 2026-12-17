@@ -310,11 +310,12 @@ def links_content():
     paths.update(ROOT.glob("scripts/cycle23*.py"))
     paths.update(ROOT.glob("tests/test_cycle23*.py"))
     paths.add(ROOT / SHARED)
+    dest = ROOT / "publication/cycle23/content.json"
     for p in (ROOT / "docs/cycle23").glob("*.md"):
         for link in re.findall(r"\]\(([^)#]+)(?:#[^)]*)?\)", p.read_text()):
             if "://" not in link:
-                assert (p.parent / link).is_file(), (p, link)
-    dest = ROOT / "publication/cycle23/content.json"
+                target = (p.parent / link).resolve()
+                assert target == dest or target.is_file(), (p, link)
     paths.discard(dest)
     return record(
         dest,
